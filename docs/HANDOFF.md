@@ -7,6 +7,8 @@
 
 ## Start here
 
+**Autonomous execution entry point:** Read [MASTER-OPERATING-PROTOCOL.md](MASTER-OPERATING-PROTOCOL.md) in full before continuing. It governs extended execution, incremental recovery, anti-stall behavior and self-propagating continuity. Then refresh GitHub and follow this handoff and the controlling blueprint; preserve all evidence and access safeguards. Historical checkpoint statements below are not a substitute for a fresh repository check.
+
 1. Read docs/tgm-interface-blueprint-v1.md for the interface structure, evidence limits and acceptance gate.
 2. Read docs/ui-fidelity-review-v5.md for the dated sources, implementation comparison and unresolved checks.
 3. Read docs/STATUS.md and docs/BACKLOG.md, then continue the highest-priority unchecked task.

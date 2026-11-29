@@ -20,5 +20,6 @@ Then open http://localhost:8000/game/.
 - Current status: docs/STATUS.md
 - Backlog: docs/BACKLOG.md
 - Handoff: docs/HANDOFF.md
+- [Master Operating Protocol](docs/MASTER-OPERATING-PROTOCOL.md) — read this first for autonomous ChatGPT Work sessions; refresh the repository and follow the current handoff.
 
 The original encrypted research library remains in its existing location and is not part of the game application. The prototype uses original fictional content, hand-authored SVG artwork and prototype-only balance values. No third-party game assets or research records are included.
