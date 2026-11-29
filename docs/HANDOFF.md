@@ -467,3 +467,49 @@ Continue Wayfarer’s Ledger autonomously in ChatGPT Work. Begin execution immed
 ### Brief bootstrap prompt
 
 Continue Wayfarer’s Ledger under the current docs/MASTER-OPERATING-PROTOCOL.md. Refresh GitHub first, read the latest public status, plan, blueprint, full evidence ledger and HANDOFF, then continue P0 evidence research autonomously. The latest HANDOFF records: the July 2016 syw0087.bmp window comparator with unknown server/build/capture date; the community-guide scan with a trade-guide section dated 6 June 2015 and a separate F12/syw naming passage that is not dated by that section; the 26 May 2015 “Xian Indo 2” video with no retrievable frames; the separate 19 May 2015 YouTube upload embedded in a 20 May community post whose player stayed at 0:00; an 8 November 2015 Lasthero Blue Dragon upload (3WG_R1WazZE, 2:19) whose player stayed black at 0:00 with no footage or build marker; the 2021 Korean-forum same-basename attachment whose pixels remain unverified; and the newly inspected 800×600 syw0078.jpg market image from an Anggi February 2015 post, whose Indonesian-versus-International caption association is uncertain and whose capture date/build are unknown. Treat syw0078.jpg only as a mixed/uncertain-context comparator and the Blue Dragon video as metadata-only. P0 remains open. Preserve private-repository metadata-only safeguards, server/build/date distinctions, anti-stall and interruption recovery. Checkpoint only meaningful findings in docs/HANDOFF.md, verify the write, and return a structured update plus new full and short continuation prompts. Begin now.
+
+## Research checkpoint — 29 November 2026: Indonesian Episode 2 image-group candidate
+
+### July 10, 2016 Game Intro tutorial
+
+Source: Nai Rohman, Game Intro Xian TGM indonesia Episode 2, published Sunday 10 July 2016: https://xiantgmindo.blogspot.com/2016/07/game-intro-xian-tgm-indonesia-episode-2.html
+
+The article describes registration and installation through tgm.astagames.com, server selection, login/PIN, character creation, and entry into gameplay. The same page separately lists Indonesia, International, Korea, and China server websites; preserve those as distinct service contexts. The article publication date is verified; none of the inspected image capture dates is independently known.
+
+Direct visual inspection of the original Blogger images found:
+- syw0168.bmp, syw0169.bmp, and syw0180.bmp visibly display the client text Ver 2.6213.
+- syw0179.bmp is a gameplay/Hanyang HUD frame with map, mercenary window, chat and status interface. Indonesian dialogue/chat is visible; the frame itself does not display a build number.
+- The version-stamped images and gameplay image occur in the same July 10 Game Intro article and its instructional image group. This supports a strong association of syw0179.bmp with build 2.6213, but does not prove that the screenshots came from the same session or that the build stamp applies directly to syw0179.bmp. Article context supports an Indonesian Episode 2 attribution; the gameplay pixels alone do not identify a server.
+- Exact-version searches and the blog’s Patch log link did not locate an independent version record that connects 2.6213 to a dated Indonesian server patch. Do not turn the post date into a capture date or claim that syw0179.bmp itself carries the version stamp.
+
+Classification: new near-qualified P0 candidate. A gameplay frame is now directly inspected, and its likely build is narrowed to 2.6213 through other client screens in the same article. Keep P0 open pending either an independent same-build/session link or an explicit acceptance that same-article image grouping is sufficient for the build tie. If later accepted, document the decision and attribution confidence; do not rewrite the source facts.
+
+### July 16, 2016 Map and Menu screenshots
+
+Source: Nai Rohman, Map dan Menu didalamnya, published Saturday 16 July 2016: https://xiantgmindo.blogspot.com/2016/07/map-dan-menu-didalamnya.html
+
+The article calls this an Episode 2 map/menu guide. Direct visual inspection of syw0073.bmp, syw0077.bmp, syw0078.bmp, and syw0079.bmp shows map/menu captures; syw0078.bmp specifically displays the NPC list, Indonesian chat text, a Korean-region map, and the in-game clock 03 DEC 1539 04:00. The image has no visible client version or capture date, and its server is not established by the pixels. Treat the Indonesian language and blog context as supporting context, not proof of server identity.
+
+This syw0078.bmp is a distinct map/menu scene from the earlier February 2015 syw0078.jpg market comparator. Matching basenames do not establish matching content, capture, server, or build. The July 16 post date is not a capture date. This screenshot set is useful comparative UI evidence but does not independently satisfy P0.
+
+### Current gate and handling
+
+P0 remains open. Carry syw0179.bmp as the strongest current build-linked gameplay candidate, with build 2.6213 marked as a same-article inference rather than a direct pixel fact. Keep syw0078.bmp separate from syw0078.jpg. Do not edit STATUS, BACKLOG, the public evidence ledger, or product code based on this candidate alone. Continue to preserve publication date, capture date, server, client build, and direct pixel observations as separate fields.
+
+Research repo remains private and read-only. Continue metadata-only checks there; do not read vault contents, blobs, diffs, or media, and do not copy private records or identifiers into the public repository. This checkpoint changes only this public HANDOFF.
+
+### Full continuation prompt
+
+Continue Wayfarer’s Ledger under the current docs/MASTER-OPERATING-PROTOCOL.md. Refresh GitHub first, then read the latest public STATUS, BACKLOG/plan, blueprint, full evidence ledger, and HANDOFF. Continue P0 evidence research autonomously with anti-stall and interruption recovery. Preserve the private-repository metadata-only safeguard: check only permitted repository/ref/commit metadata and never read private blobs, vault content, diffs, or media. Keep publication date, capture date, server identity, client build, and direct pixel observations distinct.
+
+Current P0 state: P0 remains open. No candidate has yet been accepted as a fully verified Indonesian Episode 2 frame tied to a known or reasonably narrowed build. The strongest near-qualified candidate is syw0179.bmp in Nai Rohman’s 10 July 2016 Game Intro Xian TGM indonesia Episode 2 article (https://xiantgmindo.blogspot.com/2016/07/game-intro-xian-tgm-indonesia-episode-2.html). I directly inspected its gameplay/Hanyang HUD pixels; the same article’s syw0168.bmp, syw0169.bmp, and syw0180.bmp visibly show Ver 2.6213. Record 2.6213 only as a strong same-article association for syw0179.bmp, not as text visible on that gameplay frame. The article describes the Indonesian site tgm.astagames.com but separately lists International, Korea, and China services; exact server identity for the gameplay capture remains inferential. The article’s 10 July 2016 date is publication date, not verified capture date. Seek independent build/session corroboration or document the protocol-based decision on whether this image-group link is sufficient.
+
+Also track Nai Rohman’s 16 July 2016 Map dan Menu didalamnya article (https://xiantgmindo.blogspot.com/2016/07/map-dan-menu-didalamnya.html). Directly inspected syw0073.bmp, syw0077.bmp, syw0078.bmp, and syw0079.bmp. syw0078.bmp is a map/NPC-list screenshot with Indonesian chat and in-game date 03 DEC 1539 04:00; no build, capture date, or server is established. It is distinct from the earlier February 2015 syw0078.jpg market image despite the shared basename. Do not conflate these assets.
+
+The prior HANDOFF leads remain relevant: the unknown-build July 2016 syw0087.bmp comparator; the guide scan’s separately dated 6 June 2015 trade-guide section and undated F12/syw naming passage; the ambiguous February 2015 syw0078.jpg market image; unrecovered May 2015 video frames; the separate 19 May upload and 8 November Blue Dragon video whose players remained at 0:00; and the unverified 2021 same-basename Korean attachment. Recheck the full HANDOFF for exact records before repeating or extending those leads.
+
+Checkpoint only meaningful findings in HANDOFF, verify every write by rereading it, and do not change STATUS, BACKLOG, the evidence ledger, or implementation unless new evidence warrants it. End with a structured update, a complete next continuation prompt, and a brief bootstrap prompt. Begin now.
+
+### Brief bootstrap prompt
+
+Continue Wayfarer’s Ledger under the current docs/MASTER-OPERATING-PROTOCOL.md. Refresh GitHub first and read the latest public STATUS, plan, blueprint, full evidence ledger, and HANDOFF. P0 remains open. New near-qualified candidate: directly inspected gameplay frame syw0179.bmp in Nai Rohman’s 10 July 2016 Episode 2 tutorial; other screens in the same article show Ver 2.6213, so associate that build only as a strong same-article inference, not a direct stamp on the gameplay frame. Verify server and capture-date limits. Keep the 16 July 2016 syw0078.bmp map/NPC screenshot distinct from the February 2015 syw0078.jpg market image; the .bmp has no build marker. Preserve private-repository metadata-only safeguards, date/server/build distinctions, anti-stall, and interruption recovery. Checkpoint meaningful HANDOFF findings only and verify every write.
