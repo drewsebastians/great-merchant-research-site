@@ -419,11 +419,11 @@ This additive note records a newly recovered video identity and exact upload dat
 
 ## Research pass update — earlier Xian screenshot naming convention (29 November 2026)
 
-This note records a dated community-guide reference for the screenshot filename convention. It adds provenance context only; no image pixels or build were verified.
+This note records a dated community-guide reference for the screenshot filename convention, not another image inspection. It adds provenance context only; this follow-up adds no new frame or build link.
 
 - The public Scribd scan, [“Panduan Resmi Xian The Great Merchant”](https://id.scribd.com/document/709414930/Official-Guide-Book-Vol-1), is a 93-page community compilation uploaded by Om Yansen. The document’s cover credits “(-SunJian-) dkk.” and uses the title “Official Guide Book”; that wording is the community document’s own title, not evidence of an operator-issued publication.
 - An embedded trade-guide section attributed to Kapten Kerang says it was written on 6 June 2015 for a guild Spartan event. Elsewhere, extracted text in the scan describes F12 screenshots saved in the game folder using a sequential `syw0001.bmp` name and similar `syw0...` numeric names. A separate [Lasthero post dated 17 June 2015](https://lasthero-xian2.blogspot.com/2015/06/guide-dagang.html) credits the trade guide to Kapten Kerang. The date applies to that embedded guide section; it does not date the whole Scribd compilation or every screenshot it contains.
-- The scan’s pixels were not inspected. The text supports that an Xian community guide documented an F12/`syw` naming convention by June 2015, but it does not identify the capture session, server, client build, or the provenance of the later `syw0087.bmp` comparator. It is not P0 visual evidence.
+- No image was re-inspected specifically for this naming-convention follow-up. Page 14 of this same compilation was visually reviewed in an earlier checkpoint and remains a version-uncertain candidate with unknown screenshot capture date, server and client build; 6 June 2015 dates only the embedded trade-guide section. The extracted text supports that an Xian community guide documented an F12/`syw` naming convention by June 2015, but does not identify the capture session, server, client build, or provenance of the later `syw0087.bmp` comparator. This note is not P0 visual evidence.
 - Evidence effect: earlier independent context for the naming convention only; no new visual frame or qualifying Indonesian Episode 2 evidence. No source media was copied; no code, UI, assets, rules, production data, evidence ledger, STATUS, BACKLOG, plan, or blueprint changed. No tests were run.
 
 ## Self-propagating continuation prompts — 29 November 2026
