@@ -513,3 +513,12 @@ Checkpoint only meaningful findings in HANDOFF, verify every write by rereading 
 ### Brief bootstrap prompt
 
 Continue Wayfarer’s Ledger under the current docs/MASTER-OPERATING-PROTOCOL.md. Refresh GitHub first and read the latest public STATUS, plan, blueprint, full evidence ledger, and HANDOFF. P0 remains open. New near-qualified candidate: directly inspected gameplay frame syw0179.bmp in Nai Rohman’s 10 July 2016 Episode 2 tutorial; other screens in the same article show Ver 2.6213, so treat that build only as a tentative same-article inference, not a direct stamp on the gameplay frame. The blog gives no image-specific source attribution; verify image origin, server, and capture-date limits. Keep the 16 July 2016 syw0078.bmp map/NPC screenshot distinct from the February 2015 syw0078.jpg market image; the .bmp has no build marker. Preserve private-repository metadata-only safeguards, date/server/build distinctions, anti-stall, and interruption recovery. Checkpoint meaningful HANDOFF findings only and verify every write.
+
+
+### Research checkpoint — author alias cross-reference for syw0087.bmp (29 November 2026)
+
+- A separate first-person introduction by Nai Rohman, posted 10 July 2016, says he is known in-game as “SunJian” or “Rorash” and describes sharing knowledge and experiences from playing Xian TGM: [“Perkenalam Xian The Great Merchant”](https://xiantgmindo.blogspot.com/2016/07/perkenalam-xian-great-merchant.html).
+- This is a potentially relevant cross-reference to “RorashSan,” visibly present in the 15 July post’s syw0087.bmp. It makes an author/account-name connection plausible, but the suffix differs and neither page proves the exact image depicts Rohman’s own character or was captured by him. The site-wide bibliography also identifies multiple image, video, and article sources and contributors.
+- Keep the two publication dates distinct from any capture date. The new alias lead concerns syw0087.bmp only; it does not apply to syw0179.bmp and establishes no server or build.
+- Fifteen focused search rounds across exact version/build references, companion filenames, archive indexes, author/player aliases, official Korean sources, and the named community source families found no independent record linking build 2.6213 to syw0179.bmp and no independently inspectable duplicate of that frame. P0 remains open.
+- No media was copied or reclassified. This checkpoint records a provenance lead only.
