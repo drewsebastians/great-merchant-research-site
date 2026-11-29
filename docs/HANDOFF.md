@@ -522,3 +522,9 @@ Continue Wayfarer’s Ledger under the current docs/MASTER-OPERATING-PROTOCOL.md
 - Keep the two publication dates distinct from any capture date. The new alias lead concerns syw0087.bmp only; it does not apply to syw0179.bmp and establishes no server or build.
 - Fifteen focused search rounds across exact version/build references, companion filenames, archive indexes, author/player aliases, official Korean sources, and the named community source families found no independent record linking build 2.6213 to syw0179.bmp and no independently inspectable duplicate of that frame. P0 remains open.
 - No media was copied or reclassified. This checkpoint records a provenance lead only.
+
+### Research checkpoint — August 2016 SunJian in-game contact (29 November 2026)
+
+- A separate post, [“Tutorial Leveling Pemula (LV 1-120)”](https://xiantgmindo.blogspot.com/2016/08/tutorial-leveling-pemula-lv-1-120.html), is dated Friday, 5 August 2016 and attributed to Nai Rohman. In its first-person text, Rohman invites readers to find him in game as “SunJian” and whisper if he is online. This is a second dated self-report of “SunJian” as his in-game contact name, separate from the 10 July introduction that lists “SunJian” and “Rorash.”
+- This modestly strengthens the possibility that the “RorashSan” label visible in syw0087.bmp relates to the author, but does not identify that character as Rohman’s, prove image ownership, or tie the screenshot to a server, capture date, or client build. The suffix differs. Keep this as a provenance lead only; it does not affect syw0179.bmp or close P0.
+- The 5 August date is the post’s publication date, not a capture date. Its embedded screenshots were not retrieved or visually inspected.
