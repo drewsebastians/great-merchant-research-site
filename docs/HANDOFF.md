@@ -356,6 +356,11 @@ This additive checkpoint records one newly inspected, version-uncertain UI compa
 - The source context is a community blog, not an operator record. It does not tie this exact BMP to an Indonesian 8ternals server, a named build/patch, or a capture date. Treat it as a **partially supported, version-uncertain historical comparator**, not qualifying Indonesian Episode 2 P0 evidence. The page also embeds YouTube video [vre-yed6_Ac](https://www.youtube.com/watch?v=vre-yed6_Ac); its player remained at 0:00, so no footage frame or version marker was inspected.
 - The inspected interface image does not close the P0 gate: server, patch/build and capture date remain unidentified, and its relationship to the embedded video is unproven.
 
+### Capture-format and mixed-source cross-check
+
+- The [Lasthero “Membuat Screenshot” community post](https://lasthero-xian2.blogspot.com/search/label/my%20Video), dated 7 January 2016, says pressing F12 in an Xian/TGM dungeon, town or battle saves a sequential `sywXXXX` screenshot file in the game-install folder. The public guide scan already noted above separately names the output as `.bmp`. The `syw0087.bmp` filename is therefore consistent with an in-client Xian/TGM screenshot convention; this is corroboration of file-format convention, not proof of this image’s capture session, server or build.
+- The [XianTGMIndo July 2016 archive](https://xiantgmindo.blogspot.com/2016/07/) also contains an adjacent guide that explicitly says some mercenary names differ from Xian Server Indonesia and lists image sources including the author’s public Drive, China’s 52jushang site and MMOIndo. This demonstrates that the blog’s material can mix server/source contexts; it does **not** show that syw0087.bmp itself was borrowed. Keep that image’s server unverified.
+
 ### Dated 2015 Indonesia context and image routes
 
 - The [Duniaku article dated 26 March 2015](https://duniaku.idntimes.com/game/konsol-pc/game-online-terbaru-indonesia-2015-00-hjc4x-jycfg7) identifies 8ternals as publisher and lists 13 February 2015 as the Xian Episode 2 OBT date. This is secondary release metadata, not a client patch identifier.
