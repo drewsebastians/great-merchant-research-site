@@ -2,7 +2,7 @@
 
 > Current verified release: PWA shell v26. Earlier candidate notes are historical; see the current handoff at the end.
 
-**Updated:** 29 November 2026
+**Updated:** 30 November 2026
 **Next task:** P0 — continue searching for an inspectable Xian frame tied to a known or narrowed build; fidelity gate stays open
 
 ## Start here
@@ -539,6 +539,8 @@ Continue Wayfarer’s Ledger under the current docs/MASTER-OPERATING-PROTOCOL.md
 - No source media was copied. P0 remains open; no status, plan, blueprint, public evidence ledger, product code, or UI was changed. This HANDOFF entry records the newly inspected source route and pagination distinction only.
 
 ### Research checkpoint — Global patch-number ambiguity (30 November 2026)
+
+- A separate primary-source check of the official Global Updates archive index lists an entry titled `Update Notice [6/29/16]`; the same row shows `Jun 28. 2016` and 8,255 views: [official archive page 10](https://www.thegreatmerchant.com/board/bbsPatch.gs?GSbid=18202&GScid=&GSserKey=&GSserType=&page=10). Preserve the title date and row date as separate displayed metadata. The index does not expose the notice body or a patch identifier, so it does not independently corroborate Nakuz’s `[Patch V26213]` text.
 
 - A search for alternate renderings of the companion screenshots’ `Ver 2.6213` label surfaced a Nakuz forum post titled “國巨 V26200 更新 6月30日,” displayed as posted by wc030201 on 30 June 2016. It reproduces a notice attributed to The Great Merchant Customer Service Team that specifies “Global Server Time (EST)” and labels the update “[Patch V26213]”: [Nakuz post](https://www.nakuz.com/thread-4533668-1-1.html).
 - This is a third-party forum reproduction, not a publisher-hosted copy; a primary copy of the 2016 notice was not located. It shows that a Global Server notice used the digit sequence 26213 in a patch label, but does not establish that “V26213” and “Ver 2.6213” are the same identifier or client build.
