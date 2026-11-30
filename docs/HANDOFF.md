@@ -12,7 +12,7 @@
 1. Read docs/tgm-interface-blueprint-v1.md for the interface structure, evidence limits and acceptance gate.
 2. Read docs/ui-fidelity-review-v5.md for the dated sources, implementation comparison and unresolved checks.
 3. Read docs/STATUS.md and docs/BACKLOG.md, then continue the highest-priority unchecked task.
-4. Production game: https://drewsebastians.github.io/great-merchant-research-site/game/. v26 code commit `f272f5ee567d3659da16822ddfe32b45cb1fb8a8`, deployed in Pages run `46095920214`; validation run `46095629624` passed. The live service worker reports v26, and the Indonesian game reloaded with the existing day 05 / 102-mark save visible. `main` and development are aligned.
+4. Production game: https://drewsebastians.github.io/great-merchant-research-site/game/. v26 code commit `f272f5ee567d3659da16822ddfe32b45cb1fb8a8`, deployed in Pages run `46095920214`; validation run `46095629624` passed. The live service worker reports v26, and the Indonesian game reloaded with the existing day 05 / 102-mark save visible. Current remote heads: `main` is `813d346fac49d0f96d7328b3d402ad66c6772018`; `development/v5-first-playable-slice` is `736c5577ad663b5087d8ecd28ad1480d2f532603`, an ancestor 37 commits behind. GitHub compare lists only README and documentation changes between them, with no source-code file differences.
 5. Preserve the user's existing local game progress. The new CI checks used disposable day 05 / 102 marks saves, not the user's actual browser; no user local storage was accessed. Use the isolated validation branch workflow for future candidate and live checks.
 
 ## Repository and recovery
