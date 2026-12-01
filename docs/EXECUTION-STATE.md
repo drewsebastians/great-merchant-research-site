@@ -5,19 +5,19 @@ Advisory coordination metadata, not an enforced lock or evidence ledger. Use cur
 
 ## Current coordination record
 
-- State: RELEASED — no outstanding operation can still write to shared state.
-- Integration owner / session ID: none; completed session laptop-20261201010704-a22f16.
-- Environment: Windows laptop running Codex desktop. The user's active desktop remains off limits to computer-use/UI automation.
-- Public main at release: `f2035896f74ce3342a11e760532c342add59bf39`.
-- Assignment completed: public evidence-only Xian P0 research-route screening and authorized operating-protocol update; no isolated branch/workspace.
-- Latest durable research checkpoint: HANDOFF remains unchanged at its previous verified evidence checkpoint because this session found no qualifying new evidence. Master Operating Protocol v2.1 is verified in public main; session checkpoint is this release record.
-- Pending operations: none. All protocol and coordination writes completed and verified. No code, tests, deployment, production, or game-save operations.
-- Previous owner stop confirmation / reconciliation: user confirmed the preceding session “Ended or stopped”; latest main and ACTIVE state were refreshed before this session, and current main/state were refreshed again before release.
-- Last event: public research routes screened without recovering a qualifying build-linked frame; desktop-use safeguard installed in protocol v2.1.
-- Next action: resume from current public main and the full HANDOFF; seek a genuinely new primary route linking the leading gameplay candidate `syw0179.bmp` to its exact Indonesian Episode 2 capture session/build. Do not repeat screened or excluded routes.
-- Current scope: evidence-only Xian research. No local computer-use/UI automation while Codex desktop is running. Private research repository content remains prohibited. The current connected GitHub surface did not expose the exact three ordered metadata endpoints; no private request was made. Do not infer absence from this limitation.
-- Other blocker: legacy research integration remains blocked pending separate explicit access and confidentiality authorization.
-- No implementation, tests, production actions, or game-save interaction performed.
+- State: ACTIVE — single integration owner for the current evidence-only session.
+- Integration owner / session ID: Codex desktop laptop session laptop-codex-20261201T023850Z-01.
+- Environment: Windows laptop running Codex desktop. The active desktop remains off limits to computer-use/UI automation; none was used.
+- Public main at claim: `cdbbb1a1ef04928090f8052d02249be53a889d70`; latest repository-wide Actions run `46552359893` succeeded on this exact head.
+- Assignment: continue genuinely new, independent public Xian research routes, prioritizing the open P0 provenance/build questions; compare verified progress with the public Development Plan v5.1 and TGM interface blueprint. Evidence-only: no code, tests, production actions, or game-save interaction.
+- Workspace: no isolated branch or worktree; canonical documentation changes are limited to protocol-authorized coordination or otherwise-authorized HANDOFF recovery.
+- Latest verified durable research checkpoint: full public HANDOFF `docs/HANDOFF.md`, blob `5a7d29aae6e7451c2450cd354ee1228748b76f41` at claim.
+- Pending operations: none.
+- Previous owner release/reconciliation basis: refreshed current EXECUTION-STATE was RELEASED with no outstanding operations; refreshed main and state agree, and public API reads show no open pull requests or issues.
+- Next action: research new public routes while preserving every HANDOFF exclusion; checkpoint meaningful findings, then safely release ownership.
+- Private repository: the connected GitHub fetch surface supports public repository resources only, so the three private metadata endpoints are unsupported here. No private request or content access was made; never access `vault.json`.
+- Other restrictions: do not change code, tests, production, saves, STATUS, BACKLOG, plans, blueprints, evidence ledgers or assets. Do not claim full grand-blueprint comparison because the private grand blueprint is not available under the metadata-only boundary.
+- No implementation, tests, deployment, production, or game-save operations are pending.
 
 ## Update contract
 
