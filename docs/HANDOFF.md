@@ -740,3 +740,40 @@ Continue Wayfarer’s Ledger under the complete current Master Operating Protoco
 
 **Mobile bootstrap:** Read the current protocol, EXECUTION-STATE, and full HANDOFF first. P0 is still open. The latest checkpoint adds only secondary Asta–Xian leads and records public source-route limits; it does not close any gate. Continue with new public evidence routes and release ownership after a verified checkpoint.
 
+
+
+## Current desktop recovery checkpoint — 1 December 2026
+
+Session: desktop-codex-20261201T044146Z-01 on isolated branch codex/desktop-20261201T044146Z-research, based on public main 41c2aba39fe5eb521ef7e4323dddb28f312012a6. This is an operational route checkpoint, separate from qualifying research evidence. Evidence-only scope remains in force; no code, tests, production actions, or game-save interaction were performed.
+
+### New public route outcomes
+
+- Google Play and Apple App Store exact-term searches did not surface a relevant publisher or app record; results were generic store pages. This is an index-search outcome, not evidence that no listing exists.
+- Korean news-portal searches for Naver News and Daum were blocked by robots.txt. No article body or registry material was read.
+- Exact-title searches on Twitch, Naver TV, Kakao TV, and SOOP/Afreeca did not return the 19 May 2016 Urashima tutorial. No frames were verified.
+- Kaskus and Reddit searches for Xian Episode 2, 8ternals, syw0179.bmp, and Urashima returned no result. Do not infer absence from search results.
+- Searches on the current Komdigi domain for Asta/8ternals/Astagames surfaced unrelated ministry pages, not a PSE or corporate record. This was search-engine discovery, not a direct registry query.
+- The Memento/MemGator time-map endpoint for the July 2016 source article was inaccessible through the connected web tool. Exact-term searches on Archive.ph/Archive.is returned no result. These outcomes do not establish whether any archive has a copy.
+- A fresh LinkedIn query returned only profiles already recorded in HANDOFF; it produced no new identity statement.
+- No new source raised any P0 item to the required proof standard. These route outcomes are not evidence of absence.
+
+### P0 reassessment
+
+1. syw0179.bmp still has no verified image-specific Indonesia capture/session date or client build.
+2. KOCCA artwork still lacks dated Indonesian/build provenance.
+3. The 19 May 2016 tutorial remains metadata-only with no verified frames or continuous playback.
+4. The Asta / 8ternals / Astagames relationship remains unproven. Previously recorded Optimaks and LinkedIn references remain secondary leads only.
+
+Preserve every earlier HANDOFF exclusion and all server/client distinctions. Do not use publication dates, thumbnails, filenames, language, or related screenshots as a substitute for source-specific provenance.
+
+### Termination and repository boundary
+
+The cumulative HANDOFF already records more than 15 public route families. This session added independent store, regional-news, video-platform, forum, regulator-index, and archive-aggregator routes. The remaining high-value proof paths require original media/asset records, an authoritative corporate filing, or an accessible first-party video/archive source. Those are not available through the currently connected public tools. This session therefore stops at an actual access boundary; the project and all four P0 gates remain open.
+
+Main remains unchanged at 41c2aba39fe5eb521ef7e4323dddb28f312012a6, and main EXECUTION-STATE remains RELEASED. The latest observed run 46565955969 completed successfully on that main commit, including its Pages deploy job, before this session began. This session did not update main or initiate a production workflow. Checkpoint and release state are isolated to this branch so the no-production-actions constraint is respected.
+
+### Updated complete continuation prompt
+
+Continue Wayfarer’s Ledger in Codex Desktop or on mobile. Refresh public main and read the current Master Operating Protocol, main EXECUTION-STATE, and full HANDOFF before claiming work. Main is RELEASED at 41c2aba39fe5eb521ef7e4323dddb28f312012a6; the current isolated research branch is codex/desktop-20261201T044146Z-research. Read its EXECUTION-STATE and HANDOFF for the latest route checkpoint. Do not promote branch changes to main while the no-production-actions constraint applies; main documentation commits have launched a GitHub Pages deploy job. Do not use UI automation on an active Codex desktop. Stay evidence-only: no code, tests, production actions, or game-save interaction. All four P0 issues listed above remain open. Preserve all HANDOFF exclusions and server/client boundaries. Compare only with the authorized public Development Plan v5.1 and interface blueprint; do not claim comparison with the inaccessible private grand blueprint. Use only genuinely new public routes, record scope and limitations, and never infer from dates, filenames, thumbnails, language, or mirrors. The connected GitHub tool supports public repositories only; make no private request unless a connected tool explicitly supports private access. If supported, make exactly the three ordered metadata requests authorized by the user, discard the recursive tree without inspecting it, and never access private contents or vault.json. Checkpoint meaningful evidence, verify readback, reassess, and release ownership safely when no operation is pending.
+
+**Mobile bootstrap:** Refresh main, then open the isolated branch link and read its full HANDOFF and EXECUTION-STATE. P0 is open. Continue only through genuinely new public evidence routes; keep main unchanged under the no-production-actions constraint.
