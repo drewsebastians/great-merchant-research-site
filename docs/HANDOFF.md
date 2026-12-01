@@ -901,3 +901,26 @@ Continue only on genuinely new public routes. Do not repeat the KOCCA report, IT
 ### Updated mobile bootstrap
 
 Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh main, the current protocol, branch EXECUTION-STATE and complete HANDOFF before claiming; verify RELEASED/no pending and use an expected-base non-force update. All four P0 gates remain open. The 2014 KOCCA report and ITS GAME/Inven coverage were already documented in the 30 November handoff; this session’s reinspection is not new evidence. The AHU public company search was newly identified but the exact target query was inaccessible; do not infer anything about company status from that failure. Preserve every HANDOFF exclusion and server/client separation. Compare only with public Development Plan v5.1 and interface blueprint v1, not the inaccessible private grand blueprint. No desktop UI automation, code, tests, production actions, save interaction, private requests/content, or source-media copying. Pursue only genuinely new public sources, checkpoint qualifying progress, verify readback, reassess termination, and release safely.
+
+
+
+## Research checkpoint — contemporaneous Xian publisher reference (1 December 2026)
+
+### Directly inspected public source
+
+- [Duniaku, “10 Game Online Terbaru yang Hadir di Indonesia Tahun 2015!”](https://duniaku.idntimes.com/game/konsol-pc/game-online-terbaru-indonesia-2015-00-hjc4x-jycfg7/amp), by Febrianto Nur Anwari, published 26 March 2015 at 11:00 WIB. In its “The Great Merchant (Xian Episode 2)” entry, the article lists publisher 8ternals, an OBT date of 13 February 2015, and MMORPG genre. Its text describes trade-focused play, Guild War, Real Time Battle Simulation, mentorship, mercenaries, pets, and five selectable countries (Korea, China, Japan, Taiwan, India).
+- This is contemporaneous secondary reporting, not an operator or corporate record. The article date is publication date; its OBT line is a reported schedule/date, not independently verified here. Only text was inspected; no gameplay image, video frame, capture date, server build, or patch was inspected or established.
+- The article independently records 8ternals as a publisher name associated with Xian Episode 2. It does not mention PT Asta Ananta Avinasi or Astagames and does not prove a legal, ownership, or brand relationship among them. Keep the Asta/8ternals/Astagames identity chain unproven.
+- Treat its feature descriptions as broad historical media context only. They do not establish version-specific rules, values, prices, formulas, timing, controls, or implementation requirements. They add no frame-to-build link.
+
+### P0 and public-plan reassessment
+
+All four P0 gates remain open: `syw0179.bmp` lacks verified capture/session and build provenance; KOCCA/WelCon artwork lacks dated Indonesian/build provenance; the 19 May 2016 Urashima tutorial has no verified frames or continuous playback; and the Asta/8ternals/Astagames relationship remains unproven.
+
+The public Development Plan v5.1 and interface blueprint v1 remain the comparison scope. This article adds no version-identifiable visual comparator or measurable interface detail; the visual fidelity gate and its dated screenshot/build comparison remain open. No comparison with the inaccessible private grand blueprint is claimed. Preserve all prior source exclusions and region/client distinctions.
+
+No code, tests, production actions, game-save interaction, private requests/content access, or source-media copying occurred. Public main is unchanged.
+
+### Updated mobile bootstrap
+
+Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol v2.1](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh public main, branch EXECUTION-STATE, and the complete HANDOFF before claiming; verify RELEASED/no pending and use a non-force expected-base update. The newly recorded 26 March 2015 Duniaku article is secondary context associating 8ternals with Xian Episode 2; it does not link Asta or Astagames, and all four P0 gates remain open. Preserve every prior HANDOFF exclusion and client/server distinction. Compare only with public Development Plan v5.1 and interface blueprint v1; do not claim comparison with the private grand blueprint. No desktop UI automation, code, tests, production actions, game-save interaction, private requests/contents, or source-media copying. Continue only through genuinely new public sources, checkpoint qualifying findings, verify exact readback, reassess termination, then release safely.
