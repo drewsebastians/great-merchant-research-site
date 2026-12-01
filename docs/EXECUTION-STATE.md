@@ -5,19 +5,17 @@ Advisory coordination metadata, not an enforced lock or evidence ledger. Use cur
 
 ## Current coordination record
 
-- State: RELEASED — this evidence-only public research session ended with no outstanding operation.
-- Last integration owner / session ID: Codex Desktop session desktop-codex-20261201T071752Z-01; safely released after the current HANDOFF readback.
-- Environment: Windows laptop running Codex Desktop. The active desktop remained off limits to computer-use/UI automation; none was used.
-- Public main at claim: 41c2aba39fe5eb521ef7e4323dddb28f312012a6. The latest repository-wide Actions run observed was 46565955969, successful on that main head before this session. Main was not changed; no workflow was started.
-- Authorized assignment: continue Wayfarer's Ledger / Xian The Great Merchant evidence-only research through genuinely new public routes; preserve all HANDOFF exclusions; prioritize open P0 visual/provenance gates and compare progress only with the accessible authorized public plan and interface blueprint. No code, tests, production actions, game-save interaction, private requests or private-content access.
-- Workspace: isolated branch codex/desktop-20261201054027UTCZ-research, starting at RELEASED commit a7ee541f526161ae46e693419f06db7846aacb7d. The latest verified full HANDOFF checkpoint is blob d3fd098b5561114eb457a98dc7a8750ef6b315ec at commit 5b068c2b602fc145bb03e375285859b0697e58a6. Main remains unchanged.
-- Claim basis: refreshed main, branch ref, EXECUTION-STATE and full HANDOFF before continuing; the branch was ACTIVE under this session with no pending operations. The checkpoint and current file readbacks were verified before release.
+- State: ACTIVE — evidence-only public research session is in progress.
+- Last integration owner / session ID: Codex Desktop session desktop-codex-20261201T082702Z-01.
+- Environment: Windows laptop running Codex Desktop. The active desktop remains off limits to computer-use/UI automation; none is used.
+- Public main at claim: 41c2aba39fe5eb521ef7e4323dddb28f312012a6. Latest repository-wide Actions run observed: 46565955969, successful on main at the same head SHA; no workflow was started by this session.
+- Authorized assignment: continue Wayfarer's Ledger through genuinely new, independently accessible public research routes; preserve all HANDOFF exclusions; prioritize the four open P0 evidence gates and compare progress only with accessible public Development Plan v5.1 and interface blueprint v1. Evidence-only scope: no code, tests, production actions, game-save interaction, or source-media copying.
+- Workspace: isolated branch codex/desktop-20261201054027UTCZ-research, starting at RELEASED commit b79fa6ab89be2844a61c9806329ebb3bb1f88580. Latest verified HANDOFF blob is d3fd098b5561114eb457a98dc7a8750ef6b315ec at checkpoint commit 5b068c2b602fc145bb03e375285859b0697e58a6; the release commit b79fa6ab89be2844a61c9806329ebb3bb1f88580 preserved that HANDOFF blob.
+- Claim basis: refreshed public main and branch refs, current protocol, full branch HANDOFF and controlling public documents. The branch EXECUTION-STATE was RELEASED with no pending operations. Branch list verified the branch at b79fa6ab89be2844a61c9806329ebb3bb1f88580; the latest Actions run was completed successfully on main at 41c2aba39fe5eb521ef7e4323dddb28f312012a6. Claimed using a non-force fast-forward expected-base update.
 - Pending operations: none.
-- Stop/release basis: reassessed the remaining authorized public routes and the open evidence gates against the complete current HANDOFF and protocol. No qualifying new evidence was added in this continuation; the unresolved gates and access boundary are not evidence of absence. No pending write, workflow, or external operation remains.
-- Next action: a future owner should refresh main, current protocol, EXECUTION-STATE, and full HANDOFF; verify RELEASED/no pending; then pursue only genuinely new, independently accessible first-party sources. Keep all four P0 gates open absent qualifying evidence.
-- Private repository: the connected GitHub fetch surface supports approved public resources only. No private request or content access was made; never access vault.json.
-- Other restrictions: do not change code, tests, production, saves, STATUS, BACKLOG, plans, blueprints, evidence ledgers or assets. Do not claim full grand-blueprint comparison because the private grand blueprint is unavailable through the public-only connector.
-- No implementation, tests, deployment, production, or game-save operations are pending.
+- Next action: screen genuinely new public routes for image-specific capture/build provenance, dated Indonesian/build-linked KOCCA artwork, inspectable 19 May 2016 Urashima frames, or independent primary evidence of the Asta/8ternals/Astagames relationship. Do not retry failed/excluded routes without a genuinely new access path.
+- Private repository: the connected GitHub fetch surface supports public resources only. No private request or content access was made; never access vault.json.
+- Other restrictions: preserve every HANDOFF exclusion; keep server/client evidence separate; do not infer absence from access failures. Do not change code, tests, production, saves, STATUS, BACKLOG, plans, blueprints, evidence ledgers or assets. Do not claim comparison against the inaccessible private grand blueprint. No implementation, tests, deployment or game-save operations are pending.
 
 ## Update contract
 
