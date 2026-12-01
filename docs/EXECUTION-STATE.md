@@ -1,23 +1,23 @@
 # Cross-environment execution state
 
-Schema v1 — companion to [Master Operating Protocol v2.0](MASTER-OPERATING-PROTOCOL.md).
+Schema v1 — companion to [Master Operating Protocol v2.1](MASTER-OPERATING-PROTOCOL.md).
 Advisory coordination metadata, not an enforced lock or evidence ledger. Use current main, protocol and full [HANDOFF](HANDOFF.md). No private records or secrets.
 
 ## Current coordination record
 
-- State: ACTIVE — prior session confirmed ended/stopped by the user; current public state reconciled before claim.
+- State: ACTIVE — previous session stop confirmed by the user; outstanding work reconciled before takeover.
 - Integration owner / session ID: Codex laptop / laptop-20261201010704-a22f16.
-- Environment: Windows laptop running Codex desktop; user has reserved the desktop for active work and screen presentation. Computer-use/UI automation is prohibited for this session.
-- Previous public main before claim: `6d530850a93915cf0b3091d2357e538852f073c3`.
-- Active assignment and branch/workspace: public evidence-only Xian P0 research and authorized protocol maintenance; repository main. No code, test, game, or production changes.
-- Latest durable research checkpoint: full current HANDOFF on public main, read in prior initialization; current checkpoint commit `6d530850a93915cf0b3091d2357e538852f073c3`.
-- Pending operations from previous sessions: none indicated after reconciliation. Latest repository-wide Pages run #171 completed successfully on main at the same SHA; no open PRs or issues were reported; no incomplete operation is recorded in HANDOFF. Dedicated Pages/deployment API endpoints and production observation were inaccessible through available tools and remain unverified.
-- Previous owner stop confirmation / reconciliation: user confirmed previous session “Ended or stopped”; refreshed main and current state; reconciled latest successful Actions run, no open PR/issues, and HANDOFF/current state.
-- Last event: ownership claimed for this laptop session on 1 December 2026.
-- Next action: update the master protocol with the user's desktop-use restriction, then continue permitted public Xian research and checkpoint.
-- Current scope: evidence-only Xian P0, subject to full HANDOFF and safeguards. Private repository remains limited to its exact three-request metadata-only sequence; no private content access. Do not use computer-use/UI automation while Codex desktop is running.
+- Environment: Windows laptop running Codex desktop. User is actively working and presenting; no local computer-use/UI automation is permitted.
+- Starting public main before claim: `6d530850a93915cf0b3091d2357e538852f073c3`.
+- Active assignment and branch/workspace: public evidence-only Xian P0 research and authorized protocol maintenance; repository main.
+- Latest durable research checkpoint: HANDOFF remains unchanged at its last verified research checkpoint; no qualifying new evidence has been established in this session. Latest operational checkpoint: Master Operating Protocol v2.1, commit `7140dfe9b78197014ae240c925806bff8a0bd0b1`.
+- Pending operations: none; all permitted writes have been verified. No code, test, production, or game-save operations.
+- Previous owner stop confirmation / reconciliation: user confirmed prior session “Ended or stopped”; refreshed main and state, reconciled completed Pages Actions run #171, no open PRs/issues, and the current HANDOFF.
+- Last event: v2.1 desktop-use restriction installed and verified on 1 December 2026.
+- Next action: continue genuinely distinct public Xian evidence routes using non-UI tools; preserve all existing exclusions and the P0 gate.
+- Current scope: evidence-only Xian P0 and other independently authorized Xian research. Do not use local computer-use/UI automation while Codex desktop is running. Private research repository content remains prohibited; the connected GitHub surface does not expose the exact three ordered metadata endpoints, so no private request was made.
 - Legacy research integration: blocked pending separate explicit access and confidentiality authorization.
-- No implementation, tests, or production actions authorized or performed.
+- No implementation, tests, or production actions performed.
 
 ## Update contract
 
