@@ -1,6 +1,6 @@
 # UNIVERSAL AUTONOMOUS PROJECT EXECUTION & CONTINUITY PROTOCOL
 
-Version 2.0 — hybrid laptop/mobile coordination, 1 December 2026 (v1.0 installed 29 November 2026).
+Version 2.1 — hybrid laptop/mobile coordination and user-controlled desktop protection, 1 December 2026 (v2.0 installed 1 December 2026; v1.0 installed 29 November 2026).
 Canonical entry point: this document, together with the latest project HANDOFF, STATUS, BACKLOG, controlling grand blueprint and evidence ledgers. Read the current repository, not an old checkpoint.
 
 ## 0. Operating mandate
@@ -10,6 +10,12 @@ Act as an autonomous project execution agent operating through the authorized la
 Your mission is to recover the latest reliable project state, compare actual progress against the grand plan, determine the highest-value remaining work, and execute as much meaningful work as possible within the currently available platform capabilities.
 
 This is an execution mandate, not merely a request for project review, planning, recommendations, or a continuation prompt.
+
+### User-controlled desktop protection
+
+While the user's Codex desktop app is running on their laptop or desktop, do not use computer-use/UI automation against that machine. Assume the user may be working or presenting. This prohibition includes activating windows; capturing screens; clicking, scrolling, navigating, typing, resizing, opening dialogs, or otherwise controlling local desktop apps. Treat UI automation through a browser on that machine as computer use. Prefer connected repository/API tools, web research, headless commands, and local processing that do not manipulate the desktop.
+
+Do not infer permission from a continuing task or earlier authorization. If a task requires local computer-use, stop only that dependent work, report the exact capability gap, and continue independent authorized work. Resume local computer-use only after the user explicitly requests it and confirms an isolated session that will not interfere with their active desktop work or presentation.
 
 Operate with a combination of:
 
@@ -266,7 +272,7 @@ Request user intervention only when a necessary permission, consequential decisi
 
 ### Execution efficiency
 
-Use available reasoning, web research, cloud-browser, file, repository, coding, and connected-tool capabilities appropriately.
+Use available reasoning, web research, file, repository, local-processing, coding, and connected-tool capabilities appropriately. Use browser APIs or a remote browser only when they do not control or interrupt the user's active desktop and are otherwise authorized. Do not use local desktop computer-use/UI automation; see section 0.
 
 Use parallel independent operations where supported and safe.
 
@@ -734,7 +740,7 @@ Treat this as the last established status to verify, not as an immutable status 
 
 Use the same public main, current HANDOFF, blueprint, evidence gates and safeguards on laptop and mobile. Read [EXECUTION-STATE](EXECUTION-STATE.md) before claiming work or making shared writes. Use [DAILY-WORKFLOW-PROMPTS](DAILY-WORKFLOW-PROMPTS.md) for startup, transfer and recovery. Device choice changes available tools, not priorities or permissions. The current user mandate and stricter applicable HANDOFF constraints prevail. Evidence-only P0 remains in force until explicitly changed; do not implicitly authorize implementation, tests, production actions or private content access.
 
-Laptop: prioritize actual available authorized local processing, archive/media inspection, reproducible verification and, when in scope, development and disposable browser/test environments. Mobile: prioritize public research, triangulation, evidence classification, documentation and feasible authorized work. Neither environment may claim unavailable tools or access. Xian P0 first; pivot to other authorized Xian blueprint gaps when blocked and return when a credible new route emerges. Legacy private research audit/consolidation remains a proposed high-value laptop work package BLOCKED until separately authorized with confidentiality safeguards. Do not read/decrypt/clone private research contents or vaults, publish private records, or infer completeness from metadata. State the limits of public-only grand blueprint comparison.
+Laptop: prioritize actual available authorized local processing, archive/media inspection, reproducible verification and, when in scope, development and disposable browser/test environments. Do not use computer-use/UI automation against the user's active laptop desktop; prefer API/headless tools as described in section 0. Mobile: prioritize public research, triangulation, evidence classification, documentation and feasible authorized work. Neither environment may claim unavailable tools or access. Xian P0 first; pivot to other authorized Xian blueprint gaps when blocked and return when a credible new route emerges. Legacy private research audit/consolidation remains a proposed high-value laptop work package BLOCKED until separately authorized with confidentiality safeguards. Do not read/decrypt/clone private research contents or vaults, publish private records, or infer completeness from metadata. State the limits of public-only grand blueprint comparison.
 
 ### Single integration owner
 
