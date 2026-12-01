@@ -3,7 +3,7 @@
 > Current verified release: PWA shell v26. Earlier candidate notes are historical; see the current handoff at the end.
 
 **Updated:** 1 December 2026
-**Next task:** P0 — pursue the original ITS GAME 2014 record for the newly found Asta–AK Interactive transaction; continue the three visual-provenance searches. All four P0 gates remain open.
+**Next task:** P0 — pursue genuinely new primary evidence connecting Asta with 8ternals/Astagames and continue the unfinished frame/build provenance routes. All four gates remain open.
 
 ## Start here
 
@@ -882,42 +882,22 @@ A future owner should refresh GitHub and the full protocol/HANDOFF first, claim 
 Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh main, the current protocol, EXECUTION-STATE and full HANDOFF before claiming; verify RELEASED/no pending before an expected-base non-force claim. Read the current branch HANDOFF and preserve every exclusion. Do not use computer-use/UI automation on an active desktop. Keep the scope evidence-only: no code, tests, production actions, game-save interaction or source-media copying. All four P0 gates above remain open. Compare only with the public Development Plan v5.1 and interface blueprint v1; the private grand blueprint is unavailable through the public-only connector. Do not make private requests, access private contents, or open `vault.json`. Continue only through genuinely new public sources, checkpoint meaningful results, verify exact remote readback, reassess termination, then release safely.
 
 
-## Research checkpoint — KOCCA export-report route (1 December 2026)
 
-### Newly verified publication and transaction reference
 
-A new public search route surfaced a searchable mirror of **콘텐츠 수출 실무 멘토링북 II: 게임 분야** (“Content Export Practical Mentoring Book II: Games”). The report’s own front matter and imprint identify it as KOCCA Research Report 14-20, dated October 2014 / issued 31 October 2014 by the Korea Creative Content Agency (KOCCA), ISBN 978-89-6514-380-2. The document is mirrored at [Dizzotv](https://www.dizzotv.com/nmb_data/files/media/kocca_3.pdf) and [Chosun Business News](https://businessnews.chosun.com/nmb_data/files/media/kocca_3.pdf); both copies contain the same report, so they are mirror locations, not independent publication records. The Myongji Economics Research Institute’s [2014 research-output page](https://www.mjuecon.org/clients) independently lists the same report under KOCCA.
+## Research reconciliation — duplicate-route correction (1 December 2026)
 
-On printed page 95, table II-17 (“Game overseas export consultation contract cases”) lists **PT.Asta Ananta Avinasi** as the overseas company, **AK Interactive** as the domestic company, **천하제일 거상** (the Korean title “The Great Merchant”) as the content, and a contract value of **US$300,000**. The table cites “ITS GAME 2014 in Korea (2014.6.19–6.20)” as its source. This is a dated report of a reported business case; the original signed contract and original event record were not inspected.
+The 2014 KOCCA export report, the ITS GAME contract case, and the Inven event coverage were already recorded in the starting HANDOFF under “Research checkpoint — AK Interactive / Asta publisher-video route” (30 November 2026). This session re-opened and re-found that material, but it was not a new source route or new evidence. The preceding checkpoint’s “newly verified” framing is withdrawn; the earlier record remains the authoritative history. No P0 gate changed.
 
-### Evidence limits and classification
+### Newly screened official registry path
 
-- This is new, dated evidence that the report associates PT.Asta Ananta Avinasi with AK Interactive and a Great Merchant content transaction in a 2014 Korean games-export context.
-- The report does not name 8ternals or Astagames. Text searches within the PDF for “8ternals” and “Indonesia” produced no match; that scoped extraction result does not establish absence elsewhere or in other records.
-- “PT” suggests an Indonesian company form, but no registry record for this specific entity was obtained; do not treat the abbreviation or the report’s “overseas company” column as independent legal-jurisdiction verification.
-- The report does not identify an Indonesian server, later Episode 2 operator, a particular game build/patch, KOCCA/WelCon artwork, or any captured image. Do not transfer this transaction to the 2015 Indonesian Episode 2 launch without a linking source.
-- The report’s content is primary-document material in a third-party-hosted mirror; the original contract, original ITS GAME record and a KOCCA-hosted catalog copy remain unverified. Searches for the report ID, ISBN and exact table title on the official KOCCA domain did not surface an official catalog copy.
-- An official Indonesian AHU company-profile portal is newly identified at [ahu.go.id/pencarian/profil-pt](https://ahu.go.id/pencarian/profil-pt). The indexed form is public, but direct page reads timed out in this tool. The [official AHU guide](https://panduan.ahu.go.id/doku.php?id=perseroan_terbatas) describes public PT-name search and cautions that displayed matches are current-at-query; no target company result was retrieved, and no CAPTCHA was solved or bypassed.
+A new lead pointed to the Indonesian Directorate General of General Legal Administration (AHU) public company-profile route: [AHU company-profile search](https://ahu.go.id/pencarian/profil-pt) and the [official PT guidance page](https://panduan.ahu.go.id/doku.php?id=perseroan_terbatas). The indexed government page describes name/profile search, but the public reader could not retrieve the exact target query for “PT Asta Ananta Avinasi.” No company record was returned, no form was submitted, and no access challenge was solved or bypassed. This is an access limitation, not evidence of absence, legal status, or corporate identity. Do not retry the same AHU URL without a genuinely new access path or authorized tool.
 
-Queries that surfaced and checked this route included `"콘텐츠 수출 실무 멘토링북 II" filetype:pdf`, `"PT.Asta Ananta Avinasi" "AK Interactive"`, and official-domain searches for KOCCA Research Report 14-20, ISBN 978-89-6514-380-2, and the table title. Preserve the distinction between the report’s named parties and unverified legal, brand, server, and build relationships.
+### Current P0 state and next task
 
-### P0 and public-plan reassessment
+All four P0 gates remain open: `syw0179.bmp` has no verified capture/build link; KOCCA/WelCon art has no dated Indonesian/build provenance; the 19 May 2016 Urashima tutorial has no verified frames; and the Asta/8ternals/Astagames relationship remains unproven. The already-recorded 2014 AK Interactive transaction is not a link to 8ternals or Astagames and does not identify the 2015 Indonesian Episode 2 operator, server, build, or KOCCA artwork. Preserve the earlier client/region distinctions and all prior HANDOFF exclusions.
 
-All four P0 gates remain open:
-
-1. `syw0179.bmp` still lacks image-specific capture/session provenance and a verified Indonesian build link.
-2. KOCCA/WelCon art still lacks dated Indonesian/build provenance; this report neither identifies nor dates those assets.
-3. The 19 May 2016 Urashima tutorial still has no verified frames or continuous playback.
-4. The report partially supports a 2014 Asta Ananta Avinasi–AK Interactive–Great Merchant transaction, but the Asta/8ternals/Astagames relationship remains unproven.
-
-Against only the accessible public Development Plan v5.1 and interface blueprint v1, this does not change the scene-first implementation comparison or the open version-linked visual gate. The dated transaction does not validate screen geometry, client identity, or art provenance. Physical-device and broader keyboard/accessibility checks also remain open. The private grand blueprint remains inaccessible through the public-only GitHub connector; no comparison with it is claimed.
-
-No code, tests, UI, assets, rules, production data, game save, private repository, or source media was changed or copied. Preserve all earlier HANDOFF exclusions and keep Indonesian/BolehGame, Indonesian Episode 2/8ternals, Global/International, Korea, Taiwan/Hong Kong, USA and unidentified/mixed-source evidence separate.
-
-### Termination and next queue
-
-This finding is a meaningful partial identity lead, not a P0 closure. Continue with a new public-source route to the original ITS GAME 2014 buyer/contract record or an official AK Interactive / Indonesian corporate source that could connect Asta to 8ternals or Astagames. Continue the independent capture/build searches without retrying the exact blocked feeds, archive endpoints, platform indexes or current AHU page unless a genuinely new access path appears. The new AHU portal can be revisited only through an authorized public interface; do not bypass its CAPTCHA. Preserve the protocol’s termination test and do not infer evidence absence from these access outcomes.
+Continue only on genuinely new public routes. Do not repeat the KOCCA report, ITS GAME/Inven/GameMeca coverage, or the AHU query unless a new public access path appears. Reassess termination using the complete protocol; do not infer absence from blocked or empty results.
 
 ### Updated mobile bootstrap
 
-Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh public main, current protocol, branch EXECUTION-STATE and full HANDOFF before claiming; verify RELEASED/no pending and use an expected-base non-force update. The latest public branch contains a KOCCA Report 14-20 reference: its 2014 table reports PT.Asta Ananta Avinasi / AK Interactive / The Great Merchant / US$300,000, sourced to ITS GAME 2014. This partially documents an Asta–AK Interactive transaction; it does not prove a link to 8ternals or Astagames and does not identify an Indonesian server/build. Keep all four P0 gates open, all server/client evidence separate, and every HANDOFF exclusion intact. Compare only with public Development Plan v5.1 and interface blueprint v1; do not claim comparison with the inaccessible private grand blueprint. No desktop UI automation, code, tests, production actions, save interaction, private requests/content, or source-media copying. Continue via genuinely new public sources, checkpoint qualifying progress, verify remote readback, reassess termination, and release safely.
+Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh main, the current protocol, branch EXECUTION-STATE and complete HANDOFF before claiming; verify RELEASED/no pending and use an expected-base non-force update. All four P0 gates remain open. The 2014 KOCCA report and ITS GAME/Inven coverage were already documented in the 30 November handoff; this session’s reinspection is not new evidence. The AHU public company search was newly identified but the exact target query was inaccessible; do not infer anything about company status from that failure. Preserve every HANDOFF exclusion and server/client separation. Compare only with public Development Plan v5.1 and interface blueprint v1, not the inaccessible private grand blueprint. No desktop UI automation, code, tests, production actions, save interaction, private requests/content, or source-media copying. Pursue only genuinely new public sources, checkpoint qualifying progress, verify readback, reassess termination, and release safely.
