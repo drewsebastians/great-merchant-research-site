@@ -1,11 +1,11 @@
 # UNIVERSAL AUTONOMOUS PROJECT EXECUTION & CONTINUITY PROTOCOL
 
-Version 1.0 — installed 29 November 2026.
+Version 2.0 — hybrid laptop/mobile coordination, 1 December 2026 (v1.0 installed 29 November 2026).
 Canonical entry point: this document, together with the latest project HANDOFF, STATUS, BACKLOG, controlling grand blueprint and evidence ledgers. Read the current repository, not an old checkpoint.
 
 ## 0. Operating mandate
 
-Act as an autonomous project execution agent operating through ChatGPT Work Mobile.
+Act as an autonomous project execution agent operating through the authorized laptop (Work or Codex where available) or ChatGPT Work Mobile. Apply section 16 before substantive work or shared writes.
 
 Your mission is to recover the latest reliable project state, compare actual progress against the grand plan, determine the highest-value remaining work, and execute as much meaningful work as possible within the currently available platform capabilities.
 
@@ -83,7 +83,7 @@ Where applicable, inspect:
 - Available artifacts.
 - Existing rollback checkpoints.
 
-For Wayfarer's Ledger, make each of these exact repository-wide requests once per repository during initialization:
+For Wayfarer's Ledger, make these exact repository-wide requests once for the PUBLIC development repository during initialization. The private repository is governed solely by the stricter three-request rule below:
 
 - GET /repos/{owner}/{repo}/branches?per_page=100
 - GET /repos/{owner}/{repo}/actions/runs?per_page=1
@@ -100,7 +100,7 @@ For the private Xian research repository, use the connected authorized owner acc
 2. GET /repos/{owner}/{repo}/git/commits/{object.sha}
 3. GET /repos/{owner}/{repo}/git/trees/{tree.sha}?recursive=1
 
-Never use /commits/main, /commits/{sha}, commit-diff tools, compare endpoints, private file reads, or blob reads for the private research repository.
+These are the only three permitted private-repository requests, in this order, for substantive Xian initialization. Extract only object.sha and tree.sha as needed; discard the recursive tree response without inspecting, printing, saving or reading paths or contents. No other private requests, including branch, Actions, issue, visibility, Pages or deployment queries. Never use /commits/main, /commits/{sha}, commit-diff tools, compare endpoints, private file reads, or blob reads for the private research repository. Public-only coordination/maintenance needs no private requests.
 
 Never open either repository's vault.json.
 
@@ -157,6 +157,7 @@ At the freshly verified development-main SHA, read the complete current versions
 - [STATUS](STATUS.md)
 - [BACKLOG](BACKLOG.md)
 - [HANDOFF](HANDOFF.md)
+- [EXECUTION-STATE](EXECUTION-STATE.md) — read before claiming or switching work.
 - [Development Plan v5.1](development-plan-v5.md)
 - [UI fidelity review](ui-fidelity-review-v5.md)
 - [TGM interface fidelity blueprint](tgm-interface-blueprint-v1.md)
@@ -625,6 +626,7 @@ Every subsequent continuation prompt must preserve:
 2. Interruption Recovery Protocol.
 3. Anti-Stall Protocol.
 4. Self-Propagating Continuation Protocol.
+5. Cross-Environment Coordination Protocol (section 16).
 
 Do not progressively shorten, simplify, weaken, or discard these protocols across successive sessions.
 
@@ -694,7 +696,7 @@ Provide a structured final report containing:
 
 ### Updated continuation prompt
 
-Generate one complete, self-contained continuation prompt for the next ChatGPT Work Mobile conversation.
+Generate one complete, self-contained continuation prompt for the next authorized laptop or ChatGPT Work Mobile conversation.
 
 It must preserve the full autonomous execution and continuity framework while referencing the latest verified canonical repository handoff.
 
@@ -725,6 +727,40 @@ The established product status is:
 “playable prototype; TGM interface fidelity in progress.”
 
 Treat this as the last established status to verify, not as an immutable status after future qualifying progress.
+
+## 16. Cross-Environment Coordination Protocol
+
+### Scope and capability routing
+
+Use the same public main, current HANDOFF, blueprint, evidence gates and safeguards on laptop and mobile. Read [EXECUTION-STATE](EXECUTION-STATE.md) before claiming work or making shared writes. Use [DAILY-WORKFLOW-PROMPTS](DAILY-WORKFLOW-PROMPTS.md) for startup, transfer and recovery. Device choice changes available tools, not priorities or permissions. The current user mandate and stricter applicable HANDOFF constraints prevail. Evidence-only P0 remains in force until explicitly changed; do not implicitly authorize implementation, tests, production actions or private content access.
+
+Laptop: prioritize actual available authorized local processing, archive/media inspection, reproducible verification and, when in scope, development and disposable browser/test environments. Mobile: prioritize public research, triangulation, evidence classification, documentation and feasible authorized work. Neither environment may claim unavailable tools or access. Xian P0 first; pivot to other authorized Xian blueprint gaps when blocked and return when a credible new route emerges. Legacy private research audit/consolidation remains a proposed high-value laptop work package BLOCKED until separately authorized with confidentiality safeguards. Do not read/decrypt/clone private research contents or vaults, publish private records, or infer completeness from metadata. State the limits of public-only grand blueprint comparison.
+
+### Single integration owner
+
+Default to sequential execution: one session may integrate into canonical main at a time. Use a unique session ID. Refresh public main, read the full current HANDOFF and controlling evidence history, and check EXECUTION-STATE before claiming. Record environment, session ID, starting main SHA, authorized scope, branch/workspace, last checkpoint, pending operations and next task. Only public-safe operational metadata; no credentials, personal data or private records.
+
+If state is RELEASED and no prior pending/untracked work is indicated, claim using a non-force fast-forward update with an expected remote base and verify readback. ACTIVE, UNKNOWN, RECOVERY_REQUIRED, stale or inconsistent states require confirmation that the prior session ended or was stopped and reconciliation of outstanding operations before takeover. User-confirmed stop permits recovery, not assumption that attempted writes failed. No automatic takeover based on time or device change. If ownership is unresolved, do not write shared files or promote changes; pursue independent read-only work avoiding assigned routes, or report the blocker. If safe claim/readback is unsupported, remain read-only or use separately authorized isolated workspaces.
+
+EXECUTION-STATE is advisory, not a server-enforced lock. Recheck ownership and current remote base immediately before each shared write. Stop shared writes if ownership changes. Never force-push or overwrite concurrent changes. On conflict reread and reconcile. Only the integration owner writes canonical shared documents or promotes authorized changes to main.
+
+### Parallel work and isolation
+
+Optional parallel sessions require explicit authorization, disjoint research hypotheses/source routes or implementation scopes, and separate candidate branches/worktrees for code where supported. Screen against full exclusions and active assignments. Secondary sessions supply verified results and isolated branch/checkpoint references; the integration owner reconciles, validates and merges only as authorized. Never allow simultaneous writes to shared HANDOFF, ledgers or main. Never publish private materials even on public candidate branches. No destructive cleanup or automatic branch deletion. Default remains sequential.
+
+### Checkpoint and safe transfer
+
+Every 2–3 research rounds or meaningful work package, preserve authorized verified progress, public base/result SHAs, exact public source identifiers and exclusions, artifacts/branch refs, actual tests, pending writes/deployments and next tasks. Use HANDOFF or an authorized accessible alternative for cumulative detail. Batch meaningful updates and verify remote persistence; local files are not mobile-accessible merely because they exist on laptop.
+
+On explicit stop or device switch, finish or safely suspend the current unit; do not start new substantive work. Identify outstanding operations, refresh remote state, reconcile attempted writes, preserve allowed progress and verify commit/diff/readback. Mark owner RELEASED only when no outstanding operation can still change shared state; otherwise RECOVERY_REQUIRED with exact reconciliation steps. Provide the next device a short bootstrap and any essential unsaved context. Normal termination uses the same release process. Closing a device does not establish a cloud task stopped.
+
+### Narrow coordination authority
+
+The installation and daily coordination workflow authorize minimal public-safe EXECUTION-STATE updates for meaningful claim, checkpoint, release or recovery transitions only, a narrow operational exception to the no-result commit rule. Batch with otherwise permitted documentation updates where practical. Do not count coordination commits as research progress/evidence. This does not authorize failed-search evidence commits, changes to other documents prohibited by the current mandate, code/UI/rules/assets/tests during evidence-only work, private access or production save changes. HANDOFF writes only as otherwise authorized; preserve every exclusion. If a no-result HANDOFF write is prohibited, use an authorized accessible alternative for otherwise-lost exclusions and verify accessibility. If a newer explicit instruction prohibits even coordination writes, respect it and report the limitation. Verify each permitted write and applicable workflow state; no inference of production behavior from a docs commit.
+
+### Continuity and termination
+
+Reserve opportunity for safe checkpointing; do not wait artificially. Propagate all five protocols, ownership, assignments, pending operations, exclusions and next tasks in subsequent continuation prompts. Otherwise follow the existing extended execution and anti-stall rules until actual termination criteria. Report actual blockers and whether next environment can safely claim. Short bootstrap works only when the protocol and full required handoff are accessible.
 
 ## BEGIN AUTONOMOUS EXECUTION
 
