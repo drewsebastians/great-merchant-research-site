@@ -5,19 +5,19 @@ Advisory coordination metadata, not an enforced lock or evidence ledger. Use cur
 
 ## Current coordination record
 
-- State: ACTIVE — previous session stop confirmed by the user; outstanding work reconciled before takeover.
-- Integration owner / session ID: Codex laptop / laptop-20261201010704-a22f16.
-- Environment: Windows laptop running Codex desktop. User is actively working and presenting; no local computer-use/UI automation is permitted.
-- Starting public main before claim: `6d530850a93915cf0b3091d2357e538852f073c3`.
-- Active assignment and branch/workspace: public evidence-only Xian P0 research and authorized protocol maintenance; repository main.
-- Latest durable research checkpoint: HANDOFF remains unchanged at its last verified research checkpoint; no qualifying new evidence has been established in this session. Latest operational checkpoint: Master Operating Protocol v2.1, commit `7140dfe9b78197014ae240c925806bff8a0bd0b1`.
-- Pending operations: none; all permitted writes have been verified. No code, test, production, or game-save operations.
-- Previous owner stop confirmation / reconciliation: user confirmed prior session “Ended or stopped”; refreshed main and state, reconciled completed Pages Actions run #171, no open PRs/issues, and the current HANDOFF.
-- Last event: v2.1 desktop-use restriction installed and verified on 1 December 2026.
-- Next action: continue genuinely distinct public Xian evidence routes using non-UI tools; preserve all existing exclusions and the P0 gate.
-- Current scope: evidence-only Xian P0 and other independently authorized Xian research. Do not use local computer-use/UI automation while Codex desktop is running. Private research repository content remains prohibited; the connected GitHub surface does not expose the exact three ordered metadata endpoints, so no private request was made.
-- Legacy research integration: blocked pending separate explicit access and confidentiality authorization.
-- No implementation, tests, or production actions performed.
+- State: RELEASED — no outstanding operation can still write to shared state.
+- Integration owner / session ID: none; completed session laptop-20261201010704-a22f16.
+- Environment: Windows laptop running Codex desktop. The user's active desktop remains off limits to computer-use/UI automation.
+- Public main at release: `f2035896f74ce3342a11e760532c342add59bf39`.
+- Assignment completed: public evidence-only Xian P0 research-route screening and authorized operating-protocol update; no isolated branch/workspace.
+- Latest durable research checkpoint: HANDOFF remains unchanged at its previous verified evidence checkpoint because this session found no qualifying new evidence. Master Operating Protocol v2.1 is verified in public main; session checkpoint is this release record.
+- Pending operations: none. All protocol and coordination writes completed and verified. No code, tests, deployment, production, or game-save operations.
+- Previous owner stop confirmation / reconciliation: user confirmed the preceding session “Ended or stopped”; latest main and ACTIVE state were refreshed before this session, and current main/state were refreshed again before release.
+- Last event: public research routes screened without recovering a qualifying build-linked frame; desktop-use safeguard installed in protocol v2.1.
+- Next action: resume from current public main and the full HANDOFF; seek a genuinely new primary route linking the leading gameplay candidate `syw0179.bmp` to its exact Indonesian Episode 2 capture session/build. Do not repeat screened or excluded routes.
+- Current scope: evidence-only Xian research. No local computer-use/UI automation while Codex desktop is running. Private research repository content remains prohibited. The current connected GitHub surface did not expose the exact three ordered metadata endpoints; no private request was made. Do not infer absence from this limitation.
+- Other blocker: legacy research integration remains blocked pending separate explicit access and confidentiality authorization.
+- No implementation, tests, production actions, or game-save interaction performed.
 
 ## Update contract
 
