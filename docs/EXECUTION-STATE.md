@@ -4,20 +4,20 @@ Schema v2 — companion to [Master Operating Protocol v2.3](MASTER-OPERATING-PRO
 
 ## Current coordination record
 
-- State: ACTIVE — the prior session is verified RELEASED with no pending operations; this session has claimed the integration window for authorized private work.
-- Current integration owner / session ID: `chatgpt-work-20261202-legacy-integration-04` (active; no prior operation remains outstanding).
+- State: RELEASED — this session completed a bounded private integration checkpoint, persisted it to the private destination, and verified exact readback; no operations remain pending.
+- Current integration owner / session ID: `chatgpt-work-20261202-legacy-integration-04` (released; no pending operations).
 - Environment: ChatGPT Work, connected repository-owner account, designated private Library destination, and isolated execution; no desktop UI automation.
 - Starting public main: `d390f94ffd43093d2564133934d0fbf5c8a45e2a`.
-- Release base verified before this state update: `1480387c0748598c79a7504896d1bcf9038703c6`.
+- Release base verified before this state update: `d67c15208acd25a3451371789f5c6c009bdd66a3`.
 - Work branch: none for canonical documentation; detailed private integration work remains in the designated private Library destination. The original private research repository remains read-only.
-- Previous owner/release verified: `chatgpt-work-20261202-legacy-integration-03`, RELEASED with no pending operations on the starting main.
+- Previous owner/release verified: `chatgpt-work-20261202-legacy-integration-03`, RELEASED with no pending operations before this session claimed the integration window.
 - Assignment: resume bounded B2 source-to-claim reconciliation; check cited source bodies before B4 private P0 reassessment; continue B3 feature/evidence mapping without transferring Korean gameplay claims to Xian. Detailed findings stay private.
-- Private phase status: B0 complete; B1 partial; B2 in progress; B3 feature-level boundary established and further mapping in progress; B4 pending source-body checks; B5 pending; B6 physical laptop/mobile retrieval unverified.
+- Private phase status: B0 complete; B1 partial; B2 in progress; B3 feature/evidence boundary reaffirmed; B4 source eligibility reviewed for one gap, which remains open; B5 pending; B6 physical laptop/mobile retrieval unverified.
 - Privacy boundary: no vault was accessed; no private source text, IDs, claims, media, or detailed findings are present here. No private-derived public specification is proposed.
 - Public workstream A: all four P0 gates remain open. Workstream C was not selected while secure private integration is feasible. Workstream D remains planning only; game implementation, tests, and production/save actions remain outside scope.
-- Latest verified checkpoint: prior private integration checkpoint read at its current Library version; private source snapshot metadata and the non-vault inventory were reverified. Specific refs and findings remain in the private destination.
-- Pending operations: none at claim. No repository write or private checkpoint write is currently in flight.
-- Next action: inspect a bounded batch of claims not assigned to the article registry against the article prose and cited source bodies, then checkpoint the classification privately; only afterward reassess the related P0 gap.
+- Latest verified checkpoint: private integration checkpoint persisted and its full readback matched exactly; current source snapshot and accessible non-vault scope were refreshed. Detailed refs and findings remain in the private destination.
+- Pending operations: none at release. The private checkpoint write is complete and read back; no repository write or other operation is in flight.
+- Next action: a new session must refresh the protocol, ownership state, HANDOFF/plans, private snapshot, and private checkpoint before acquiring ownership; then continue bounded private B2/B4 integration and B3 feature/evidence reconciliation under the same confidentiality and scope boundaries.
 - Public production rendering was not independently verified through the supported GitHub deployment fetch surface. No production action occurred.
 
 ## Update contract
