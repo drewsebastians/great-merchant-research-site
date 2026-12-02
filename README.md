@@ -21,6 +21,8 @@ Then open http://localhost:8000/game/.
 - Backlog: docs/BACKLOG.md
 - Handoff: docs/HANDOFF.md
 - [Master Operating Protocol](docs/MASTER-OPERATING-PROTOCOL.md) — read this first for autonomous ChatGPT Work sessions; refresh the repository and follow the current handoff.
+- [Knowledge Base Index](docs/KNOWLEDGE-BASE-INDEX.md) — public research navigation and private-access boundaries.
+- [Research Coverage Matrix](docs/RESEARCH-COVERAGE-MATRIX.md) — evidence gaps and workstream priorities.
 - [Execution state](docs/EXECUTION-STATE.md) — shared laptop/mobile ownership and recovery coordination.
 - [Daily workflow prompts](docs/DAILY-WORKFLOW-PROMPTS.md) — start, switch and recover from either environment.
 

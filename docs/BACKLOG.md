@@ -227,3 +227,17 @@ The rollback checkpoint is `checkpoint/pre-keyboard-window-focus-pass-2026-11-28
 ### New public-route search — 28 November 2026
 
 The newly inspected Duniaku, Lasthero and XianTGMIndo routes did not expose an inspectable frame linked to a known or reasonably narrowed build. A RepeatLoop patch article is explicitly International-context and text-only. No interface change is supported; keep the evidence task open and preserve the region categories. Details and access limits are in the [evidence ledger](hud-readability-evidence-2026-11-28.md).
+
+
+## Strategic research portfolio — 2 December 2026
+
+Governance-only mapping; no previous completion boxes or evidence acceptance criteria changed. See [Research Coverage Matrix](RESEARCH-COVERAGE-MATRIX.md) and [Knowledge Base Index](KNOWLEDGE-BASE-INDEX.md).
+
+- [x] Consolidate latest released public research HANDOFF and state-only release snapshots into canonical public knowledge navigation.
+- [x] Install v2.2 research-efficiency, knowledge-consolidation and dynamic workstream routing, retaining the prior five protocols.
+- [ ] A (P0): close four open provenance gates only through qualifying independent evidence; see matrix A1–A4.
+- [ ] B (P0 proposed): private legacy inventory, deduplication and full blueprint mapping — BLOCKED pending explicit private access authorization and supported private workspace.
+- [ ] C (P1 independent evidence-only): use genuinely new public routes to establish version-scoped history, UI, geography, economy, trade, mercenary, combat, inventory, production, quest, guild and progression gaps; return to P0 on credible leads. Update public coverage where authorized.
+- [ ] D (P1 independent development/QA): prepare dependency/acceptance mapping; actual physical-device, broader keyboard/screen-reader and offline validation or original prototype implementation requires separate authorization. Do not run tests or change production under evidence-only scope.
+
+Do not interpret workstream effort shares as measured progress or permission to bypass safeguards. Preserve all earlier backlog history; the full private blueprint has not been audited.

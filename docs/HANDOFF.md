@@ -2,8 +2,8 @@
 
 > Current verified release: PWA shell v26. Earlier candidate notes are historical; see the current handoff at the end.
 
-**Updated:** 30 November 2026
-**Next task:** P0 — continue searching for an inspectable Xian frame tied to a known or narrowed build; fidelity gate stays open
+**Updated:** 2 December 2026
+**Next task:** Apply v2.2 gap-based research; P0 first when genuinely new routes exist, otherwise independent authorized public Xian research/consolidation. All four P0 gates remain open.
 
 ## Start here
 
@@ -740,3 +740,233 @@ Continue Wayfarer’s Ledger under the complete current Master Operating Protoco
 
 **Mobile bootstrap:** Read the current protocol, EXECUTION-STATE, and full HANDOFF first. P0 is still open. The latest checkpoint adds only secondary Asta–Xian leads and records public source-route limits; it does not close any gate. Continue with new public evidence routes and release ownership after a verified checkpoint.
 
+
+
+## Current desktop recovery checkpoint — 1 December 2026
+
+Session: desktop-codex-20261201T044146Z-01 on isolated branch codex/desktop-20261201T044146Z-research, based on public main 41c2aba39fe5eb521ef7e4323dddb28f312012a6. This is an operational route checkpoint, separate from qualifying research evidence. Evidence-only scope remains in force; no code, tests, production actions, or game-save interaction were performed.
+
+### New public route outcomes
+
+- Google Play and Apple App Store exact-term searches did not surface a relevant publisher or app record; results were generic store pages. This is an index-search outcome, not evidence that no listing exists.
+- Korean news-portal searches for Naver News and Daum were blocked by robots.txt. No article body or registry material was read.
+- Exact-title searches on Twitch, Naver TV, Kakao TV, and SOOP/Afreeca did not return the 19 May 2016 Urashima tutorial. No frames were verified.
+- Kaskus and Reddit searches for Xian Episode 2, 8ternals, syw0179.bmp, and Urashima returned no result. Do not infer absence from search results.
+- Searches on the current Komdigi domain for Asta/8ternals/Astagames surfaced unrelated ministry pages, not a PSE or corporate record. This was search-engine discovery, not a direct registry query.
+- The Memento/MemGator time-map endpoint for the July 2016 source article was inaccessible through the connected web tool. Exact-term searches on Archive.ph/Archive.is returned no result. These outcomes do not establish whether any archive has a copy.
+- A fresh LinkedIn query returned only profiles already recorded in HANDOFF; it produced no new identity statement.
+- No new source raised any P0 item to the required proof standard. These route outcomes are not evidence of absence.
+
+### P0 reassessment
+
+1. syw0179.bmp still has no verified image-specific Indonesia capture/session date or client build.
+2. KOCCA artwork still lacks dated Indonesian/build provenance.
+3. The 19 May 2016 tutorial remains metadata-only with no verified frames or continuous playback.
+4. The Asta / 8ternals / Astagames relationship remains unproven. Previously recorded Optimaks and LinkedIn references remain secondary leads only.
+
+Preserve every earlier HANDOFF exclusion and all server/client distinctions. Do not use publication dates, thumbnails, filenames, language, or related screenshots as a substitute for source-specific provenance.
+
+### Termination and repository boundary
+
+The cumulative HANDOFF already records more than 15 public route families. This session added independent store, regional-news, video-platform, forum, regulator-index, and archive-aggregator routes. The remaining high-value proof paths require original media/asset records, an authoritative corporate filing, or an accessible first-party video/archive source. Those are not available through the currently connected public tools. This session therefore stops at an actual access boundary; the project and all four P0 gates remain open.
+
+Main remains unchanged at 41c2aba39fe5eb521ef7e4323dddb28f312012a6, and main EXECUTION-STATE remains RELEASED. The latest observed run 46565955969 completed successfully on that main commit, including its Pages deploy job, before this session began. This session did not update main or initiate a production workflow. Checkpoint and release state are isolated to this branch so the no-production-actions constraint is respected.
+
+### Updated complete continuation prompt
+
+Continue Wayfarer’s Ledger in Codex Desktop or on mobile. Refresh public main and read the current Master Operating Protocol, main EXECUTION-STATE, and full HANDOFF before claiming work. Main is RELEASED at 41c2aba39fe5eb521ef7e4323dddb28f312012a6; the current isolated research branch is codex/desktop-20261201T044146Z-research. Read its EXECUTION-STATE and HANDOFF for the latest route checkpoint. Do not promote branch changes to main while the no-production-actions constraint applies; main documentation commits have launched a GitHub Pages deploy job. Do not use UI automation on an active Codex desktop. Stay evidence-only: no code, tests, production actions, or game-save interaction. All four P0 issues listed above remain open. Preserve all HANDOFF exclusions and server/client boundaries. Compare only with the authorized public Development Plan v5.1 and interface blueprint; do not claim comparison with the inaccessible private grand blueprint. Use only genuinely new public routes, record scope and limitations, and never infer from dates, filenames, thumbnails, language, or mirrors. The connected GitHub tool supports public repositories only; make no private request unless a connected tool explicitly supports private access. If supported, make exactly the three ordered metadata requests authorized by the user, discard the recursive tree without inspecting it, and never access private contents or vault.json. Checkpoint meaningful evidence, verify readback, reassess, and release ownership safely when no operation is pending.
+
+**Mobile bootstrap:** Refresh main, then open the isolated branch link and read its full HANDOFF and EXECUTION-STATE. P0 is open. Continue only through genuinely new public evidence routes; keep main unchanged under the no-production-actions constraint.
+
+
+## Current desktop recovery checkpoint — 1 December 2026
+
+Session: `desktop-codex-20261201054027UTCZ-02` on isolated branch `codex/desktop-20261201054027UTCZ-research`. This additive research/continuity checkpoint is confined to that branch. Public main remains `41c2aba39fe5eb521ef7e4323dddb28f312012a6`. Scope remains evidence-only: no code, tests, production action, game-save interaction, or desktop UI automation.
+
+### Refresh and controlling-document review
+
+- Refreshed public main and confirmed it is still `41c2aba39fe5eb521ef7e4323dddb28f312012a6`; main `EXECUTION-STATE.md` says RELEASED with no pending operation. The isolated branch remains ACTIVE under this session at the time this HANDOFF checkpoint is prepared, with no pending operation.
+- The exact repository-wide Actions request returned run `46565955969`, completed successfully on main at `41c2aba39fe5eb521ef7e4323dddb28f312012a6`. No workflow was started by this evidence-only session.
+- Re-read the complete current protocol v2.1 (blob `d6b0c122f583282048ab3f7fb1d46511d885e41f`), the full isolated-branch HANDOFF, main and branch EXECUTION-STATE, README, STATUS, BACKLOG, Development Plan v5.1, UI fidelity review, TGM interface blueprint v1, complete HUD evidence ledger, Inventory/Status evidence note, and Daily Workflow Prompts. The current public docs are at main SHA above.
+- The connected GitHub resource surface explicitly accepts approved public GitHub resources only. No private repository request was made and no private contents or `vault.json` were accessed.
+
+### New public identity lead
+
+A targeted professional-profile search surfaced a separate LinkedIn profile for Jullius Kencana. The indexed profile self-reports a PT Asta Ananta Avinasi Web Developer role from March through October 2015 and describes website/database maintenance. The public profile URL is [id.linkedin.com/in/juliuskencana](https://id.linkedin.com/in/juliuskencana). A direct open returned HTTP 429, so the profile body was not independently read; the finding is an indexed, self-reported secondary lead. The excerpt names no domain, 8ternals, Astagames, Xian, or game-publishing duty. It therefore adds no legal-entity or brand connection and does not change the Asta/8ternals/Astagames P0 status. Do not contact the profile owner or use this lead as corporate proof.
+
+A targeted query for official company/social profiles surfaced no qualifying first-party identity statement. Search-index outcomes do not establish that no such profile exists. A separate urlscan.io query route was inaccessible through the connected search reader; no scan record or archived page was obtained. No failed-route outcome is promoted as evidence of absence.
+
+### P0 and public-plan reassessment
+
+All four P0 gates remain open:
+
+1. `syw0179.bmp` remains a directly inspected gameplay/Hanyang HUD candidate with no image-specific capture date, source attribution, or verified build link. The companion `Ver 2.6213` screens in the same July 2016 article remain tentative same-article context only; Global `V26213` is a separate region/version record.
+2. KOCCA/WelCon attachments remain Korean catalog artwork: a logo and character illustration, neither gameplay, with no dated Indonesian or build provenance.
+3. The 19 May 2016 Urashima tutorial remains metadata-only; no frames, continuous playback, capture/session date, server, or build were verified.
+4. The Asta / 8ternals / Astagames relationship remains unproven. Optimaks, LinkedIn, business-directory and promotional references remain secondary/contextual leads.
+
+Comparison is limited to the authorized public Development Plan v5.1 and interface blueprint v1. Their scene-first shell, broad client zones, separate modes, command surface, playable loop, recorded comparison, and original/licensed asset requirements have implementation evidence. Blueprint gate item 7 remains open: useful Xian frames are not tied to a known/reasonably narrowed build, and window treatment/lower-HUD proportions remain unresolved. Physical-device and broader keyboard/accessibility checks also remain open. The product description stays “playable prototype; TGM interface fidelity in progress.” The private grand blueprint remains unavailable through the public-only connector; no complete grand-blueprint comparison is claimed.
+
+All cumulative HANDOFF exclusions and client/region distinctions remain in force. This checkpoint changes no evidence ledger, STATUS, BACKLOG, plan, blueprint, code, UI, assets, rules, production data, or private material. Main remains unchanged.
+
+### Termination and next queue
+
+The cumulative HANDOFF already records more than 15 distinct public route families. This continuation tested a new profile-discovery route and a separate public scan-index route; neither exposed primary evidence. The remaining P0 requirements need original media/provenance or authoritative legal/brand records that are not available through the current connected public research surface. No other unfinished public-plan task can be advanced under the current evidence-only/no-tests/no-production restrictions without a new authoritative source or a physical-device workflow. Stop at this actual access boundary, with all P0 and fidelity gates open; this is not a claim that evidence does not exist.
+
+The next owner should look only for a genuinely new independent public source: an original image/video copy with image-level session/build attribution, a first-party dated KOCCA/Indonesia asset record, verified Urashima footage, or a primary corporate/brand filing. Do not repeat sources or exact blocked routes already excluded in this HANDOFF.
+
+### Complete continuation prompt
+
+Continue Wayfarer’s Ledger autonomously in Codex Desktop or ChatGPT Work Mobile under the current public [Master Operating Protocol v2.1](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Begin by refreshing public GitHub, then read current main and branch EXECUTION-STATE, the complete current protocol, full branch HANDOFF, README, STATUS, BACKLOG, Development Plan v5.1, UI fidelity review, interface blueprint, complete HUD evidence ledger, Inventory/Status evidence, Daily Workflow Prompts, and any newly referenced controlling documents. Reconcile ownership and pending operations before writing. Never infer release/current state from this checkpoint alone.
+
+Do not use computer-use or UI automation on an active desktop. Keep evidence-only scope: no code, tests, production actions, game-save interaction, or source-media copying. Preserve every HANDOFF exclusion and keep Indonesian/BolehGame, Indonesian Episode 2/8ternals, Global, International, Korea, Taiwan, official Hong Kong, Hong Kong private servers, USA, and unidentified/mixed sources separate. Distinguish publication date, capture/session date, server, build, and directly inspected pixels. Do not infer from titles, filenames, thumbnails, language, marketing labels, shared basenames, or article dates.
+
+P0 is open on (1) image-specific provenance/build linkage for `syw0179.bmp`, (2) dated Indonesian/build provenance for the KOCCA logo and character illustration, (3) verified frames and playback for the 19 May 2016 Urashima tutorial, and (4) primary proof connecting Asta, 8ternals, and Astagames. The new Jullius Kencana LinkedIn excerpt is a secondary, self-reported website-maintenance lead only: it does not identify a domain, Xian, 8ternals, or Astagames, and direct access returned 429. The Optimaks and prior LinkedIn findings remain secondary leads. No P0 gate has moved.
+
+Compare verified progress only with the authorized public Development Plan v5.1 and interface blueprint v1. Their public interface acceptance item 7 remains open; physical-device and broader accessibility checks remain open. The private grand blueprint is not accessible through the current public-only GitHub tool, so do not claim to have compared it. Make no private request unless a connected tool explicitly supports private access; if that changes, follow the protocol’s exact three ordered metadata requests, discard the recursive tree without inspecting it, and never read private contents or `vault.json`.
+
+Pursue only genuinely new, independent public routes. Avoid duplicate queries/mirrors and every exact exclusion in the full HANDOFF. Record only qualifying evidence or meaningful operational recovery. For permitted documentation writes, use an isolated branch and non-force expected-base update, inspect the proposed change, and verify exact remote readback; keep main unchanged while the no-production-actions constraint applies. Continue, checkpoint every 2–3 substantive rounds, reassess the termination criteria, and release ownership only after confirming no pending operation.
+
+### Mobile bootstrap
+
+Refresh public GitHub and read the current protocol, EXECUTION-STATE, controlling docs, and full HANDOFF at `codex/desktop-20261201054027UTCZ-research`. P0 and interface-fidelity item 7 remain open. The only new finding is an unverified LinkedIn excerpt about PT Asta website maintenance; it does not mention Xian, 8ternals, Astagames, or a domain. Continue only through genuinely new public evidence routes, preserve all exclusions, avoid private requests with the current public-only connector, and release ownership safely at termination.
+
+
+## Research checkpoint — public registry, archive and video routes (1 December 2026)
+
+Session: `desktop-codex-20261201T071752Z-01`, on the isolated branch `codex/desktop-20261201054027UTCZ-research`. This additive source-route checkpoint is operational handoff material, not qualifying research evidence. The session refreshed main at `41c2aba39fe5eb521ef7e4323dddb28f312012a6`, verified the branch released at `a7ee541f526161ae46e693419f06db7846aacb7d` with no pending operations, then claimed it using a non-force expected-base update. Claim commit: `ee45a6dbd50a8f36f9d7bc2edafb04e8175c5e4f`. Main remains unchanged.
+
+### Public Indonesian PSE registry route
+
+- The current official [Komdigi PSE search page](https://pse.komdigi.go.id/pse) exposes a “Cari PSE” keyword field. Its [official FAQ](https://pse.komdigi.go.id/pertanyaan-umum) says members of the public can view registered domestic and foreign PSE lists. The text-only web reader exposed the page and field but not interactive search results.
+- A bounded GET attempt to the candidate public endpoint `/api-public/tdpse?index=LOKAL_TERDAFTAR&page=1&hit_per_page=10&keyword=Astagames` could not be read: the connected web reader rejected the URL and a headless request failed with a DNS resolution error for `pse.komdigi.go.id`. No official registry result was obtained; this is an access limitation, not evidence of absence.
+- The separately maintained [PSEDB public repository](https://github.com/reinhart1010/psedb) describes itself as an unofficial static dataset based on the Ministry’s PSE data; its [README](https://github.com/reinhart1010/psedb/blob/main/README.md) warns that the mirror must be updated regularly. Its latest observed main commit was `dbe18cde612495fed6f00919ada0c7a1fcffcc0b`, dated 5 January 2026. At that exact commit, the targeted paths [`data/com/astagames.json`](https://github.com/reinhart1010/psedb/blob/dbe18cde612495fed6f00919ada0c7a1fcffcc0b/data/com/astagames.json), [`data/com/8ternals.json`](https://github.com/reinhart1010/psedb/blob/dbe18cde612495fed6f00919ada0c7a1fcffcc0b/data/com/8ternals.json), and [`data/com/astagames/tgm.json`](https://github.com/reinhart1010/psedb/blob/dbe18cde612495fed6f00919ada0c7a1fcffcc0b/data/com/astagames/tgm.json) each returned HTTP 404. The snapshot is unofficial and nearly eleven months older than this checkpoint. Missing files in that snapshot do not establish non-registration or a corporate/brand relationship.
+
+### Archive and source-feed routes
+
+- A new [Common Crawl index query](https://index.commoncrawl.org/CC-MAIN-2016-30-index?url=xiantgmindo.blogspot.com%2F2016%2F07%2Fgame-intro-xian-tgm-indonesia-episode-2.html&output=json) targeted the exact July 2016 article containing `syw0179.bmp`. The web reader could not access the index endpoint; a headless request failed DNS resolution. No crawl record or page content was retrieved.
+- The article host’s Blogger JSON feed was queried through separate `feeds/posts/default?alt=json&q=...` requests for `syw0179` and `QUEST NPC Japan URASHIMA`. Both feed endpoints were inaccessible through the web reader. No feed item, direct media link, or additional provenance was obtained.
+- The Internet Archive Advanced Search endpoint was attempted for the exact 19 May 2016 tutorial title and was inaccessible through the web reader; an exact-title `site:archive.org/details` search returned no results. Neither outcome establishes that no archived item exists. No tutorial player was opened and no frames were inspected.
+
+### Alternative media and official catalog searches
+
+- New exact-title searches on Niconico, Vimeo, Youku, Rumble and Odysee did not return the 19 May 2016 Urashima tutorial. No player or frame was inspected. These are index-search outcomes, not proof that a copy does not exist.
+- Official-domain searches for the KOCCA report title `콘텐츠 수출 실무 멘토링북 II` and for `Asta Ananta Avinasi` on `kocca.kr` returned no search results. This did not produce an official catalog attachment record or change the provenance of the previously inspected WelCon artwork.
+- A targeted Berita Negara search returned no indexed result; the Indonesian Supreme Court decision domain was blocked by robots.txt. Neither supplies a corporate filing.
+
+### Domain registration route
+
+- The official [ICANN registration lookup](https://lookup.icann.org/en/lookup) describes its tool as a real-time RDAP lookup with WHOIS fallback when needed. Specific dynamic lookups for `astagames.com` and `8ternals.com` did not return record content through the web reader. Direct RDAP requests also failed DNS resolution in the headless environment. No registrar, registrant, or historical ownership data was obtained; the Asta/8ternals/Astagames relationship remains unproven.
+
+### Evidence and blueprint reassessment
+
+All four P0 gates remain open:
+
+1. `syw0179.bmp` still lacks image-specific capture/session provenance and a verified Indonesian build link. The companion `Ver 2.6213` images remain tentative same-article context only; Global `V26213` remains a separate regional record.
+2. KOCCA/WelCon files remain a logo and character illustration without dated Indonesian/build provenance.
+3. The 19 May 2016 Urashima tutorial remains metadata-only; no frames or continuous playback were verified.
+4. Asta / 8ternals / Astagames identity remains unproven.
+
+The comparison remains limited to the accessible public Development Plan v5.1 and TGM interface blueprint v1; the public interface check for build-linked visual geometry/density remains open, as do physical-device and broader accessibility checks. The private grand blueprint is unavailable through the connected public-only GitHub surface, so no complete grand-blueprint comparison is claimed.
+
+All cumulative HANDOFF exclusions, date/capture/server/build distinctions, client separation and no-absence rules remain in force. This checkpoint changes no code, tests, UI, assets, rules, STATUS, BACKLOG, plan, blueprint, evidence ledger, production data or game save. No source media was copied. No private request or private-content access was made; the connected GitHub fetch surface is public-repository-only. Public main remains unchanged.
+
+### Termination and next queue
+
+This session tested new official-registry, static-data, archive/API, video-platform, KOCCA-catalog and domain-registration routes. The official dynamic registry and archive endpoints were unavailable to the current headless tools; the PSE mirror is stale; the video and catalog indexes surfaced no qualifying source. Further progress requires a newly accessible first-party registry response, original media with frame-level provenance, verified Urashima footage, or dated Indonesian/build-specific KOCCA material. This is a session stop at the current source-access boundary, not a conclusion that evidence does not exist.
+
+A future owner should refresh GitHub and the full protocol/HANDOFF first, claim only from a verified RELEASED state with no pending operation, and pursue only genuinely new independent public routes. Preserve every exclusion above and do not retry these exact failed routes without a new access path. Keep evidence-only scope; leave main, code, tests, production, saves and media untouched.
+
+### Updated mobile bootstrap
+
+Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh main, the current protocol, EXECUTION-STATE and full HANDOFF before claiming; verify RELEASED/no pending before an expected-base non-force claim. Read the current branch HANDOFF and preserve every exclusion. Do not use computer-use/UI automation on an active desktop. Keep the scope evidence-only: no code, tests, production actions, game-save interaction or source-media copying. All four P0 gates above remain open. Compare only with the public Development Plan v5.1 and interface blueprint v1; the private grand blueprint is unavailable through the public-only connector. Do not make private requests, access private contents, or open `vault.json`. Continue only through genuinely new public sources, checkpoint meaningful results, verify exact remote readback, reassess termination, then release safely.
+
+
+
+
+## Research reconciliation — duplicate-route correction (1 December 2026)
+
+The 2014 KOCCA export report, the ITS GAME contract case, and the Inven event coverage were already recorded in the starting HANDOFF under “Research checkpoint — AK Interactive / Asta publisher-video route” (30 November 2026). This session re-opened and re-found that material, but it was not a new source route or new evidence. The preceding checkpoint’s “newly verified” framing is withdrawn; the earlier record remains the authoritative history. No P0 gate changed.
+
+### Newly screened official registry path
+
+A new lead pointed to the Indonesian Directorate General of General Legal Administration (AHU) public company-profile route: [AHU company-profile search](https://ahu.go.id/pencarian/profil-pt) and the [official PT guidance page](https://panduan.ahu.go.id/doku.php?id=perseroan_terbatas). The indexed government page describes name/profile search, but the public reader could not retrieve the exact target query for “PT Asta Ananta Avinasi.” No company record was returned, no form was submitted, and no access challenge was solved or bypassed. This is an access limitation, not evidence of absence, legal status, or corporate identity. Do not retry the same AHU URL without a genuinely new access path or authorized tool.
+
+### Current P0 state and next task
+
+All four P0 gates remain open: `syw0179.bmp` has no verified capture/build link; KOCCA/WelCon art has no dated Indonesian/build provenance; the 19 May 2016 Urashima tutorial has no verified frames; and the Asta/8ternals/Astagames relationship remains unproven. The already-recorded 2014 AK Interactive transaction is not a link to 8ternals or Astagames and does not identify the 2015 Indonesian Episode 2 operator, server, build, or KOCCA artwork. Preserve the earlier client/region distinctions and all prior HANDOFF exclusions.
+
+Continue only on genuinely new public routes. Do not repeat the KOCCA report, ITS GAME/Inven/GameMeca coverage, or the AHU query unless a new public access path appears. Reassess termination using the complete protocol; do not infer absence from blocked or empty results.
+
+### Updated mobile bootstrap
+
+Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh main, the current protocol, branch EXECUTION-STATE and complete HANDOFF before claiming; verify RELEASED/no pending and use an expected-base non-force update. All four P0 gates remain open. The 2014 KOCCA report and ITS GAME/Inven coverage were already documented in the 30 November handoff; this session’s reinspection is not new evidence. The AHU public company search was newly identified but the exact target query was inaccessible; do not infer anything about company status from that failure. Preserve every HANDOFF exclusion and server/client separation. Compare only with public Development Plan v5.1 and interface blueprint v1, not the inaccessible private grand blueprint. No desktop UI automation, code, tests, production actions, save interaction, private requests/content, or source-media copying. Pursue only genuinely new public sources, checkpoint qualifying progress, verify readback, reassess termination, and release safely.
+
+
+
+## Research checkpoint — contemporaneous Xian publisher reference (1 December 2026)
+
+### Directly inspected public source
+
+- [Duniaku, “10 Game Online Terbaru yang Hadir di Indonesia Tahun 2015!”](https://duniaku.idntimes.com/game/konsol-pc/game-online-terbaru-indonesia-2015-00-hjc4x-jycfg7/amp), by Febrianto Nur Anwari, published 26 March 2015 at 11:00 WIB. In its “The Great Merchant (Xian Episode 2)” entry, the article lists publisher 8ternals, an OBT date of 13 February 2015, and MMORPG genre. Its text describes trade-focused play, Guild War, Real Time Battle Simulation, mentorship, mercenaries, pets, and five selectable countries (Korea, China, Japan, Taiwan, India).
+- This is contemporaneous secondary reporting, not an operator or corporate record. The article date is publication date; its OBT line is a reported schedule/date, not independently verified here. Only text was inspected; no gameplay image, video frame, capture date, server build, or patch was inspected or established.
+- The article independently records 8ternals as a publisher name associated with Xian Episode 2. It does not mention PT Asta Ananta Avinasi or Astagames and does not prove a legal, ownership, or brand relationship among them. Keep the Asta/8ternals/Astagames identity chain unproven.
+- Treat its feature descriptions as broad historical media context only. They do not establish version-specific rules, values, prices, formulas, timing, controls, or implementation requirements. They add no frame-to-build link.
+
+### P0 and public-plan reassessment
+
+All four P0 gates remain open: `syw0179.bmp` lacks verified capture/session and build provenance; KOCCA/WelCon artwork lacks dated Indonesian/build provenance; the 19 May 2016 Urashima tutorial has no verified frames or continuous playback; and the Asta/8ternals/Astagames relationship remains unproven.
+
+The public Development Plan v5.1 and interface blueprint v1 remain the comparison scope. This article adds no version-identifiable visual comparator or measurable interface detail; the visual fidelity gate and its dated screenshot/build comparison remain open. No comparison with the inaccessible private grand blueprint is claimed. Preserve all prior source exclusions and region/client distinctions.
+
+No code, tests, production actions, game-save interaction, private requests/content access, or source-media copying occurred. Public main is unchanged.
+
+### Updated mobile bootstrap
+
+Continue Wayfarer’s Ledger under the complete current public [Master Operating Protocol v2.1](https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md). Refresh public main, branch EXECUTION-STATE, and the complete HANDOFF before claiming; verify RELEASED/no pending and use a non-force expected-base update. The newly recorded 26 March 2015 Duniaku article is secondary context associating 8ternals with Xian Episode 2; it does not link Asta or Astagames, and all four P0 gates remain open. Preserve every prior HANDOFF exclusion and client/server distinction. Compare only with public Development Plan v5.1 and interface blueprint v1; do not claim comparison with the private grand blueprint. No desktop UI automation, code, tests, production actions, game-save interaction, private requests/contents, or source-media copying. Continue only through genuinely new public sources, checkpoint qualifying findings, verify exact readback, reassess termination, then release safely.
+
+## Research checkpoint — secondary Asta / 8ternals / Astagames leads (1 December 2026)
+
+### New source records and access limits
+
+- [Repeat Loop, “Xian The Great Merchant, Game Lawas yang tetap menarik”](https://repeatloop.blogspot.com/2018/09/xian-great-merchant-game-lawas-yang-menarik.html), by Gilang Aditya Pamungkas and dated 16 September 2018, is a newly inspected article on a Repeat Loop source family already represented elsewhere in this HANDOFF. It says Indonesian publisher 8ternals reopened Xian as The Great Merchant Episode 2 in 2015 and says 8ternals had changed its name to Astagames by the February 2018 shutdown. This is an unsourced community retrospective; it cites no company filing or first-party announcement. Treat the rebrand and service dates as secondary claims, not authenticated corporate identity.
+- A separate [KotakGame SoccerStar Manager catalog entry](https://www.kotakgame.com/gamebox/detail/20/4355/) surfaced in public search indexes. Its indexed text reports a 25 September 2014 release date and lists PT Asta Ananta Avinasi in the publisher field; the description calls 8ternals the game publisher. Direct requests to the catalog, alternate PC detail, and review paths returned HTTP 403. The original page and any associated media were not inspected. This is an indexed catalog lead only. SoccerStar Manager is not Xian Episode 2.
+- These records add secondary claims that could form an Asta–8ternals–Astagames chain, but the KotakGame page was not directly readable and Repeat Loop is a previously used source family. Neither is a primary corporate or first-party identity record. Do not combine them into proof of legal identity, ownership, or authorized branding, and do not use the KotakGame lead as Xian-specific evidence.
+
+### P0 and public-plan reassessment
+
+All four P0 gates remain open. syw0179.bmp still lacks image-specific capture/session and verified build provenance; KOCCA/WelCon artwork lacks dated Indonesian/build provenance; the 19 May 2016 Urashima tutorial still has no verified frames or continuous playback; and the Asta / 8ternals / Astagames identity relationship still lacks primary proof.
+
+Comparison remains limited to public Development Plan v5.1 and interface blueprint v1. The new records provide no build-identifiable frame, capture metadata, or measurable interface evidence, and support no UI or code change. Blueprint item 7 remains open. No comparison with the inaccessible private grand blueprint is claimed.
+
+No code, tests, production action, game-save interaction, private request/content access, vault access, or source-media copying occurred. Public main remains unchanged.
+
+### Termination and next queue
+
+The cumulative HANDOFF already records more than 15 public source-route families. This pass added a directly readable secondary article and a distinct but search-index-only catalog item; neither supplies primary identity proof or visual/build provenance. The catalog paths returned 403, and search-index snippets are not direct page inspection. Stop at the current public-source access boundary. This is not a claim that further evidence does not exist. Resume through a genuinely new independent public path, such as a first-party dated identity/rebrand statement, an authoritative company/brand record, or original Xian imagery/video with image-level capture and build attribution. Preserve all existing exact-route exclusions and do not purchase reports or contact people.
+
+### Updated full continuation prompt
+
+Continue Wayfarer’s Ledger under the complete current public Master Operating Protocol v2.1. Refresh public main, current branch ref and EXECUTION-STATE, the full HANDOFF, and controlling public documents before claiming. Verify RELEASED/no pending operations and use an isolated branch with a non-force expected-base update. Treat every SHA and status here as a checkpoint.
+
+All four P0 gates remain open: syw0179.bmp lacks image-specific capture/session and verified build provenance; the KOCCA/WelCon logo and character illustration lack dated Indonesian/build provenance; the 19 May 2016 Urashima tutorial has no verified frames or continuous playback; and primary proof connecting Asta, 8ternals, and Astagames is still missing. The 16 September 2018 Repeat Loop article is an unsourced secondary claim that 8ternals reopened Xian Episode 2 in 2015 and had changed its name to Astagames by the reported 2018 closure. The KotakGame SoccerStar Manager entry is search-index-only because direct paths returned 403; it lists PT Asta as publisher and describes 8ternals as publisher, but it concerns another game. Treat both only as contextual leads, not primary identity evidence or verified Xian-specific evidence.
+
+Preserve every cumulative HANDOFF exclusion and all Indonesian/BolehGame, Indonesian Episode 2/8ternals, Global, International, Korea, Taiwan, Hong Kong, USA, and mixed/unidentified server/client distinctions. Keep publication date, capture/session date, server, build, and directly inspected pixels separate. Never infer provenance from titles, thumbnails, filenames, language, marketing labels, or publication dates. Compare only with public Development Plan v5.1 and interface blueprint v1; do not claim comparison with the private grand blueprint.
+
+Do not use desktop UI automation; change no code, tests, UI, assets, rules, production data, or game saves; make no private-content or vault.json access; copy no source media. The current connected GitHub fetch surface is public-resource-only, so make no private request. Pursue only genuinely new independent public routes, do not count query variants or mirrors as separate rounds, and append only qualifying evidence or meaningful operational recovery to HANDOFF. Do not infer absence from blocked or empty results. Verify exact remote readback, reassess termination, and release ownership only when no operation is pending. Finish with repository state, evidence and limits, P0 status, next queue, and a brief bootstrap.
+
+### Updated mobile bootstrap
+
+Continue under public Master Operating Protocol v2.1. Refresh main, branch EXECUTION-STATE, and the full HANDOFF before claiming. All four P0 gates remain open. The Repeat Loop article is an unsourced secondary rebrand/Xian lead; the KotakGame SoccerStar entry is search-index-only because direct page reads returned 403, and refers to another game. Neither proves Asta/8ternals/Astagames identity or Xian build provenance. Preserve every HANDOFF exclusion and server/client distinction; compare only with public Development Plan v5.1 and interface blueprint v1. No desktop UI automation, code, tests, production/save actions, private contents or vault.json, or source-media copying. Continue through genuinely new independent public sources, checkpoint qualifying evidence, verify exact readback, reassess termination, then release safely.
+
+
+
+## Canonical research consolidation and governance upgrade — 2 December 2026
+
+This user-authorized documentation-only upgrade reconciles public main `41c2aba39fe5eb521ef7e4323dddb28f312012a6` with the latest isolated research branch `6cf0ebd0e80c836a6649e295a62d635c9860c39e`. Its earlier desktop branch at `788b3d12ced629317c11de782759121c77913479` is an ancestor of the latest research head. Both released records and main showed no pending research operation at review. All main HANDOFF history beyond the date/next-task header is preserved, and the complete research-branch HANDOFF is included. [Research route history](RESEARCH-ROUTE-HISTORY-2026-12-02.md) preserves 16 pinned historical release/checkpoint records, including state-only blocked routes, without promoting them to qualifying evidence. The branch history is retained; old branch-specific bootstrap commands above are historical, not instructions to resume old heads.
+
+Read [Master Operating Protocol v2.2](MASTER-OPERATING-PROTOCOL.md), [Knowledge Base Index](KNOWLEDGE-BASE-INDEX.md), [Research Coverage Matrix](RESEARCH-COVERAGE-MATRIX.md), full HANDOFF and historical route archive before selecting new work. Use [EXECUTION-STATE](EXECUTION-STATE.md) and current main, not old isolated refs. The public governance adjustment permits genuinely new public evidence-only research across other Xian gaps (workstream C) and public knowledge consolidation when P0 is unproductive; no change to evidence standards, and narrower user mandates still prevail. A/B/C/D indicative shares are 40/30/20/10, with blocked shares reassigned to feasible authorized tasks. Private legacy integration and actual code/testing remain blocked pending separate authorization. All four P0 gates, the blueprint fidelity gate, physical-device/accessibility/direct production offline validation remain open. No new substantive research or game verification was performed; no private access, vault access, game code, assets, tests, production save, STATUS, plan, blueprint or evidence ledger changed. Product remains “playable prototype; TGM interface fidelity in progress.” Full private grand-blueprint comparison and legacy coverage are unverified.
+
+### Current bootstrap (laptop or mobile)
+
+Continue Wayfarer's Ledger under the complete latest public Master Operating Protocol v2.2 at https://github.com/drewsebastians/great-merchant-research-site/blob/main/docs/MASTER-OPERATING-PROTOCOL.md. Refresh main and relevant refs, read current EXECUTION-STATE, full HANDOFF, route archive, knowledge index, coverage matrix and controlling public documents. Safely acquire ownership; do not resume superseded historical branch heads. Apply all eight protocols and select genuinely new high-value authorized research against the matrix. P0 first; pivot to other authorized public Xian gaps if blocked. Preserve all exclusions, source distinctions, desktop protection and private restrictions. No actual implementation, tests or production actions until separately authorized. Execute, verify, checkpoint, and release safely.

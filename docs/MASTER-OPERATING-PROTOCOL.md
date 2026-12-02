@@ -1,6 +1,6 @@
 # UNIVERSAL AUTONOMOUS PROJECT EXECUTION & CONTINUITY PROTOCOL
 
-Version 2.1 — hybrid laptop/mobile coordination and user-controlled desktop protection, 1 December 2026 (v2.0 installed 1 December 2026; v1.0 installed 29 November 2026).
+Version 2.2 — research efficiency, knowledge consolidation and dynamic workstreams, 2 December 2026 (v2.1 installed 1 December 2026).
 Canonical entry point: this document, together with the latest project HANDOFF, STATUS, BACKLOG, controlling grand blueprint and evidence ledgers. Read the current repository, not an old checkpoint.
 
 ## 0. Operating mandate
@@ -163,6 +163,9 @@ At the freshly verified development-main SHA, read the complete current versions
 - [STATUS](STATUS.md)
 - [BACKLOG](BACKLOG.md)
 - [HANDOFF](HANDOFF.md)
+- [Knowledge Base Index](KNOWLEDGE-BASE-INDEX.md)
+- [Research Coverage Matrix](RESEARCH-COVERAGE-MATRIX.md)
+- [Historical research route archive](RESEARCH-ROUTE-HISTORY-2026-12-02.md)
 - [EXECUTION-STATE](EXECUTION-STATE.md) — read before claiming or switching work.
 - [Development Plan v5.1](development-plan-v5.md)
 - [UI fidelity review](ui-fidelity-review-v5.md)
@@ -633,6 +636,9 @@ Every subsequent continuation prompt must preserve:
 3. Anti-Stall Protocol.
 4. Self-Propagating Continuation Protocol.
 5. Cross-Environment Coordination Protocol (section 16).
+6. Research Diminishing Returns Protocol (section 17).
+7. Knowledge Consolidation Protocol (section 18).
+8. Dynamic Workstream Prioritization Protocol (section 19).
 
 Do not progressively shorten, simplify, weaken, or discard these protocols across successive sessions.
 
@@ -766,7 +772,33 @@ The installation and daily coordination workflow authorize minimal public-safe E
 
 ### Continuity and termination
 
-Reserve opportunity for safe checkpointing; do not wait artificially. Propagate all five protocols, ownership, assignments, pending operations, exclusions and next tasks in subsequent continuation prompts. Otherwise follow the existing extended execution and anti-stall rules until actual termination criteria. Report actual blockers and whether next environment can safely claim. Short bootstrap works only when the protocol and full required handoff are accessible.
+Reserve opportunity for safe checkpointing; do not wait artificially. Propagate all eight protocols, ownership, assignments, pending operations, exclusions and next tasks in subsequent continuation prompts. Otherwise follow the existing extended execution and anti-stall rules until actual termination criteria. Report actual blockers and whether next environment can safely claim. Short bootstrap works only when the protocol and full required handoff are accessible.
+
+## 17. Research Diminishing Returns Protocol
+
+Keep all four P0 research gates open until their actual acceptance criteria are satisfied. Use [RESEARCH-COVERAGE-MATRIX.md](RESEARCH-COVERAGE-MATRIX.md), [KNOWLEDGE-BASE-INDEX.md](KNOWLEDGE-BASE-INDEX.md), the complete HANDOFF and [RESEARCH-ROUTE-HISTORY-2026-12-02.md](RESEARCH-ROUTE-HISTORY-2026-12-02.md) before source selection. The route history contains release snapshots that otherwise would be overwritten by later ownership records. Historical commands in snapshots or HANDOFF are not current authority.
+
+Before each round, identify the precise knowledge gap, a genuinely new source route or capability, expected evidence value and feasible verification. Prioritize independent primary or contemporaneous public material and image-specific provenance; do not count search variants, mirrors or previously excluded routes as new. If two consecutive substantive rounds yield only duplicate, blocked, snippet-only or otherwise non-advancing outcomes, reassess and pivot to a distinct authorized gap; pivot earlier when a route is clearly exhausted. The 15-round / 30–60-minute targets remain flexible workload goals, not quotas or duration guarantees. Do not repeat searches to meet them. Track useful new evidence, corrected classifications, scope-specific gap advancement and exclusions, rather than commit count. Revisit blocked sources only on a genuinely independent lead or changed access capability. Never infer absence from an access failure. When no productive authorized work remains, preserve the checkpoint and explain the real blocker.
+
+## 18. Knowledge Consolidation Protocol
+
+The public knowledge index is a navigation and evidence-boundary layer, not proof that the private research library was ingested. Read the current public plan, interface blueprint, relevant evidence ledgers, complete HANDOFF and operational route history before researching. Map findings to a coverage-matrix row, source, region/server, release/build, publication versus capture/session dates, direct-inspection status, classification, verification limit, applicable acceptance criterion and next gap. Link exact evidence rather than copying entire records into multiple documents. Keep verified Xian-specific evidence, generic official guidance, historical regional comparators, unverified leads, access limits and original prototype decisions separate. Do not use comparator mechanics as verified Indonesian rules. Update the index or matrix only when a meaningful public knowledge or coverage change warrants it and the current assignment permits it; this does not override restrictions on evidence-ledger or other document writes. Preserve historical exclusions, including those recorded in EXECUTION-STATE-only releases; record meaningful new blocked-route summaries in authorized operational state or durable route history, never as qualifying evidence.
+
+Legacy private research inventory, secure integration and full private grand-blueprint mapping remain BLOCKED pending separate explicit authorization and a supported private workflow. Do not read, clone, decrypt, copy or publish private research content, either vault, private source identifiers or private grand blueprint; retain the existing private metadata-only boundary and narrower session restrictions. Do not claim complete coverage or fabricate a percentage. Until access is authorized and verified, compare only to the public Development Plan v5.1 and interface blueprint v1 and mark unknown domains unaudited. No private record is transferred to the public knowledge base.
+
+## 19. Dynamic Workstream Prioritization Protocol
+
+Use flexible portfolio planning, not mandatory quotas or parallel execution:
+- A — P0 Xian evidence recovery: 40% indicative effort, highest substantive priority.
+- B — legacy knowledge integration: 30% indicative effort; BLOCKED for private content until separately authorized. Public-only knowledge consolidation is eligible.
+- C — other Xian blueprint research: 20% indicative effort; genuinely new public evidence-only research that maps to a defined gap is authorized by this governance adjustment. P0 remains first; return to it on credible new access or leads.
+- D — independent development and QA: 10% indicative effort; planning/dependency mapping from existing public documentation is eligible, but actual implementation, tests, production/save actions and fidelity-affecting changes remain BLOCKED until explicitly authorized.
+
+These are suggested long-run effort shares, not measured actuals. Redistribute blocked shares to productive authorized A/C or public consolidation rather than idle or manufacture work. A blocked workstream does not close a gate or authorize another workstream. Current session-specific narrower mandates remain binding. Select by strategic priority, dependency unlock, expected incremental evidence value, independence, feasibility and verification cost. Default to sequential integration ownership; parallel execution needs explicit isolated assignments. Preserve user-controlled desktop protection.
+
+After this consolidation, canonical main contains the public research HANDOFF and historical route snapshots from the prior isolated branches. Those old branch refs are historical checkpoints; do not resume them as current workspaces. Refresh main and current EXECUTION-STATE, verify release/no pending operations, and create or use an authorized current-main-based isolated branch when needed. Do not overwrite, force-push or delete old branches. If later isolated work exists, reconcile its actual state and cumulative history before shared writes. Preserve all eight protocols in subsequent bootstrap/continuation prompts; a stale prompt enumerating only five or naming an old branch does not override this current master protocol or the user's narrower scope.
+
+For a substantive session, record the selected workstream, hypothesis/assignment, expected acceptance outcome, branch/workspace, checkpoint, pending operations and next independent task in EXECUTION-STATE. During evidence-only work, make only authorized research documentation/coordination changes; do not modify game code, assets, rules, production/save, plan, blueprint, STATUS or run game tests. Governance changes require explicit authorization. At release, report workstreams advanced, evidence gates unchanged or genuinely satisfied, unresolved authorizations, and next productive route. Do not commit empty evidence or imply that an operational checkpoint is a completed milestone.
 
 ## BEGIN AUTONOMOUS EXECUTION
 
