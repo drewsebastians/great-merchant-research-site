@@ -5,17 +5,17 @@ Advisory coordination metadata, not an enforced lock or evidence ledger. Use cur
 
 ## Current coordination record
 
-- State: RELEASED — assigned public-source screening completed; no eligible P0 source was accessible and no operation is pending.
-- Last owner / session ID: ChatGPT Work Mobile session `work-mobile-research-20261202-4f2c8a`.
-- Release basis: all search and source-inspection calls completed; no asynchronous operation or shared write remains outstanding. The session found no qualifying P0 evidence. The four gates remain open.
-- Environment: ChatGPT Work Mobile with connected public GitHub and web-search tools. No desktop/browser UI automation was used.
-- Public main at release: `41c2aba39fe5eb521ef7e4323dddb28f312012a6`, unchanged during this session.
-- Authorized assignment completed: screened only genuinely new independent public-source/index routes and newly surfaced first-party KOCCA material for (1) image-specific capture/session provenance and a verified Indonesian build link for `syw0179.bmp`; (2) dated Indonesian-service and build provenance for KOCCA/WelCon artwork; (3) verified frames or continuous playback for the 19 May 2016 Urashima tutorial; and (4) primary evidence connecting Asta, 8ternals, and Astagames. No source met the required P0 standard.
-- Workspace: isolated branch `codex/desktop-20261201054027UTCZ-research`. This release updates only EXECUTION-STATE; HANDOFF and evidence records are unchanged. No no-result HANDOFF commit was made.
-- Latest verified checkpoint: public main `41c2aba39fe5eb521ef7e4323dddb28f312012a6`; branch coordination state released from this session; branch HANDOFF remains blob `5a9ba2323cfaff417544996cc82f5ecca072a680`. All four P0 gates remain open.
-- Pending operations: none.
-- Next action: a future owner should refresh public refs and current protocol/HANDOFF before claiming, then continue only through genuinely new independent public sources or newly accessible first-party routes. Preserve all existing exclusions and distinctions.
-- Restrictions preserved: no desktop/browser UI automation; code; tests; production/save actions; private-repository requests/content; vault access; or source-media copying. Do not count Fimela or Duniaku secondary mentions of 8ternals and Arcane Wars as P0 evidence. Do not treat the ClearWebStats snippet as verified identity proof. KotakGame's Arcane Wars page returned 403; its snippet is not evidence and the failure does not prove absence. Keep thegreatmerchant.com separate as Global-facing context. Do not infer absence from blocked, empty, or truncated results.
+- State: ACTIVE — fresh public-source evidence-only screening claimed; no pending shared operation.
+- Last owner / session ID: ChatGPT Work Mobile session `work-mobile-research-20261202-a1d6f4`.
+- Claim basis: current branch EXECUTION-STATE was reread as RELEASED with no pending operation under prior session `work-mobile-research-20261202-4f2c8a`; its release and stop confirmation were read back before this claim.
+- Environment: ChatGPT Work Mobile with connected public GitHub and web-search tools. No desktop/browser UI automation.
+- Public main at claim: `41c2aba39fe5eb521ef7e4323dddb28f312012a6`.
+- Authorized assignment: investigate only genuinely new independent public sources or newly accessible first-party routes for the four open P0 gates: image-specific capture/session provenance and a verified Indonesian build link for `syw0179.bmp`; dated Indonesian-service and build provenance for KOCCA/WelCon artwork; verified frames or continuous playback for the 19 May 2016 Urashima tutorial (upload ID `zqd2svJUmPQ`); and primary evidence connecting Asta, 8ternals, and Astagames. Compare only with public Development Plan v5.1 and public interface blueprint v1.
+- Workspace: isolated research branch `codex/desktop-20261201054027UTCZ-research`. Only this coordination file may be updated if no qualifying evidence is found; no no-result HANDOFF commit.
+- Latest verified research checkpoint: public HANDOFF remains blob `5a9ba2323cfaff417544996cc82f5ecca072a680`. Main is unchanged at the claim checkpoint.
+- Pending operations: none at claim. Research will use synchronous public-source calls only; no external or shared writes are pending.
+- Next action: screen only genuinely new routes, preserve all HANDOFF exclusions and region/server/client distinctions, then update an authorized evidence record only if qualifying evidence is found; otherwise release by updating only this coordination file and verify exact readback.
+- Restrictions preserved: no code, tests, production/save actions, private-repository access, vault access, source-media copying, or desktop/browser UI automation. Do not infer absence from blocked, empty, or truncated results. Do not count Fimela or Duniaku secondary mentions of 8ternals and Arcane Wars as P0 evidence. Do not treat the ClearWebStats snippet as verified identity proof. KotakGame's Arcane Wars page returned 403; its snippet is not evidence and the failure does not prove absence. Keep thegreatmerchant.com separate as Global-facing context. No comparison with the private grand blueprint.
 
 ## Update contract
 
