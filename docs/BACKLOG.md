@@ -236,8 +236,8 @@ Governance-only mapping; no previous completion boxes or evidence acceptance cri
 - [x] Consolidate latest released public research HANDOFF and state-only release snapshots into canonical public knowledge navigation.
 - [x] Install v2.2 research-efficiency, knowledge-consolidation and dynamic workstream routing, retaining the prior five protocols.
 - [ ] A (P0): close four open provenance gates only through qualifying independent evidence; see matrix A1–A4.
-- [ ] B (P0 proposed): private legacy inventory, deduplication and full blueprint mapping — BLOCKED pending explicit private access authorization and supported private workspace.
+- [ ] B (P0 strategic priority): authorized secure read-only private legacy inventory, deduplication, provenance/conflict review, full accessible blueprint mapping, P0 reassessment and private knowledge consolidation. Follow [Legacy Integration Plan](LEGACY-INTEGRATION-PLAN.md); access, destination, completeness and retrieval remain to verify.
 - [ ] C (P1 independent evidence-only): use genuinely new public routes to establish version-scoped history, UI, geography, economy, trade, mercenary, combat, inventory, production, quest, guild and progression gaps; return to P0 on credible leads. Update public coverage where authorized.
 - [ ] D (P1 independent development/QA): prepare dependency/acceptance mapping; actual physical-device, broader keyboard/screen-reader and offline validation or original prototype implementation requires separate authorization. Do not run tests or change production under evidence-only scope.
 
-Do not interpret workstream effort shares as measured progress or permission to bypass safeguards. Preserve all earlier backlog history; the full private blueprint has not been audited.
+Do not interpret workstream effort shares as measured progress or permission to bypass safeguards. Preserve all earlier backlog history; the full private blueprint has not been audited. Temporary A/B/C/D allocation is 20/60/10/10 during secure integration; no implementation/testing authorization is implied.

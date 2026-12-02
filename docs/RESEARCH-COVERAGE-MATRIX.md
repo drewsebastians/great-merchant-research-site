@@ -28,7 +28,7 @@ See full HANDOFF and route archive for all prior exclusions; DGIP, PDKI, AHU and
 | Quest system | 2016 field/NPC lead, 2019 Global-context quest comparator, Urashima metadata; original quest ledger | Indonesian quest progression and attributable window/footage evidence | Partial |
 | Guild and social systems | Secondary Duniaku feature reporting and Korean comparator context | Indonesian first-party guild/social mechanics | Partial |
 | Character progression | Prototype progression and general reference context; no systematic domain audit | Inventory accessible public sources and establish scoped requirements | Unaudited |
-| Legacy research across all domains | Protected separate library; no private audit performed | Private inventory and grand-blueprint mapping only after explicit authorization | BLOCKED |
+| Legacy research across all domains | Protected separate library; no private audit performed | Secure read-only inventory and grand-blueprint mapping now authorized; actual access, private destination and audit pending | AUTHORIZED / NOT AUDITED |
 
 ## D — Independent development and QA (planning only under current scope)
 
@@ -41,4 +41,4 @@ See full HANDOFF and route archive for all prior exclusions; DGIP, PDKI, AHU and
 
 ## Operating rule
 
-Apply A/B/C/D indicative effort 40/30/20/10 flexibly. B private and D implementation/QA are blocked until separately authorized; redistribute to useful authorized public research/consolidation. Do not invent rounds, close gates, or imply prototype completion from documentation changes. Update only on meaningful supported coverage changes and when authorized. See [index](KNOWLEDGE-BASE-INDEX.md), [protocol](MASTER-OPERATING-PROTOCOL.md) and [BACKLOG](BACKLOG.md).
+During integration apply A/B/C/D indicative effort 20/60/10/10 flexibly. B is authorized and prioritized when secure access is feasible; access/storage/inventory verification remain pending. D implementation/QA remains blocked until separately authorized. Redistribute infeasible shares to useful authorized public research/consolidation. Keep detailed private assessments in the approved private workspace; public coverage changes require independent public evidence or content-specific approval. See [Legacy Integration Plan](LEGACY-INTEGRATION-PLAN.md). Do not invent rounds, close gates, or imply prototype completion from documentation changes. Update only on meaningful supported coverage changes and when authorized. See [index](KNOWLEDGE-BASE-INDEX.md), [protocol](MASTER-OPERATING-PROTOCOL.md) and [BACKLOG](BACKLOG.md).
