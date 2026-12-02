@@ -4,18 +4,20 @@ Schema v2 — companion to [Master Operating Protocol v2.3](MASTER-OPERATING-PRO
 
 ## Current coordination record
 
-- State: RELEASED — user-authorized governance update complete; no substantive research or audit session claimed.
-- Last integration owner / session ID: chat-governance-20261202-v23.
-- Environment: ChatGPT Chat, connected GitHub tools; no desktop automation.
-- Public main before upgrade: `67124a0947987f0a9794281be7651174879433f2`. Historical research branches previously reconciled; no newer research head observed at preflight. Refresh before any claim.
-- Assignment completed: install v2.3 read-only legacy authorization, temporary priority allocation, public-safe integration checklist and daily prompts.
-- Access probe: one private README read succeeded via the connected owner account. No private content included in public docs or logs. This is not an audit; encrypted content, full private blueprint, secure destination and laptop/mobile retrieval remain unverified.
-- Pending research/write operations: none after successful publication of this atomic commit; refresh and verify. Automatic Pages workflow may run; no manual production action.
-- Workstream B: AUTHORIZED / NOT AUDITED — immediate priority where secure access and persistence are feasible.
-- Workstream A: four P0 gates open; 0 resolved. Workstream C: eligible public evidence-only gap research. Workstream D: planning only; implementation/testing/production remain blocked.
-- Latest public checkpoint: [HANDOFF](HANDOFF.md), [route archive](RESEARCH-ROUTE-HISTORY-2026-12-02.md), [index](KNOWLEDGE-BASE-INDEX.md), [matrix](RESEARCH-COVERAGE-MATRIX.md), [legacy integration plan](LEGACY-INTEGRATION-PLAN.md).
-- Next action: read latest full v2.3, refresh refs and complete handoff, claim B safely, perform private capability/storage preflight and inventory; if blocked, pivot to authorized A/C. Do not resume historical branch heads.
-- Restrictions: original private repository read-only, no direct vault access, no private contents or private-derived material in public repo without content-specific approval; no desktop UI automation, source-media copying, game code, tests, production/save actions. Full private blueprint comparison not yet performed. No P0 gate closed.
+- State: ACTIVE — authorized private legacy integration and Grand Blueprint reconciliation.
+- Integration owner / session ID: `chatgpt-work-20261202-legacy-integration-01`.
+- Environment: ChatGPT Work with the connected repository-owner GitHub account and private Library; no desktop UI automation.
+- Starting public main: `9d1a8901bb19bf1f039e6a7761bca8439818d65e`.
+- Work branch: `codex/work-20261202-legacy-integration-01`.
+- Assignment: inspect legacy project governance, data model, current research metrics and the actual private Grand Blueprint; create a confidential, owner-only integration and blueprint-reconciliation checkpoint. The original private source repository remains read-only.
+- Access/persistence preflight: connected owner account can read the private source; a private destination has been prepared. Destination identifiers and private-derived content are intentionally omitted from this public record. No vault file or credential was accessed.
+- Public/private boundary: no private source text, record IDs, claims, media, or derived research will be copied into this public repository. Public project plans remain separately scoped to the Xian interface prototype.
+- Workstream B: AUTHORIZED / ACTIVE — legacy inventory and blueprint reconciliation.
+- Workstream A: four P0 gates open; 0 resolved. Workstream C: eligible public evidence-only gap research. Workstream D: planning only; game implementation, tests, and production/save actions remain blocked.
+- Latest public checkpoint and exclusions: [HANDOFF](HANDOFF.md), [route archive](RESEARCH-ROUTE-HISTORY-2026-12-02.md), [index](KNOWLEDGE-BASE-INDEX.md), [matrix](RESEARCH-COVERAGE-MATRIX.md), [legacy integration plan](LEGACY-INTEGRATION-PLAN.md).
+- Pending operations: none after this verified ownership claim.
+- Next action: finish the private inventory and source-to-blueprint crosswalk, save/read back a private integration artifact, reassess residual audit gaps, then update and release this state using an expected-base fast-forward.
+- No P0 gate has been closed and no public production action is authorized.
 
 ## Update contract
 
