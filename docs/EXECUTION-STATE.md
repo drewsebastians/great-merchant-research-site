@@ -18,7 +18,7 @@ Schema v2 — companion to [Master Operating Protocol v2.3](MASTER-OPERATING-PRO
 - Latest verified checkpoint: private integration checkpoint persisted and its full readback matched exactly; current source snapshot and accessible non-vault scope were refreshed. Detailed refs and findings remain in the private destination.
 - Pending operations: none at release. The private checkpoint write is complete and read back; no repository write or other operation is in flight.
 - Next action: a new session must refresh the protocol, ownership state, HANDOFF/plans, private snapshot, and private checkpoint before acquiring ownership; then continue bounded private B2/B4 integration and B3 feature/evidence reconciliation under the same confidentiality and scope boundaries.
-- Public production rendering was not independently verified through the supported GitHub deployment fetch surface. No production action occurred.
+- Public production rendering was not independently verified through the supported GitHub deployment fetch surface. The state-only release commit automatically triggered the repository’s Pages build/deployment workflow, which completed successfully; no manual publish, game implementation, tests, saves, or production-data operation was initiated. State-only commits can trigger the same repository workflow.
 
 ## Update contract
 
