@@ -4,21 +4,21 @@ Schema v2 — companion to [Master Operating Protocol v2.3](MASTER-OPERATING-PRO
 
 ## Current coordination record
 
-- State: RELEASED — this session completed a bounded private integration checkpoint, persisted it to the private destination, and verified exact readback; no operations remain pending.
-- Current integration owner / session ID: `chatgpt-work-20261202-legacy-integration-04` (released; no pending operations).
+- State: ACTIVE — a new bounded private integration session was accepted after rereading RELEASED/no pending operations at the verified public main base below.
+- Current integration owner / session ID: `chatgpt-work-20261202-legacy-integration-05` (ACTIVE; acquired by a non-force expected-base fast-forward from `9b7327b2079e4574d37eff444b89231de1c8c47c`).
 - Environment: ChatGPT Work, connected repository-owner account, designated private Library destination, and isolated execution; no desktop UI automation.
-- Starting public main: `d390f94ffd43093d2564133934d0fbf5c8a45e2a`.
-- Release base verified before this state update: `d67c15208acd25a3451371789f5c6c009bdd66a3`.
+- Starting public main: `9b7327b2079e4574d37eff444b89231de1c8c47c`.
+- Release base verified before this state update: `9b7327b2079e4574d37eff444b89231de1c8c47c`.
 - Work branch: none for canonical documentation; detailed private integration work remains in the designated private Library destination. The original private research repository remains read-only.
-- Previous owner/release verified: `chatgpt-work-20261202-legacy-integration-03`, RELEASED with no pending operations before this session claimed the integration window.
-- Assignment: resume bounded B2 source-to-claim reconciliation; check cited source bodies before B4 private P0 reassessment; continue B3 feature/evidence mapping without transferring Korean gameplay claims to Xian. Detailed findings stay private.
-- Private phase status: B0 complete; B1 partial; B2 in progress; B3 feature/evidence boundary reaffirmed; B4 source eligibility reviewed for one gap, which remains open; B5 pending; B6 physical laptop/mobile retrieval unverified.
+- Previous owner/release verified: `chatgpt-work-20261202-legacy-integration-04`, RELEASED with no pending operations in the exact state readback at the starting main SHA.
+- Assignment: continue bounded B2 source-to-claim prose reconciliation and a separate conflict-pair body review; reassess one private P0 gap only after checking cited source bodies and source eligibility; continue B3 feature/evidence reconciliation without transferring Korean gameplay claims to Xian. Detailed findings stay private.
+- Private phase status at acquisition: B0 complete; B1 partial; B2 in progress; B3 feature/evidence boundary reaffirmed; B4 one P0 gap remains open and other P0 gaps await reassessment; B5 pending; B6 physical laptop/mobile retrieval unverified.
 - Privacy boundary: no vault was accessed; no private source text, IDs, claims, media, or detailed findings are present here. No private-derived public specification is proposed.
 - Public workstream A: all four P0 gates remain open. Workstream C was not selected while secure private integration is feasible. Workstream D remains planning only; game implementation, tests, and production/save actions remain outside scope.
-- Latest verified checkpoint: private integration checkpoint persisted and its full readback matched exactly; current source snapshot and accessible non-vault scope were refreshed. Detailed refs and findings remain in the private destination.
-- Pending operations: none at release. The private checkpoint write is complete and read back; no repository write or other operation is in flight.
-- Next action: a new session must refresh the protocol, ownership state, HANDOFF/plans, private snapshot, and private checkpoint before acquiring ownership; then continue bounded private B2/B4 integration and B3 feature/evidence reconciliation under the same confidentiality and scope boundaries.
-- Public production rendering was not independently verified through the supported GitHub deployment fetch surface. The state-only release commit automatically triggered the repository’s Pages build/deployment workflow, which completed successfully; no manual publish, game implementation, tests, saves, or production-data operation was initiated. State-only commits can trigger the same repository workflow.
+- Latest verified checkpoint: private integration checkpoint version 5 was reread; private source main and required commit/tree metadata match the recorded snapshot. Detailed refs and findings remain in the private destination.
+- Pending operations: bounded private source review is active; no write is currently in flight. The source repository remains read-only.
+- Next action: perform a bounded B2 cluster/body review, then a cited-source eligibility review for one private P0 gap; record B3 feature/evidence decisions without claim transfer; consolidate detailed findings in the approved private destination, read back, and release ownership with no pending operations.
+- Public production rendering was not independently verified through the supported GitHub deployment fetch surface. State-only commits automatically trigger the repository’s Pages workflow; observe and report workflow outcomes without manually publishing or inferring production rendering. No game implementation, tests, saves, or production-data operation is authorized.
 
 ## Update contract
 
