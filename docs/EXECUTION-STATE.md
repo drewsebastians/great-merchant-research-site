@@ -2,7 +2,18 @@
 
 Current orchestration record is advisory coordination metadata, not a platform lock. See [Dot orchestration](DOT-ORCHESTRATION.md) and [queue](EXECUTION-QUEUE.json).
 
-## Current coordination record
+## Current coordination record — Dot keyboard-release claim
+
+- State: ACTIVE; sole integration owner: Dot.
+- Run/task/attempt: `dot-keyboard-20261203-r1` / `D-KEYBOARD-RELEASE` / 1.
+- Starting main and rollback reference: `4c352d2708e39e077f80b2cdc9fe8f4498d408b6`.
+- Tested isolated candidate: `935cf5927e9c914215202006cf80dc9c1f8751d2`, tree `a17d1624d0d7baca8ab871541da88d796a969dc3`.
+- Scope: existing prototype keyboard focus for town windows, battle and results, and Buy/Sell/Hire. Public P1-QA/F5, with P1-PWA/F8 regression checks. No fidelity, private-continuity, physical-device or save-access claim.
+- Reconciliation: owner confirmed no other Wayfarer Work/Codex task is running; known Dot specialist turns terminal; public main and open PRs rechecked, previous Pages run completed.
+- Verification: 46/46 tests, content/syntax/diff; disposable Chromium negative/positive focus tests plus gameplay, language, offline and save regression.
+- Pending: verify this claim on main, promote the exact tested code/test blobs using non-force expected-base update, verify normal Pages workflow and public rendering, then release the owner.
+
+## Previous v3.0 governance coordination record
 
 - State: RELEASED — v3.0 governance installation; no substantive Dot/research/development task claimed by this installation.
 - Last owner: ChatGPT Chat, governance revision 2026-12-03-v30. Primary orchestrator for future work: designated Dot; actual task activity/model/trigger capability not inspected or configured.

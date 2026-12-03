@@ -157,13 +157,14 @@
         "F8"
       ],
       "stream": "D",
-      "status": "READY",
+      "status": "VERIFIED",
       "priority": 2,
       "depends": [],
       "preconditions": [
         "Actual safe repository/headless test capability; isolated disposable context; current authorization"
       ],
-      "acceptance": "Inspect actual current implementation and run applicable existing automated checks and safe disposable regression baseline; record exact SHA, test outcomes, actual blockers; do not touch user save or claim untested physical devices."
+      "acceptance": "Inspect actual current implementation and run applicable existing automated checks and safe disposable regression baseline; record exact SHA, test outcomes, actual blockers; do not touch user save or claim untested physical devices.",
+      "verification": "Public base 4c352d2708e39e077f80b2cdc9fe8f4498d408b6: 43/43 Node tests, syntax/content, isolated Chromium 1363x936 / 390x844 / 340x740, gameplay and disposable offline/save baseline. No physical-device claim."
     },
     {
       "id": "D-NEXT",
@@ -202,6 +203,29 @@
         "Actually available authorized isolated physical device or safe environment; no active desktop UI or production user state"
       ],
       "acceptance": "Verify only tests actually performed; record physical Android/iOS, accessibility or safe offline results and leave unverified checks open."
+    },
+    {
+      "id": "D-KEYBOARD-RELEASE",
+      "requirements": [
+        "P1-QA",
+        "F5",
+        "P1-PWA",
+        "F8"
+      ],
+      "stream": "D",
+      "status": "ACTIVE",
+      "priority": 3,
+      "depends": [
+        "D-BASELINE"
+      ],
+      "preconditions": [
+        "Owner verifies no other Work/Codex session is active; ref and state reconciled",
+        "Verified scope, exact keyboard candidate, rollback ref, and non-force expected-base release"
+      ],
+      "acceptance": "Verify changed runtime and regression tests, promote guarded exact game/test blobs, verify exact Pages workflow and public bytes, retain open physical and fidelity gates.",
+      "run": "dot-keyboard-20261203-r1",
+      "attempt": 1,
+      "base": "4c352d2708e39e077f80b2cdc9fe8f4498d408b6"
     }
   ]
 }
