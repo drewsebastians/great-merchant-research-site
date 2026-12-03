@@ -21,7 +21,7 @@ Then open http://localhost:8000/game/.
 - Backlog: docs/BACKLOG.md
 - Handoff: docs/HANDOFF.md
 - [Agent entry point](AGENTS.md) — start here for Dot, Work or Codex.
-- [Master Operating Protocol](docs/MASTER-OPERATING-PROTOCOL.md) — latest v3.0, thirteen protocols and current safeguards.
+- [Master Operating Protocol](docs/MASTER-OPERATING-PROTOCOL.md) — latest v3.1, thirteen protocols and current safeguards.
 - [Dot orchestration](docs/DOT-ORCHESTRATION.md) — verified task transitions and capability checks.
 - [Execution queue](docs/EXECUTION-QUEUE.json) — public-safe dependency-aware work packages.
 - [Blueprint traceability](docs/BLUEPRINT-TRACEABILITY-MATRIX.md) — provisional public requirement map.
@@ -33,3 +33,7 @@ Then open http://localhost:8000/game/.
 - [Daily workflow prompts](docs/DAILY-WORKFLOW-PROMPTS.md) — start, switch and recover from either environment.
 
 The original encrypted research library remains in its existing location and is not part of the game application. The prototype uses original fictional content, hand-authored SVG artwork and prototype-only balance values. No third-party game assets or research records are included.
+
+
+## Current execution mandate (v3.1)
+[Cloud continuity and orchestration](docs/DOT-ORCHESTRATION.md), [manual review queue](docs/MANUAL-REVIEW-QUEUE.json), [Android/laptop final acceptance](docs/CROSS-PLATFORM-COMPLETION.md). Luna Max required for substantive Dot tasks; actual model and continuation support verified in the platform, not enforced by repository text. Project remains incomplete until both platforms and approved blueprint pass final acceptance.

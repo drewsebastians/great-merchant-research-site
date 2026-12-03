@@ -1,11 +1,11 @@
 {
-  "schema_version": 1,
-  "updated": "2026-12-03",
+  "schema_version": 2,
+  "updated": "2026-12-04",
   "scope": "Public-safe task registry; provisional public IDs, private detailed queue stays private",
   "base_checkpoint": "b66b79c016332c7bf1d8a245a27f22c2468a8ca5",
   "orchestrator": "Designated Dot; Work/Codex specialists",
-  "selection": "Priority/dependency/actual capability, B recovery first when feasible; no mandatory time or round quotas; public independent D allowed under standing authorization",
-  "state_contract": "Check current EXECUTION-STATE and actual activity; one owner; atomic expected-base claim where supported; record task/attempt/checkpoint/continuation key; no automatic time takeover. READY does not establish actual capability. CONDITIONAL requires material new input; BLOCKED requires documented resolution. Only claim after dependencies verified; transition to VERIFIED/BLOCKED/RECOVERY_REQUIRED by actual outcome; record verification references and preserve history. No duplicate successors; no private identifiers/data.",
+  "selection": "Priority/dependency/actual capability, B recovery first when feasible; no mandatory time or round quotas; public independent D allowed under standing authorization Mandatory cloud-first Luna Max, manual-review isolation and actual successor execution under master 20.1; final CP-FINAL required.",
+  "state_contract": "Check current EXECUTION-STATE and actual activity; one owner; atomic expected-base claim where supported; record task/attempt/checkpoint/continuation key; no automatic time takeover. READY does not establish actual capability. CONDITIONAL requires material new input; BLOCKED requires documented resolution. Only claim after dependencies verified; transition to VERIFIED/BLOCKED/RECOVERY_REQUIRED by actual outcome; record verification references and preserve history. No duplicate successors; no private identifiers/data. PARKED_MANUAL_REVIEW is a task outcome, not a verified dependency. Record terminal key, actual successor ID/status and model/cloud verification; single supported recovery schedule only if needed. Project IN_PROGRESS/PAUSED_BLOCKED until CP-FINAL passes.",
   "tasks": [
     {
       "id": "B-RECOVER",
@@ -200,7 +200,8 @@
       "priority": 3,
       "depends": [],
       "preconditions": [
-        "Actually available authorized isolated physical device or safe environment; no active desktop UI or production user state"
+        "Actually available authorized isolated physical device or safe environment; no active desktop UI or production user state",
+        "Route Android/laptop checks through dedicated CP tasks; do not duplicate them; use D-DEVICE only for distinct remaining device/accessibility gaps."
       ],
       "acceptance": "Verify only tests actually performed; record physical Android/iOS, accessibility or safe offline results and leave unverified checks open."
     },
@@ -258,6 +259,118 @@
       "workflow_run": "47218512491",
       "continuation_key": "D-RECOVERY-RELEASE/1/3e100cfb32656a0be769d07a333bb4ac81d8be1a",
       "verification": "51/51; Chromium outcome focus, accessibility tree in both languages and disposable offline upgrade; exact deployed modules and scene verified. Physical-device, screen-reader, direct production offline and fidelity remain open."
+    },
+    {
+      "id": "D-ANDROID-CLOUD",
+      "requirements": [
+        "CP-ANDROID-CLOUD",
+        "P1-QA",
+        "P1-PWA",
+        "F5"
+      ],
+      "stream": "D",
+      "status": "READY",
+      "priority": 2,
+      "depends": [
+        "D-RECOVERY-RELEASE"
+      ],
+      "preconditions": [
+        "Verify current release, actual authorized isolated QA environment and exact immutable candidate; cloud Luna Max"
+      ],
+      "acceptance": "Verify immutable Android QA candidate and run applicable cloud tests per cross-platform register; prepare physical test package if required. Do not claim physical test."
+    },
+    {
+      "id": "D-ANDROID-PHYSICAL",
+      "requirements": [
+        "CP-ANDROID-PHYSICAL",
+        "P1-QA",
+        "P1-PWA"
+      ],
+      "stream": "D",
+      "status": "CONDITIONAL",
+      "priority": 2,
+      "depends": [
+        "D-ANDROID-CLOUD"
+      ],
+      "preconditions": [
+        "Actual authorized isolated physical Android phone and immutable matching release; if manual input needed park"
+      ],
+      "acceptance": "Actual physical test evidence per CP-ANDROID-PHYSICAL, not emulator; park manual action and continue independent work."
+    },
+    {
+      "id": "D-LAPTOP-CLOUD",
+      "requirements": [
+        "CP-LAPTOP-CLOUD",
+        "P1-QA",
+        "P1-PWA",
+        "F5"
+      ],
+      "stream": "D",
+      "status": "READY",
+      "priority": 2,
+      "depends": [
+        "D-RECOVERY-RELEASE"
+      ],
+      "preconditions": [
+        "Cloud/headless isolated laptop-target browser and exact candidate; Luna Max"
+      ],
+      "acceptance": "Verify laptop-target requirements and actual disposable browser tests per register, prepare physical test package if needed."
+    },
+    {
+      "id": "D-LAPTOP-PHYSICAL",
+      "requirements": [
+        "CP-LAPTOP-PHYSICAL",
+        "P1-QA",
+        "P1-PWA"
+      ],
+      "stream": "D",
+      "status": "CONDITIONAL",
+      "priority": 2,
+      "depends": [
+        "D-LAPTOP-CLOUD"
+      ],
+      "preconditions": [
+        "Actual authorized isolated laptop/browser and matching immutable release; never active user desktop; if manual action required park"
+      ],
+      "acceptance": "Actual laptop acceptance evidence per register; no cloud emulation substitution."
+    },
+    {
+      "id": "D-FINAL-ACCEPTANCE",
+      "requirements": [
+        "CP-BP",
+        "CP-FID",
+        "CP-ANDROID-CLOUD",
+        "CP-ANDROID-PHYSICAL",
+        "CP-LAPTOP-CLOUD",
+        "CP-LAPTOP-PHYSICAL",
+        "CP-RELEASE",
+        "CP-FINAL"
+      ],
+      "stream": "D",
+      "status": "BLOCKED",
+      "priority": 4,
+      "depends": [
+        "B-MAP",
+        "B-AUDIT",
+        "B-RETRIEVE",
+        "A-A1",
+        "A-A2",
+        "A-A3",
+        "A-A4",
+        "D-ANDROID-PHYSICAL",
+        "D-LAPTOP-PHYSICAL"
+      ],
+      "preconditions": [
+        "All actual approved ultimate blueprint requirements and required evidence accepted; no mandatory manual reviews or unresolved regressions; verify final release and rerun impacted tests; include newly identified task dependencies before claim"
+      ],
+      "acceptance": "Q9 and every mandatory CP row actually passed for both platforms on exact final release; only then project COMPLETE."
     }
-  ]
+  ],
+  "project_completion": {
+    "status": "IN_PROGRESS",
+    "required_gate": "CP-FINAL",
+    "register": "CROSS-PLATFORM-COMPLETION.md",
+    "manual_review_queue": "MANUAL-REVIEW-QUEUE.json",
+    "cloud_model": "Luna Max required; no silent substitute; configuration unverified by governance revision"
+  }
 }

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-04",
+  "scope": "Public-safe manual review queue; private review details remain in approved private storage",
+  "rules": "Create an item only for an actual identified action requiring human review/access/approval; PARKED_MANUAL_REVIEW does not satisfy a task dependency. Reconcile pending writes and ownership; continue independent cloud work. Never bypass approvals or claim pass. Reopen on material input, verify candidate and actual review evidence, rerun impacted tests; retain history.",
+  "required_fields": [
+    "review_id",
+    "task_id",
+    "requirement_ids",
+    "candidate_or_checkpoint",
+    "reason",
+    "reviewer_action",
+    "test_or_review_instructions",
+    "affected_dependencies",
+    "status",
+    "resume_condition"
+  ],
+  "statuses": [
+    "PENDING",
+    "INPUT_RECEIVED",
+    "VERIFIED",
+    "SUPERSEDED"
+  ],
+  "items": [],
+  "initial_note": "Physical Android/laptop acceptance and private checkpoint access remain open. Actual immutable QA candidate and exact required human actions must be verified before adding review items; no manual review fabricated by governance installation."
+}

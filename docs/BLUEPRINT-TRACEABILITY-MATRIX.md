@@ -25,3 +25,20 @@
 ## Required private ultimate-blueprint map
 
 In approved private storage, pin actual authorized blueprint revision; enumerate all accessible requirement IDs with source location, exact requirement, dependencies, evidence IDs/scope/classification, acceptance criteria, implementation refs, tests, deployment status, unresolved risks and next task. Record inaccessible/unknown sections separately. Maintain public-safe links only to approved public specs; privately assess contradictions and propose changes without modifying the original. Verify each requirement state independently: UNMAPPED, RESEARCHED, SPECIFIED, IMPLEMENTED, VALIDATED, RELEASED, ACCEPTED (or BLOCKED with reason). A research checkpoint does not imply implementation; a released candidate does not imply accepted fidelity. Full completion is not measurable from this public table alone. Use [queue](EXECUTION-QUEUE.json), [quality gates](PROJECT-QUALITY-GATES.md) and current state. Reassess on actual milestone completion and before strategic changes.
+
+
+## v3.1 mandatory final acceptance aliases
+These are public operational aliases for the new owner-mandated completion checks, not newly inferred private blueprint content. Detailed scenarios and status in [Cross-platform completion](CROSS-PLATFORM-COMPLETION.md).
+
+| Public ID | Requirement | Status |
+|---|---|---|
+| CP-BP | Approved ultimate blueprint accepted | OPEN |
+| CP-FID | Existing fidelity criteria and required evidence | OPEN |
+| CP-ANDROID-CLOUD | Android-target cloud verification | PARTIAL |
+| CP-ANDROID-PHYSICAL | Actual physical Android acceptance | OPEN |
+| CP-LAPTOP-CLOUD | Laptop-target cloud verification | PARTIAL |
+| CP-LAPTOP-PHYSICAL | Actual physical laptop acceptance | OPEN |
+| CP-RELEASE | Exact final deployment and release verification | OPEN |
+| CP-FINAL | Q9 dual-platform and full blueprint acceptance | OPEN |
+
+No private coverage or new tests claimed by this governance update.

@@ -1,3 +1,19 @@
+# Cross-environment execution state — v3.1
+
+## Current coordination record — continuous cloud governance installation
+
+- State: RELEASED; integration owner: none after verified installation. Project: IN_PROGRESS, not complete. Prior terminal D-RECOVERY-RELEASE checkpoint remains verified; full historical state below.
+- Governance base: `0e7ee69570fde9b951879df6933309ffcffe7d12`; latest Pages run 47218988178 succeeded on that head. No game, tests, source, private content or saves changed in this revision.
+- Cloud/model requirement: designated Dot cloud-first; Luna Max required for substantive tasks/successors, Fast only if compatible. Actual model configuration, live Dot activity, successor triggering and recurring recovery mechanism not verified by this documentation revision. Reconcile actual Activity before claim.
+- Pending operations: none from this installation after successful publication; routine docs Pages build may run. Do not infer actual external tasks stopped.
+- Next: apply section 20.1, verify cloud/model and actual task trigger capability; safely claim highest-value eligible B-RECOVER if supported, otherwise D-ANDROID-CLOUD/D-LAPTOP-CLOUD or new A/C/D gaps. Verify intended immutable Android QA candidate; park manual device/review dependencies and continue independent work.
+- Manual review: [queue](MANUAL-REVIEW-QUEUE.json) initialized; no fabricated pending approvals. Add only actual identified required human actions. Keep required gates open and actual private details protected.
+- Final completion: [Android/laptop register](CROSS-PLATFORM-COMPLETION.md) and Q9 mandatory. Last documented 51/51 regression results; physical Android/laptop, actual screen-reader, direct production offline and Xian fidelity/ultimate blueprint unresolved. No new QA performed.
+- Update contract: preserve prior outcomes, reconcile ownership/actual pending writes, unique task/run/attempt/terminal checkpoint + continuation key, actual successor ID/status and cloud/model verification. Use non-force expected-base updates. PARKED_MANUAL_REVIEW never satisfies dependency. If real global blocker record PAUSED_BLOCKED, not COMPLETE. No private content, local fallback or unsafe operations.
+
+## Prior complete coordination history (v3.0, pinned at 0e7ee69570fde9b951879df6933309ffcffe7d12)
+Historical task instructions do not override v3.1.
+
 # Cross-environment execution state — v3.0
 
 Current orchestration record is advisory coordination metadata, not a platform lock. See [Dot orchestration](DOT-ORCHESTRATION.md) and [queue](EXECUTION-QUEUE.json).

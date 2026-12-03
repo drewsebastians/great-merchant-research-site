@@ -252,3 +252,12 @@ Do not interpret workstream effort shares as measured progress or permission to 
 - [ ] D-BASELINE: independently verify current code/tests and disposable functional baseline on exact SHA when actual capability exists; subsequent bounded D candidates, tests and gated release now authorized under DEVELOPMENT-AUTHORIZATION.md and PROJECT-QUALITY-GATES.md. No unrelated changes, user save access or unsupported fidelity claims. Physical-device/accessibility/direct-production-offline remain open.
 
 Prior planning-only restrictions describe historical evidence-only tasks. Current D authorization applies only to separately claimed eligible D tasks. Use [execution queue](EXECUTION-QUEUE.json), [traceability](BLUEPRINT-TRACEABILITY-MATRIX.md) and [Dot orchestration](DOT-ORCHESTRATION.md). No full completion claim until actual approved ultimate blueprint acceptance is verified.
+
+
+## v3.1 continuous cloud and final acceptance — 4 December 2026
+- [x] Governance directive, manual review queue and Android/laptop final acceptance register installed.
+- [x] D-BASELINE, D-KEYBOARD-RELEASE and D-RECOVERY-RELEASE recorded VERIFIED in current queue; 51/51 latest documented tests. Historical unchecked baseline line retained as history.
+- [ ] Verify actual Luna Max cloud task settings and supported successor mechanism; use single recovery schedule only if needed; no duplicate tasks.
+- [ ] D-ANDROID-CLOUD and D-LAPTOP-CLOUD: exact candidate validation and test preparation; D-ANDROID-PHYSICAL and D-LAPTOP-PHYSICAL: actual isolated device acceptance. Park required manual steps without blocking independent work.
+- [ ] Continue B/A/C and substantive eligible blueprint-aligned D work, resolve all required evidence, tests and approvals; Q9/CP-FINAL only after actual dual-platform and ultimate blueprint acceptance.
+See [current queue](EXECUTION-QUEUE.json) and [completion register](CROSS-PLATFORM-COMPLETION.md). No new evidence/test claimed.
