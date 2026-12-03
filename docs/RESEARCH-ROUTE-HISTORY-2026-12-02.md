@@ -701,3 +701,13 @@ Schema v2 — companion to [Master Operating Protocol v2.3](MASTER-OPERATING-PRO
 ## Update contract
 
 On meaningful claim, checkpoint, release, or recovery, record unique session ID, environment, authorized workstream, starting main SHA, branch/workspace, latest verified checkpoint, pending operations, next task and release/reconciliation basis. Use ACTIVE, RELEASED, RECOVERY_REQUIRED, or UNKNOWN and non-force expected-base fast-forward updates; verify readback. Never take over based on elapsed time or release while a write may still be in flight. Keep operational history free of private evidence; preserve only state and route exclusions permitted by the protocol.
+
+
+### Session 09 — private integration checkpoint and release (3 December 2026)
+
+- Session ID: `chatgpt-work-20261203-legacy-integration-09`; started from public main `35a0174d2c215aca3f6b097b5e21630f0fe7f79b`; claimed by non-force expected-base update at `ad6b0bc913652f3bb5d3ba7216347f13ca6db62d`.
+- The approved private Library checkpoint reached version 17 and its complete text readback was verified. Detailed findings remain private.
+- Workstream B progressed through one bounded B2 reconciliation and one B4 source-eligibility review; B4 remains partial/open. B3 remains feature/evidence-level. No public P0 gate or prototype specification changed.
+- No vault access, private-source writes, source-media copying, game implementation, tests, saves, or manual production actions. The private source repository remains read-only.
+- The execution state is RELEASED with no pending agent operations.
+- Latest observed Pages workflow before release: run `47007145996` for claim commit `ad6b0bc913652f3bb5d3ba7216347f13ca6db62d`, completed successfully. The release update automatically triggers a new Pages workflow; observe and report it. Production rendering was not independently verified.
