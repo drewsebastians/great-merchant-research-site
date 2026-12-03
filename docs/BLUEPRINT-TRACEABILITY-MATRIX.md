@@ -14,12 +14,12 @@
 | F2 | Portraits, minimap, lower HUD and client windows, item 2 | Implemented historically; precise geometry uncertain | Broad reference hierarchy, no invented Xian measurements |
 | F3 | Separate field/shop/battle modes, item 3 | Implemented historically | Mode-specific interaction regression |
 | F4 | Documented battlefield command families, item 4 | Implemented historically; exact keys/timing unknown | Verified families; no unsupported exact mechanics |
-| F5 | Playable persistent loop, item 5; P1 plan | Prototype implemented | Trade/recruit/quest/travel/reward/recovery loop and reload with disposable saves |
+| F5 | Playable persistent loop, item 5; P1 plan | Prototype recovery and current-trip ledger regression verified in D-RECOVERY-RELEASE | Trade/recruit/quest/travel/reward/recovery loop and reload with disposable saves |
 | F6 | Dated reference comparison, item 6 | Documented; version uncertainty remains | Preserve review with scope/uncertainty; verify new evidence before changes |
 | F7 | Usable Xian hierarchy and visual treatment, item 7 | OPEN | Applicable usable Xian field/window evidence and actual comparison; do not close on historical comparator alone |
-| F8 | Original/licensed assets and content, item 8 | Documented policy; reverify per release | Diff/license/privacy review, no private record or unauthorized asset |
-| P1-QA | Desktop/mobile accessibility and localization, public P1 | Historical v26 isolated checks passed; broader checks open | Actual regression, keyboard/screen reader and physical device outcomes |
-| P1-PWA | Local saves, migration and offline PWA, public P1 | Historical isolated v26 offline pass; direct production offline open | Disposable validation, actual device/install/offline outcomes where safe; no user state access |
+| F8 | Original/licensed assets and content, item 8 | D-RECOVERY-RELEASE changed only authored code/tests; reverify per release | Diff/license/privacy review, no private record or unauthorized asset |
+| P1-QA | Desktop/mobile accessibility and localization, public P1 | D-RECOVERY-RELEASE: Chromium result focus and English/Indonesian accessible names/descriptions verified; broader checks open | Actual regression, keyboard/screen reader and physical device outcomes |
+| P1-PWA | Local saves, migration and offline PWA, public P1 | D-RECOVERY-RELEASE: disposable Chromium offline upgrade and recovery verified; direct production offline open | Disposable validation, actual device/install/offline outcomes where safe; no user state access |
 | C-DOMAINS | Other public Xian domain gaps, coverage matrix | Partial / unaudited by domain | Scoped provenance and claims for history, geography, economy, mercenary, combat, inventory, crafting, quests, guild and progression |
 
 ## Required private ultimate-blueprint map

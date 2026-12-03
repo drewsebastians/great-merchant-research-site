@@ -4,6 +4,15 @@ Current orchestration record is advisory coordination metadata, not a platform l
 
 ## Current coordination record — Dot recovery and accessibility release
 
+- State: RELEASED; integration owner: none. Task `D-RECOVERY-RELEASE` attempt 1; terminal continuation key `D-RECOVERY-RELEASE/1/3e100cfb32656a0be769d07a333bb4ac81d8be1a`.
+- Release `3e100cfb32656a0be769d07a333bb4ac81d8be1a` contains the five exact tested game and test blobs: Return/Recover dismiss the result overlay, recovery records the current trip without another charge, and the result title exposes the visible summary to the accessibility tree.
+- Verification: 51/51 tests, syntax/content/diff, disposable Chromium pointer/keyboard, English/Indonesian accessibility-tree, persisted settlement and emulated-touch offline upgrade. [Pages run 47218512491](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47218512491) succeeded on the exact release. Public HTML and both changed modules matched and a fresh Chromium HTTPS relay rendered onboarding and the town scene. The public deployments endpoint named this release SHA in the github-pages environment; the unauthenticated Pages configuration and latest-build endpoints returned 404.
+- Rollback reference: `d43938a0b97b81ceeadbe9c8c0b316a18cd927ff`; use a governed corrective commit, not a forced rollback.
+- Pending: no release operation; this docs-only checkpoint may trigger a routine Pages rebuild without game changes. Physical-device, screen-reader and direct production offline checks remain open. No user save, private source or fidelity claim.
+- Next: verify that the separate Android QA environment serves the intended immutable candidate before collecting physical device evidence. Private continuity remains subject to approved checkpoint access.
+
+## Historical Dot recovery and accessibility release claim
+
 - State: ACTIVE; sole integration owner: Dot.
 - Run/task/attempt: `dot-recovery-20261203-r1` / `D-RECOVERY-RELEASE` / 1.
 - Starting main and rollback reference: `d43938a0b97b81ceeadbe9c8c0b316a18cd927ff`.
@@ -11,7 +20,7 @@ Current orchestration record is advisory coordination metadata, not a platform l
 - Scope: P1-QA/F5 results exit, defeat settlement and accessible result summaries; P1-PWA/F8 disposable offline regression. Original prototype only.
 - Reconciliation: project owner confirmed no other session is active; no other integration owner or pending GitHub work observed before claim.
 - Verification: 51/51 Node tests, syntax/content/diff checks, disposable Chromium keyboard/pointer, English/Indonesian accessibility-tree, persistence and emulated-touch offline upgrade. Physical device and screen-reader behavior not verified; no fidelity or private-continuity claim.
-- Pending: verify claim readback, promote the exact tested game/test blobs against the expected main head, verify normal Pages workflow and public rendering, then release ownership.
+- This historical claim was subsequently released; refer to the current record above.
 
 ## Historical coordination record — Dot keyboard release
 

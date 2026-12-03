@@ -240,7 +240,7 @@
         "F8"
       ],
       "stream": "D",
-      "status": "ACTIVE",
+      "status": "VERIFIED",
       "priority": 2,
       "depends": [
         "D-KEYBOARD-RELEASE"
@@ -252,7 +252,12 @@
       "acceptance": "Results exit clears the overlay; defeat recovery records the current trip without double charging; result controls expose accessible labels and outcome summary; exact normal Pages release and public rendering verified.",
       "run_id": "dot-recovery-20261203-r1",
       "attempt": 1,
-      "candidate": "9cc75c21f4c3574097ce1930ecc777dc4977b97b"
+      "candidate": "9cc75c21f4c3574097ce1930ecc777dc4977b97b",
+      "base": "d43938a0b97b81ceeadbe9c8c0b316a18cd927ff",
+      "checkpoint": "3e100cfb32656a0be769d07a333bb4ac81d8be1a",
+      "workflow_run": "47218512491",
+      "continuation_key": "D-RECOVERY-RELEASE/1/3e100cfb32656a0be769d07a333bb4ac81d8be1a",
+      "verification": "51/51; Chromium outcome focus, accessibility tree in both languages and disposable offline upgrade; exact deployed modules and scene verified. Physical-device, screen-reader, direct production offline and fidelity remain open."
     }
   ]
 }
