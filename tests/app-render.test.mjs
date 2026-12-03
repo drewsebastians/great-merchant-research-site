@@ -3,6 +3,9 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
 const elements = new Map();
+const townHotspots = new Map();
+const battleControls = new Map();
+const townActionWindows = new Map();
 const clickHandlers = [];
 const submitHandlers = [];
 const contextMenuHandlers = [];
@@ -32,7 +35,11 @@ function element(selector) {
 globalThis.document = {
   documentElement: { lang: "en" },
   activeElement: null,
-  querySelector: element,
+  querySelector(selector) {
+    if (selector.startsWith('.client-window.window-active[data-window-name="')) return townActionWindows.get(selector) || null;
+    if (selector.startsWith(".battlefield-view ")) return battleControls.get(selector) || null;
+    return townHotspots.get(selector) || element(selector);
+  },
   querySelectorAll() { return []; },
   addEventListener(type, handler) {
     if (type === "click") clickHandlers.push(handler);
@@ -73,13 +80,134 @@ await import("../game/app.mjs?client-shell-test");
 const gameStyles = await readFile(new URL("../game/styles.css", import.meta.url), "utf8");
 const gameHtml = await readFile(new URL("../game/index.html", import.meta.url), "utf8");
 const gameApp = await readFile(new URL("../game/app.mjs", import.meta.url), "utf8");
+const worldContent = element("#world-content");
+let worldContentHtml = worldContent.innerHTML;
+Object.defineProperty(worldContent, "innerHTML", {
+  configurable: true,
+  get() { return worldContentHtml; },
+  set(html) {
+    worldContentHtml = html;
+    for (const hotspot of townHotspots.values()) {
+      if (document.activeElement === hotspot) document.activeElement = document.body;
+      hotspot.isConnected = false;
+    }
+    townHotspots.clear();
+    for (const control of battleControls.values()) {
+      if (document.activeElement === control) document.activeElement = document.body;
+      control.isConnected = false;
+    }
+    battleControls.clear();
+    for (const name of ["travel", "market"]) {
+      if (!html.includes('data-town-hotspot="' + name + '"')) continue;
+      townHotspots.set('[data-town-hotspot="' + name + '"]', {
+        dataset: { window: name, townHotspot: name },
+        isConnected: true,
+        focus() { if (this.isConnected) document.activeElement = this; }
+      });
+    }
+    if (html.includes('class="battlefield-view"')) {
+      let firstEnabledTarget = null;
+      for (const match of html.matchAll(/<button\b[^>]*class="[^"]*\benemy-token\b[^"]*"[^>]*data-target="([^"]+)"[^>]*>/g)) {
+        const disabled = /\sdisabled(?:\s|>)/.test(match[0]);
+        const control = {
+          dataset: { target: match[1] },
+          disabled,
+          isConnected: true,
+          closest(selector) { return selector === ".battlefield-view" ? this : null; },
+          focus() { if (this.isConnected && !this.disabled) document.activeElement = this; }
+        };
+        battleControls.set('.battlefield-view [data-target="' + match[1] + '"]', control);
+        if (!disabled && !firstEnabledTarget) firstEnabledTarget = control;
+      }
+      if (firstEnabledTarget) battleControls.set(".battlefield-view .enemy-token:not(:disabled)", firstEnabledTarget);
+      for (const match of html.matchAll(/<button\b[^>]*data-action="([^"]+)"[^>]*>/g)) {
+        const control = {
+          dataset: { action: match[1] },
+          disabled: /\sdisabled(?:\s|>)/.test(match[0]),
+          isConnected: true,
+          closest(selector) { return selector === ".battlefield-view" ? this : null; },
+          focus() { if (this.isConnected && !this.disabled) document.activeElement = this; }
+        };
+        battleControls.set('.battlefield-view [data-action="' + match[1] + '"]', control);
+      }
+    }
+  }
+});
+worldContent.innerHTML = worldContentHtml;
+const clientWindowRoot = element("#client-window-root");
+let clientWindowHtml = clientWindowRoot.innerHTML;
+Object.defineProperty(clientWindowRoot, "innerHTML", {
+  configurable: true,
+  get() { return clientWindowHtml; },
+  set(html) {
+    clientWindowHtml = html;
+    for (const dialog of townActionWindows.values()) {
+      for (const control of [...dialog.controls, dialog.closeButton]) {
+        if (document.activeElement === control) document.activeElement = document.body;
+        control.isConnected = false;
+      }
+    }
+    townActionWindows.clear();
+    const windowMatches = [...html.matchAll(/<section class="client-window ([^"]+)" data-window-name="([^"]+)"/g)];
+    for (let index = 0; index < windowMatches.length; index += 1) {
+      const match = windowMatches[index];
+      const [, classes, windowName] = match;
+      if (!["market", "character"].includes(windowName) || !classes.split(/\s+/).includes("window-active")) continue;
+      const sectionStart = match.index + match[0].length;
+      const sectionEnd = windowMatches[index + 1]?.index ?? html.length;
+      const sectionHtml = html.slice(sectionStart, sectionEnd);
+      const selector = '.client-window.window-active[data-window-name="' + windowName + '"]';
+      const closeButton = element('[data-window-name="' + windowName + '"] .window-close');
+      closeButton.disabled = false;
+      closeButton.isConnected = true;
+      closeButton.focusCalls = 0;
+      closeButton.focus = function () {
+        this.focusCalls += 1;
+        if (this.isConnected !== false && !this.disabled) document.activeElement = this;
+      };
+      const dialog = {
+        dataset: { windowName },
+        classList: { contains(value) { return classes.split(/\s+/).includes(value); } },
+        controls: [],
+        closeButton,
+        querySelectorAll(selector) {
+          return selector === 'button[data-action]' ? this.controls : [];
+        },
+        querySelector(selector) { return selector === '.window-close' ? closeButton : null; }
+      };
+      for (const buttonMatch of sectionHtml.matchAll(/<button\b([^>]*)>/g)) {
+        const attributes = buttonMatch[1];
+        const actionName = attributes.match(/\bdata-action="([^"]+)"/)?.[1];
+        if (!actionName) continue;
+        dialog.controls.push({
+          dataset: {
+            action: actionName,
+            item: attributes.match(/\bdata-item="([^"]+)"/)?.[1]
+          },
+          disabled: /\sdisabled(?:\s|$)/.test(attributes),
+          isConnected: true,
+          focusCalls: 0,
+          closest(selector) {
+            return selector === ".client-window" || selector === "[data-window-name]" ? dialog : null;
+          },
+          focus() {
+            this.focusCalls += 1;
+            if (this.isConnected && !this.disabled) document.activeElement = this;
+          }
+        });
+      }
+      townActionWindows.set(selector, dialog);
+    }
+  }
+});
 const staticIds = new Set([...gameHtml.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
 
 function savedState() { return JSON.parse(storage.get("wayfarers-ledger:v5:save")); }
 function fakeButton(dataset = {}, options = {}) {
   return { dataset, disabled: false, ...options };
 }
-function click(button) {
+function click(button, detail, { focus = true } = {}) {
+  if (detail === 0 && focus) document.activeElement = button;
   const target = { closest(selector) {
     if (selector === '[data-action^="onboarding-"]') return button?.dataset?.action?.startsWith("onboarding-") ? button : null;
     if (selector === ".guide-backdrop") return button?.backdrop ? button : null;
@@ -89,11 +217,11 @@ function click(button) {
     if (selector === "[data-formation-front]") return button?.dataset?.formationFront ? button : null;
     if (selector === "[data-route]") return button?.dataset?.route ? button : null;
     if (selector === "[data-target]") return button?.dataset?.target ? button : null;
-    if (selector === "[data-window-name]") return button?.dataset?.windowName ? button : null;
+    if (selector === "[data-window-name]") return button?.dataset?.windowName ? button : button?.closest?.(selector) || null;
     if (selector === "button") return button || null;
     return null;
   } };
-  clickHandlers.at(-1)({ target });
+  clickHandlers.at(-1)({ target, detail });
 }
 function contextMenu(button) {
   let prevented = false;
@@ -425,6 +553,154 @@ test("context windows move focus on open, active-window change, Escape and close
   assert.deepEqual(after.party, before.party);
 });
 
+test("town hotspots restore focus after Escape and close across rerenders", () => {
+  assert.match(gameApp, /data-town-hotspot="travel"/);
+  assert.match(gameApp, /data-town-hotspot="market"/);
+  click(fakeButton({ action: "onboarding-close" }));
+  const before = savedState();
+  const progressBefore = {
+    phase: before.phase,
+    day: before.day,
+    coin: before.coin,
+    completedRoutes: before.completedRoutes,
+    routeRuns: before.routeRuns,
+    party: before.party,
+    inventory: before.inventory
+  };
+
+  for (const name of ["market", "travel"]) {
+    const selector = '[data-town-hotspot="' + name + '"]';
+    for (const closeMode of ["Escape", "button"]) {
+      const opener = townHotspots.get(selector);
+      assert.ok(opener?.isConnected, name + " town hotspot is rendered");
+      click(opener);
+      assert.equal(opener.isConnected, false, "opening replaced the town hotspot node");
+      const openRenderHotspot = townHotspots.get(selector);
+      assert.ok(openRenderHotspot?.isConnected);
+      assert.notEqual(openRenderHotspot, opener);
+      assert.equal(document.activeElement, element('[data-window-name="' + name + '"] .window-close'));
+
+      if (closeMode === "Escape") {
+        let prevented = false;
+        keyHandlers.at(-1)({ key: "Escape", preventDefault() { prevented = true; } });
+        assert.equal(prevented, true);
+      } else {
+        action("close-window", { windowClose: name });
+      }
+
+      assert.equal(openRenderHotspot.isConnected, false, "closing replaced the town hotspot node");
+      const restoredHotspot = townHotspots.get(selector);
+      assert.ok(restoredHotspot?.isConnected);
+      assert.notEqual(restoredHotspot, openRenderHotspot);
+      assert.equal(document.activeElement, restoredHotspot);
+      assert.equal(element("#client-window-root").innerHTML, "");
+      const after = savedState();
+      assert.deepEqual({
+        phase: after.phase,
+        day: after.day,
+        coin: after.coin,
+        completedRoutes: after.completedRoutes,
+        routeRuns: after.routeRuns,
+        party: after.party,
+        inventory: after.inventory
+      }, progressBefore);
+    }
+  }
+
+  const travelSelector = '[data-town-hotspot="travel"]';
+  click(townHotspots.get(travelSelector));
+  click(fakeButton({ tab: "inventory" }));
+  assert.equal(document.activeElement, element('[data-window-name="inventory"] .window-close'));
+  keyHandlers.at(-1)({ key: "Escape", preventDefault() {} });
+  assert.equal(document.activeElement, element('[data-window-name="travel"] .window-close'));
+  keyHandlers.at(-1)({ key: "Escape", preventDefault() {} });
+  assert.equal(document.activeElement, townHotspots.get(travelSelector));
+});
+
+test("keyboard battle focus follows live controls and yields to terminal results", () => {
+  click(fakeButton({ action: "onboarding-close" }));
+  assert.equal(savedState().phase, "town");
+  assert.ok(savedState().party.some((unit) => unit.id === "scout"));
+  assert.ok(savedState().inventory.ration > 0);
+
+  openWindow("travel");
+  click(fakeButton({ action: "start" }), 0);
+  assert.equal(savedState().phase, "battle");
+
+  const firstTargetSelector = ".battlefield-view .enemy-token:not(:disabled)";
+  const targetSelector = (id) => '.battlefield-view [data-target="' + id + '"]';
+  const attackSelector = '.battlefield-view [data-action="attack"]';
+  let target = battleControls.get(firstTargetSelector);
+  assert.ok(target?.isConnected && !target.disabled);
+  assert.equal(document.activeElement, target);
+  const firstTargetId = target.dataset.target;
+
+  click(target, 0);
+  target = battleControls.get(targetSelector(firstTargetId));
+  assert.ok(target?.isConnected && !target.disabled);
+  assert.equal(document.activeElement, target);
+
+  let attack = battleControls.get(attackSelector);
+  assert.ok(attack?.isConnected && !attack.disabled);
+  click(attack, 0);
+  assert.equal(savedState().phase, "battle");
+  const attackAfterFirst = battleControls.get(attackSelector);
+  assert.ok(attackAfterFirst?.isConnected && !attackAfterFirst.disabled);
+  assert.notEqual(attackAfterFirst, attack);
+  assert.equal(document.activeElement, attackAfterFirst);
+
+  click(attackAfterFirst, 0);
+  const afterFirstEnemy = savedState();
+  assert.equal(afterFirstEnemy.phase, "battle");
+  assert.equal(afterFirstEnemy.battle.enemies.find((enemy) => enemy.id === firstTargetId)?.hp, 0);
+  const defeatedTarget = battleControls.get(targetSelector(firstTargetId));
+  assert.ok(defeatedTarget?.disabled);
+  assert.notEqual(document.activeElement, defeatedTarget);
+  assert.ok(document.activeElement?.dataset?.target);
+  assert.ok(document.activeElement.isConnected && !document.activeElement.disabled);
+  assert.notEqual(document.activeElement.dataset.target, firstTargetId);
+
+  const nextTargetId = document.activeElement.dataset.target;
+  click(document.activeElement, 0);
+  target = battleControls.get(targetSelector(nextTargetId));
+  assert.ok(target?.isConnected && !target.disabled);
+  assert.equal(document.activeElement, target);
+
+  click(fakeButton({ tab: "inventory" }));
+  const dialogFocus = element('[data-window-name="inventory"] .window-close');
+  assert.equal(document.activeElement, dialogFocus);
+  const backgroundTarget = battleControls.get(targetSelector(nextTargetId));
+  click(backgroundTarget, 0, { focus: false });
+  assert.equal(document.activeElement, dialogFocus);
+  action("close-window", { windowClose: "inventory" });
+
+  let attacks = 0;
+  while (savedState().phase === "battle" && attacks < 6) {
+    attack = battleControls.get(attackSelector);
+    if (!attack || attack.disabled) {
+      target = battleControls.get(firstTargetSelector);
+      assert.ok(target?.isConnected && !target.disabled);
+      click(target, 0);
+      attack = battleControls.get(attackSelector);
+    }
+    assert.ok(attack?.isConnected && !attack.disabled);
+    click(attack, 0);
+    attacks += 1;
+    if (savedState().phase === "battle") {
+      assert.ok(document.activeElement?.isConnected);
+      assert.equal(document.activeElement.disabled, false);
+      assert.ok(
+        document.activeElement === battleControls.get(attackSelector) ||
+        document.activeElement === battleControls.get(firstTargetSelector)
+      );
+    }
+  }
+  assert.ok(["victory", "defeat"].includes(savedState().phase));
+  assert.match(element("#client-window-root").innerHTML, /data-window-name="results"/);
+  assert.equal(document.activeElement, element('[data-window-name="results"] .window-titlebar h2'));
+});
+
+
 test("reload clears a stale saved toast without changing journey progress", async () => {
   const prior = savedState();
   prior.day = 5;
@@ -439,4 +715,90 @@ test("reload clears a stale saved toast without changing journey progress", asyn
   assert.equal(savedState().notice, null);
   assert.equal(element("#notice").textContent, "");
   assert.equal(element("#notice").classList.contains("show"), false);
+});
+
+test("town keyboard trade and hiring retain focus while pointer purchases do not force it", () => {
+  click(fakeButton({ action: "onboarding-close" }));
+  click(fakeButton({ action: "reset" }));
+  click(fakeButton({ action: "onboarding-close" }));
+
+  const initial = savedState();
+  assert.equal(initial.phase, "town");
+  assert.equal(initial.coin, 60);
+  assert.equal(initial.inventory.ration, 2);
+  assert.equal(initial.inventory.tonic, 1);
+  assert.equal(initial.party.length, 1);
+
+  const marketSelector = '.client-window.window-active[data-window-name="market"]';
+  const actionButton = (dialog, actionName, itemId) =>
+    dialog.controls.find((candidate) =>
+      candidate.dataset.action === actionName && candidate.dataset.item === itemId
+    );
+
+  openWindow("market");
+  let market = townActionWindows.get(marketSelector);
+  let buy = actionButton(market, "buy", "ration");
+  assert.ok(buy?.isConnected && !buy.disabled);
+  click(buy, 0);
+
+  assert.equal(savedState().coin, 54);
+  assert.equal(savedState().inventory.ration, 3);
+  market = townActionWindows.get(marketSelector);
+  let replacement = actionButton(market, "buy", "ration");
+  assert.ok(replacement?.isConnected && !replacement.disabled);
+  assert.notEqual(replacement, buy);
+  assert.equal(document.activeElement, replacement);
+
+  buy = replacement;
+  click(buy, 0);
+  assert.equal(savedState().coin, 48);
+  assert.equal(savedState().inventory.ration, 4);
+  market = townActionWindows.get(marketSelector);
+  replacement = actionButton(market, "buy", "ration");
+  assert.ok(replacement?.isConnected && !replacement.disabled);
+  assert.notEqual(replacement, buy);
+  assert.equal(document.activeElement, replacement);
+
+  const sellTonic = actionButton(market, "sell", "tonic");
+  assert.ok(sellTonic?.isConnected && !sellTonic.disabled);
+  click(sellTonic, 0);
+  assert.equal(savedState().coin, 55);
+  assert.equal(savedState().inventory.tonic, 0);
+  market = townActionWindows.get(marketSelector);
+  const disabledSell = actionButton(market, "sell", "tonic");
+  assert.ok(disabledSell?.isConnected && disabledSell.disabled);
+  assert.equal(sellTonic.isConnected, false);
+  assert.equal(document.activeElement, market.closeButton);
+  assert.equal(market.dataset.windowName, "market");
+  assert.ok(market.closeButton.isConnected && !market.closeButton.disabled);
+
+  openWindow("character");
+  const characterSelector = '.client-window.window-active[data-window-name="character"]';
+  let character = townActionWindows.get(characterSelector);
+  const hire = actionButton(character, "hire", undefined);
+  assert.ok(hire?.isConnected && !hire.disabled);
+  click(hire, 0);
+  assert.equal(savedState().coin, 33);
+  assert.equal(savedState().party.length, 2);
+  assert.ok(savedState().party.some((member) => member.id === "scout"));
+  character = townActionWindows.get(characterSelector);
+  const unavailableHire = actionButton(character, "hire", undefined);
+  assert.ok(unavailableHire?.isConnected && unavailableHire.disabled);
+  assert.equal(document.activeElement, character.closeButton);
+  assert.equal(character.dataset.windowName, "character");
+  assert.ok(character.closeButton.isConnected && !character.closeButton.disabled);
+
+  openWindow("market");
+  market = townActionWindows.get(marketSelector);
+  const pointerFocusSentinel = { marker: "keep pointer focus" };
+  document.activeElement = pointerFocusSentinel;
+  const pointerBuy = actionButton(market, "buy", "ration");
+  assert.ok(pointerBuy?.isConnected && !pointerBuy.disabled);
+  click(pointerBuy, 1, { focus: false });
+  assert.equal(savedState().coin, 27);
+  assert.equal(savedState().inventory.ration, 5);
+  market = townActionWindows.get(marketSelector);
+  assert.equal(document.activeElement, pointerFocusSentinel);
+  assert.equal(market.controls.some((control) => control.focusCalls > 0), false);
+  assert.equal(market.closeButton.focusCalls, 0);
 });

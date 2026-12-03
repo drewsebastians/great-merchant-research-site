@@ -22,6 +22,7 @@ let dismissedNotice = null;
 const ui = {
   openWindows: [],
   activeWindow: null,
+  windowFocusReturns: {},
   selectedUnitId: state.formationFrontId || state.party[0]?.id || "mara",
   selectedGroup: "all",
   pendingCommand: null,
@@ -537,8 +538,8 @@ function renderChatFeed() {
   return lines.map((entry) => '<div class="chat-line ' + entry.type + '"><i></i><span>' + safe(entry.text) + '</span></div>').join("") || '<div class="chat-line"><i></i><span>' + label("The road is quiet.", "Jalan sedang tenang.") + '</span></div>';
 }
 function renderTownHotspots() {
-  return '<div class="town-hotspots"><button type="button" class="npc-hotspot route-hotspot" data-window="travel"><span class="npc-medallion">⌖</span><small>' + label("ROUTE STEWARD", "PENGELOLA RUTE") + '</small><strong>' + label("Region chart", "Peta wilayah") + '</strong></button>' +
-    '<button type="button" class="npc-hotspot market-hotspot" data-window="market"><span class="npc-medallion">¤</span><small>' + label("EXCHANGE KEEPER", "PENJAGA BURSA") + '</small><strong>' + label("Shop & provisions", "Toko & bekal") + '</strong></button>' +
+  return '<div class="town-hotspots"><button type="button" class="npc-hotspot route-hotspot" data-town-hotspot="travel" data-window="travel"><span class="npc-medallion">⌖</span><small>' + label("ROUTE STEWARD", "PENGELOLA RUTE") + '</small><strong>' + label("Region chart", "Peta wilayah") + '</strong></button>' +
+    '<button type="button" class="npc-hotspot market-hotspot" data-town-hotspot="market" data-window="market"><span class="npc-medallion">¤</span><small>' + label("EXCHANGE KEEPER", "PENJAGA BURSA") + '</small><strong>' + label("Shop & provisions", "Toko & bekal") + '</strong></button>' +
     '<button type="button" class="npc-hotspot crew-hotspot" data-window="character"><span class="npc-medallion">♙</span><small>' + label("RECRUITMENT BOARD", "PAPAN REKRUTMEN") + '</small><strong>' + label("Meet the crew", "Temui awak") + '</strong></button></div>';
 }
 function renderMiniMap() {
@@ -636,14 +637,26 @@ function focusClientMenuButton(name) {
   if (!name) return;
   document.querySelector('#client-menu [data-window="' + name + '"]')?.focus?.();
 }
+function focusTownHotspot(name) {
+  if (name !== "travel" && name !== "market") return false;
+  const target = document.querySelector('[data-town-hotspot="' + name + '"]');
+  if (!target) return false;
+  target.focus?.();
+  return document.activeElement === target;
+}
 function focusAfterClientWindowClose(closedName) {
+  const townHotspot = ui.windowFocusReturns[closedName];
+  delete ui.windowFocusReturns[closedName];
   if (focusClientWindow()) return;
+  if (focusTownHotspot(townHotspot)) return;
   focusClientMenuButton(closedName);
 }
-function openWindow(name) {
+function openWindow(name, opener = null) {
   if (state.phase === "battle" && ["travel", "market", "character", "property"].includes(name)) return;
   const tabNames = { travel: "journey", market: "market", character: "roster", inventory: "inventory", status: "roster", property: "journal", quest: "journal", community: "journal", system: "preferences" };
   if (tabNames[name]) state = changeTab(state, tabNames[name]);
+  const townHotspot = opener?.dataset?.townHotspot;
+  ui.windowFocusReturns[name] = townHotspot === "travel" || townHotspot === "market" ? townHotspot : null;
   ui.openWindows = ui.openWindows.filter((openName) => openName !== name && openName !== "results");
   ui.openWindows.push(name);
   ui.activeWindow = name;
@@ -737,21 +750,103 @@ function deviceClockText() {
   const now = new Date();
   return String(now.getHours()).padStart(2, "0") + ":" + String(now.getMinutes()).padStart(2, "0");
 }
-function transition(next) {
+function battleFocusRequest(button, event) {
+  if (event.detail !== 0 || !button?.closest(".battlefield-view")) return null;
+  if (button.dataset.target) return { type: "target", value: button.dataset.target };
+  if (button.dataset.action) return { type: "action", value: button.dataset.action };
+  return null;
+}
+function focusBattleControl(selector) {
+  const control = document.querySelector(selector);
+  if (!control || control.disabled || control.isConnected === false) return false;
+  control.focus?.();
+  return document.activeElement === control;
+}
+function focusFirstBattleTarget() {
+  return focusBattleControl(".battlefield-view .enemy-token:not(:disabled)");
+}
+function restoreBattleFocus(previousPhase, request) {
+  if (!request || guideOpen || ui.mapMaximized || ui.activeWindow || ui.openWindows.length) return;
+  if (request.type === "entry") {
+    if (previousPhase !== "battle") focusFirstBattleTarget();
+    return;
+  }
+  if (previousPhase !== "battle") return;
+  const selector = request.type === "target"
+    ? '.battlefield-view [data-target="' + request.value + '"]'
+    : request.type === "action"
+      ? '.battlefield-view [data-action="' + request.value + '"]'
+      : null;
+  if (selector && focusBattleControl(selector)) return;
+  focusFirstBattleTarget();
+}
+function transition(next, focusRequest = null) {
   const previousPhase = state.phase;
   state = next;
   showNotice(state.notice);
   if (state.phase === "victory" || state.phase === "defeat") {
     ui.openWindows = ["results"];
     ui.activeWindow = "results";
+    ui.windowFocusReturns = {};
   }
-  else if (previousPhase !== "battle" && state.phase === "battle") { ui.openWindows = []; ui.activeWindow = null; }
+  else if (previousPhase !== "battle" && state.phase === "battle") {
+    ui.openWindows = [];
+    ui.activeWindow = null;
+    ui.windowFocusReturns = {};
+  }
   else if (previousPhase === "battle" && state.phase !== "battle") {
     ui.openWindows = [];
     ui.activeWindow = null;
+    ui.windowFocusReturns = {};
     ui.pendingCommand = null;
   }
   render();
+  if (state.phase === "battle") restoreBattleFocus(previousPhase, focusRequest);
+  else if (focusRequest && previousPhase === "battle" && (state.phase === "victory" || state.phase === "defeat")) {
+    const resultTitle = document.querySelector('[data-window-name="results"] .window-titlebar h2');
+    if (resultTitle) {
+      resultTitle.tabIndex = -1;
+      resultTitle.focus?.();
+    }
+  }
+}
+
+function focusAfterTownAction(windowName, action, itemId) {
+  const dialog = document.querySelector(
+    '.client-window.window-active[data-window-name="' + windowName + '"]'
+  );
+  if (!dialog || ui.activeWindow !== windowName || ui.openWindows.at(-1) !== windowName) return false;
+
+  const replacement = [...dialog.querySelectorAll('button[data-action]')].find((candidate) =>
+    candidate.dataset.action === action &&
+    (action === "hire" || candidate.dataset.item === itemId)
+  );
+  if (replacement && !replacement.disabled && replacement.isConnected !== false) {
+    replacement.focus?.();
+    if (document.activeElement === replacement) return true;
+  }
+
+  const closeButton = dialog.querySelector(".window-close");
+  if (!closeButton || closeButton.disabled || closeButton.isConnected === false) return false;
+  closeButton.focus?.();
+  return document.activeElement === closeButton;
+}
+
+function transitionTownAction(next, event, button, action) {
+  const windowName = action === "hire" ? "character" : "market";
+  const owner = button.closest?.(".client-window");
+  const itemId = button.dataset.item;
+  const shouldRestoreFocus =
+    event.detail === 0 &&
+    ui.activeWindow === windowName &&
+    ui.openWindows.at(-1) === windowName &&
+    owner?.dataset.windowName === windowName &&
+    owner.classList.contains("window-active");
+
+  transition(next);
+  if (shouldRestoreFocus && ui.activeWindow === windowName) {
+    focusAfterTownAction(windowName, action, itemId);
+  }
 }
 
 document.addEventListener("click", (event) => {
@@ -799,31 +894,37 @@ document.addEventListener("click", (event) => {
     return;
   }
   const targetButton = event.target.closest("[data-target]");
-  if (targetButton) { transition(setTarget(state, targetButton.dataset.target)); return; }
+  if (targetButton) {
+    transition(setTarget(state, targetButton.dataset.target), battleFocusRequest(targetButton, event));
+    return;
+  }
   const button = event.target.closest("button");
   if (!button || button.disabled) return;
   if (button.dataset.languageOption) { transition(setLanguage(state, button.dataset.languageOption)); return; }
-  if (button.dataset.window) { openWindow(button.dataset.window); return; }
+  if (button.dataset.window) { openWindow(button.dataset.window, button); return; }
   if (button.dataset.tab) {
     const tabWindow = { journey: "travel", market: "market", roster: "character", inventory: "inventory", journal: "quest", preferences: "system" };
-    openWindow(tabWindow[button.dataset.tab] || "travel");
+    openWindow(tabWindow[button.dataset.tab] || "travel", button);
     return;
   }
   const action = button.dataset.action;
   if (!action) return;
-  if (action === "start") transition(startRoute(state));
+  if (action === "start") {
+    const focusRequest = event.detail === 0 ? { type: "entry" } : null;
+    transition(startRoute(state), focusRequest);
+  }
   else if (action === "quest-filter") { ui.questFilter = button.dataset.filter; render(); }
   else if (action === "quest-select") { ui.selectedQuestId = button.dataset.questId; render(); }
-  else if (action === "hire") transition(hireScout(state));
-  else if (action === "buy") transition(buyItem(state, button.dataset.item));
+  else if (action === "hire") transitionTownAction(hireScout(state), event, button, action);
+  else if (action === "buy") transitionTownAction(buyItem(state, button.dataset.item), event, button, action);
   else if (action === "craft") transition(craftRecipe(state, button.dataset.recipe));
   else if (action === "equip") transition(equipItem(state, button.dataset.item));
   else if (action === "unequip") transition(equipItem(state, null));
-  else if (action === "sell") transition(sellItem(state, button.dataset.item));
-  else if (action === "use-tonic") transition(useTonic(state));
-  else if (action === "strike" || action === "attack") transition(performAction(state, "strike"));
-  else if (action === "brace" || action === "hold") transition(performAction(state, "brace"));
-  else if (action === "technique") transition(performAction(state, action));
+  else if (action === "sell") transitionTownAction(sellItem(state, button.dataset.item), event, button, action);
+  else if (action === "use-tonic") transition(useTonic(state), battleFocusRequest(button, event));
+  else if (action === "strike" || action === "attack") transition(performAction(state, "strike"), battleFocusRequest(button, event));
+  else if (action === "brace" || action === "hold") transition(performAction(state, "brace"), battleFocusRequest(button, event));
+  else if (action === "technique") transition(performAction(state, action), battleFocusRequest(button, event));
   else if (action === "move") { ui.pendingCommand = "move"; state.notice = label("Choose a position for the selected unit.", "Pilih posisi untuk unit yang dipilih."); showNotice(state.notice); render(); }
   else if (action === "move-to") {
     ui.unitZones[ui.selectedUnitId] = button.dataset.zone;
@@ -835,7 +936,7 @@ document.addEventListener("click", (event) => {
   }
   else if (action === "stop") { ui.pendingCommand = null; state.notice = label("The selected unit's pending order has stopped.", "Perintah tertunda untuk unit terpilih dihentikan."); showNotice(state.notice); render(); }
   else if (action === "select-group") { ui.selectedGroup = button.dataset.group; render(); }
-  else if (action === "withdraw") transition(withdrawFromBattle(state));
+  else if (action === "withdraw") transition(withdrawFromBattle(state), battleFocusRequest(button, event));
   else if (action === "toggle-peace") { ui.peaceMode = !ui.peaceMode; render(); }
   else if (action === "toggle-trade") { ui.tradeEnabled = !ui.tradeEnabled; render(); }
   else if (action === "map-maximize") {
@@ -865,6 +966,7 @@ document.addEventListener("click", (event) => {
     state = resetJourney();
     ui.openWindows = [];
     ui.activeWindow = null;
+    ui.windowFocusReturns = {};
     ui.selectedUnitId = state.formationFrontId;
     ui.selectedGroup = "all";
     ui.pendingCommand = null;
