@@ -231,8 +231,10 @@ test("withdrawing ends the encounter, preserves no route reward and returns a li
   assert.equal(withdrawn.battle, null);
   assert.equal(withdrawn.day, state.day + 1);
   assert.equal(withdrawn.tripLedger, null);
-  assert.equal(withdrawn.lastSettlement.rewardCoin, 0);
-  assert.equal(withdrawn.lastSettlement.netProceeds, -6);
+  assert.deepEqual(withdrawn.lastSettlement, {
+    routeId: "mosswind", rationCost: 6, rewardCoin: 0, cargoValue: 0,
+    cargoSoldRevenue: 0, cargoCount: 0, cargoSoldCount: 0, netProceeds: -6
+  });
   assert.ok(withdrawn.party.every((unit) => unit.hp > 0));
   assert.equal(withdrawFromBattle(withdrawn).phase, "town");
 });
@@ -246,4 +248,54 @@ test("a defeated crew can recover and retry without taking route rewards", () =>
   assert.equal(recovered.phase, "town");
   assert.equal(recovered.inventory.seal, 0);
   assert.equal(recovered.day, 2);
+});
+
+test("recovering after a later failed trip records its cost without rewards", () => {
+  let state = startRoute(preparedState());
+  while (state.phase === "battle") state = performAction(state, "strike");
+  state = returnToTown(state);
+  const earlierSettlement = { ...state.lastSettlement };
+  assert.equal(earlierSettlement.routeId, "mosswind");
+  assert.equal(earlierSettlement.netProceeds, 12);
+
+  state = selectRoute(state, "amber-quarry");
+  const beforeTrip = state;
+  state = startRoute(state);
+  assert.equal(state.inventory.ration, beforeTrip.inventory.ration - 1);
+  state.battle.enemies.forEach((enemy) => { enemy.damage = 100; });
+  let turns = 0;
+  while (state.phase === "battle" && turns < 6) {
+    state = performAction(state, "brace");
+    turns += 1;
+  }
+  assert.equal(state.phase, "defeat");
+  assert.deepEqual(state.lastSettlement, earlierSettlement);
+  assert.equal(state.tripLedger.routeId, "amber-quarry");
+  assert.equal(state.tripLedger.rewardCoin, 0);
+  assert.equal(state.tripLedger.cargoCount, 0);
+
+  const beforeRecovery = {
+    coin: state.coin,
+    inventory: { ...state.inventory },
+    reputation: state.reputation,
+    routeRuns: state.routeRuns,
+    completedRoutes: [...state.completedRoutes],
+    routeCleared: state.routeCleared,
+    day: state.day
+  };
+  const recovered = recoverInTown(state);
+  assert.equal(recovered.phase, "town");
+  assert.equal(recovered.battle, null);
+  assert.equal(recovered.tripLedger, null);
+  assert.deepEqual(recovered.lastSettlement, {
+    routeId: "amber-quarry", rationCost: 6, rewardCoin: 0, cargoValue: 0,
+    cargoSoldRevenue: 0, cargoCount: 0, cargoSoldCount: 0, netProceeds: -6
+  });
+  assert.equal(recovered.coin, beforeRecovery.coin);
+  assert.deepEqual(recovered.inventory, beforeRecovery.inventory);
+  assert.equal(recovered.reputation, beforeRecovery.reputation);
+  assert.equal(recovered.routeRuns, beforeRecovery.routeRuns);
+  assert.deepEqual(recovered.completedRoutes, beforeRecovery.completedRoutes);
+  assert.equal(recovered.routeCleared, beforeRecovery.routeCleared);
+  assert.equal(recovered.day, beforeRecovery.day + 1);
 });

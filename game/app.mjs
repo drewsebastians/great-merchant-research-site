@@ -40,6 +40,7 @@ if (state.phase === "victory" || state.phase === "defeat") {
   ui.activeWindow = "results";
 }
 const label = (english, indonesian = english) => state.language === "id" ? indonesian : english;
+const RESULTS_OUTCOME_COPY_ID = "results-outcome-copy";
 const CAMPAIGN_SEASONS = [
   { en: "BUDBREAK", id: "TUNAS" },
   { en: "HIGHSUN", id: "MATAHARI" },
@@ -190,7 +191,7 @@ function localizeUI(value) {
     preservedSegments.push(segment);
     return marker;
   });
-  localized = localized.replace(/\s(?:class|id|style|role|data-[\w-]+|aria-(?:pressed|modal|current|valuemin|valuemax|valuenow|controls|labelledby)|type|value|tabindex)\s*=\s*(?:"[^"]*"|'[^']*')/gi, (attribute) => {
+  localized = localized.replace(/\s(?:class|id|style|role|data-[\w-]+|aria-(?:pressed|modal|current|valuemin|valuemax|valuenow|controls|labelledby|hidden|describedby)|type|value|tabindex)\s*=\s*(?:"[^"]*"|'[^']*')/gi, (attribute) => {
     const marker = "\uE000" + preservedSegments.length + "\uE001";
     preservedSegments.push(attribute);
     return marker;
@@ -330,13 +331,13 @@ function renderVictory() {
     const item = ITEMS.find((entry) => entry.id === itemId);
     return '<span><i>' + safe(item?.glyph || "◆") + '</i>' + quantity + ' ' + safe(item?.name || itemId) + '</span>';
   }).join("");
-  return '<section class="result-card victory-card"><div class="result-emblem">✓</div><small>ROUTE CLEARED · REWARD SECURED</small><h2>' + safe(route.victoryTitle) + '</h2><p>' + safe(route.victoryCopy) + '</p><div class="reward-row"><span><i>＋</i>' + route.reward.coin + ' marks</span>' + cargo + '<span><i>✦</i>' + route.reward.reputation + ' reputation</span></div>' +
-    '<button class="primary-button" type="button" data-action="return-town"><span>RETURN TO HEARTHCROSS</span><b>→</b></button></section><section class="panel result-notes"><div class="panel-head"><div><small>FIELD NOTES</small><h2>Close the errand</h2></div><span class="round-seal">01</span></div><p>Visit the Town Exchange to sell the recovered cargo, or review the crew and pack before another journey.</p><div class="mini-log">' +
+  return '<section class="result-card victory-card"><div class="result-emblem">✓</div><small>ROUTE CLEARED · REWARD SECURED</small><h2>' + safe(route.victoryTitle) + '</h2><p id="' + RESULTS_OUTCOME_COPY_ID + '">' + safe(route.victoryCopy) + '</p><div class="reward-row"><span><i>＋</i>' + route.reward.coin + ' marks</span>' + cargo + '<span><i>✦</i>' + route.reward.reputation + ' reputation</span></div>' +
+    '<button class="primary-button" type="button" data-action="return-town"><span>RETURN TO HEARTHCROSS</span><b aria-hidden="true">→</b></button></section><section class="panel result-notes"><div class="panel-head"><div><small>FIELD NOTES</small><h2>Close the errand</h2></div><span class="round-seal">01</span></div><p>Visit the Town Exchange to sell the recovered cargo, or review the crew and pack before another journey.</p><div class="mini-log">' +
     state.log.slice(0, 2).map((entry) => '<span>· ' + safe(localizeNotice(entry)) + '</span>').join("") + '</div></section>';
 }
 function renderDefeat() {
   const route = findRoute(state.activeRoute);
-  return '<section class="result-card defeat-card"><div class="result-emblem">↶</div><small>ROUTE INTERRUPTED</small><h2>The crew falls back.</h2><p>No reward was recovered from ' + safe(route.name) + '. Rest in Hearthcross, replace the ration, then choose your route again.</p><button class="primary-button" type="button" data-action="recover"><span>RECOVER IN HEARTHCROSS</span><b>→</b></button></section>';
+  return '<section class="result-card defeat-card"><div class="result-emblem">↶</div><small>ROUTE INTERRUPTED</small><h2>The crew falls back.</h2><p id="' + RESULTS_OUTCOME_COPY_ID + '">No reward was recovered from ' + safe(route.name) + '. Rest in Hearthcross, replace the ration, then choose your route again.</p><button class="primary-button" type="button" data-action="recover"><span>RECOVER IN HEARTHCROSS</span><b aria-hidden="true">→</b></button></section>';
 }
 function renderJourney() {
   const compactStatus = renderCompactObjective();
@@ -622,8 +623,9 @@ function renderClientWindow() {
     const isResult = name === "results";
     const active = name === ui.activeWindow;
     const titleId = "client-window-title-" + name;
+    const titleDescription = isResult ? ' aria-describedby="' + RESULTS_OUTCOME_COPY_ID + '"' : "";
     const centerX = names.length === 2 ? (index === 0 ? "37%" : "72%") : "50%";
-    return '<section class="client-window ' + (name === "market" ? "shop-window " : "") + (active ? "window-active" : "window-behind") + '" data-window-name="' + name + '" style="--window-center-x:' + centerX + ';z-index:' + (index + 1) + '" role="dialog" aria-modal="false" aria-labelledby="' + titleId + '"><header class="window-titlebar"><span class="window-mark" aria-hidden="true">◇</span><h2 id="' + titleId + '">' + titles[name] + '</h2>' + (isResult ? '' : '<button type="button" class="window-close" data-action="close-window" data-window-close="' + name + '" aria-label="' + label("Close window", "Tutup jendela") + '">×</button>') + '</header><div class="window-content" id="game-content-' + name + '">' + localizeUI(renderWindowContent(name)) + '</div></section>';
+    return '<section class="client-window ' + (name === "market" ? "shop-window " : "") + (active ? "window-active" : "window-behind") + '" data-window-name="' + name + '" style="--window-center-x:' + centerX + ';z-index:' + (index + 1) + '" role="dialog" aria-modal="false" aria-labelledby="' + titleId + '"><header class="window-titlebar"><span class="window-mark" aria-hidden="true">◇</span><h2 id="' + titleId + '"' + titleDescription + '>' + titles[name] + '</h2>' + (isResult ? '' : '<button type="button" class="window-close" data-action="close-window" data-window-close="' + name + '" aria-label="' + label("Close window", "Tutup jendela") + '">×</button>') + '</header><div class="window-content" id="game-content-' + name + '">' + localizeUI(renderWindowContent(name)) + '</div></section>';
   }).join("") + '</div>';
 }
 function focusClientWindow(name = ui.activeWindow) {
@@ -800,6 +802,11 @@ function transition(next, focusRequest = null) {
     ui.windowFocusReturns = {};
     ui.pendingCommand = null;
   }
+  else if ((previousPhase === "victory" || previousPhase === "defeat") && state.phase === "town") {
+    ui.openWindows = [];
+    ui.activeWindow = null;
+    ui.windowFocusReturns = {};
+  }
   render();
   if (state.phase === "battle") restoreBattleFocus(previousPhase, focusRequest);
   else if (focusRequest && previousPhase === "battle" && (state.phase === "victory" || state.phase === "defeat")) {
@@ -809,6 +816,21 @@ function transition(next, focusRequest = null) {
       resultTitle.focus?.();
     }
   }
+}
+
+function focusTownRouteHotspot() {
+  if (guideOpen || ui.mapMaximized || ui.activeWindow || ui.openWindows.length) return false;
+  const routeHotspot = document.querySelector('[data-town-hotspot="travel"]');
+  if (!routeHotspot || routeHotspot.disabled || routeHotspot.isConnected === false) return false;
+  routeHotspot.focus?.();
+  return document.activeElement === routeHotspot;
+}
+
+function transitionFromResult(next, event) {
+  const wasShowingResults = state.phase === "victory" || state.phase === "defeat";
+  const shouldRestoreFocus = wasShowingResults && event.detail === 0;
+  transition(next);
+  if (shouldRestoreFocus && state.phase === "town") focusTownRouteHotspot();
 }
 
 function focusAfterTownAction(windowName, action, itemId) {
@@ -955,8 +977,8 @@ document.addEventListener("click", (event) => {
       focusAfterClientWindowClose(closing);
     }
   }
-  else if (action === "return-town") transition(returnToTown(state));
-  else if (action === "recover") transition(recoverInTown(state));
+  else if (action === "return-town") transitionFromResult(returnToTown(state), event);
+  else if (action === "recover") transitionFromResult(recoverInTown(state), event);
   else if (action === "onboarding-replay") { guideTrigger = button; guideStep = 0; guideOpen = true; render(); }
   else if (action === "onboarding-next") { guideStep = Math.min(guideStep + 1, GUIDE_STEPS.length - 1); render(); }
   else if (action === "onboarding-back") { guideStep = Math.max(guideStep - 1, 0); render(); }

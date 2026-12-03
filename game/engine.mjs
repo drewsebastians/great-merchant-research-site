@@ -16,6 +16,20 @@ function reject(state, message) {
 function livingEnemies(state) { return state.battle.enemies.filter((enemy) => enemy.hp > 0); }
 function livingParty(state) { return state.party.filter((unit) => unit.hp > 0); }
 function firstLivingEnemy(state) { return livingEnemies(state)[0] || null; }
+function recordFailedTripSettlement(state) {
+  const trip = state.tripLedger;
+  if (!trip) return;
+  state.lastSettlement = {
+    routeId: trip.routeId,
+    rationCost: trip.rationCost,
+    rewardCoin: 0,
+    cargoValue: 0,
+    cargoSoldRevenue: 0,
+    cargoCount: 0,
+    cargoSoldCount: 0,
+    netProceeds: -trip.rationCost
+  };
+}
 export function isRouteUnlocked(state, routeId) {
   const route = ROUTES.find((entry) => entry.id === routeId);
   return Boolean(route && isQuestUnlocked(state, route.questId));
@@ -305,18 +319,7 @@ export function withdrawFromBattle(state) {
   next.day += 1;
   next.battle = null;
   next.routeCleared = false;
-  if (next.tripLedger) {
-    next.lastSettlement = {
-      routeId: next.tripLedger.routeId,
-      rationCost: next.tripLedger.rationCost,
-      rewardCoin: 0,
-      cargoValue: 0,
-      cargoSoldRevenue: 0,
-      cargoCount: 0,
-      cargoSoldCount: 0,
-      netProceeds: -next.tripLedger.rationCost
-    };
-  }
+  recordFailedTripSettlement(next);
   next.tripLedger = null;
   return record(next, "The crew withdraws to Hearthcross and recovers. No route reward was collected.");
 }
@@ -377,6 +380,7 @@ export function recoverInTown(state) {
   next.activeTab = "journey";
   next.day += 1;
   next.battle = null;
+  recordFailedTripSettlement(next);
   next.tripLedger = null;
   return record(next, "The crew recovers in Hearthcross. No route reward was collected.");
 }

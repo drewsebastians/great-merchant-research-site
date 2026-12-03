@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createInitialState } from "../game/data.mjs";
-import { hireScout } from "../game/engine.mjs";
+import { hireScout, recoverInTown, startRoute } from "../game/engine.mjs";
 import { clearGame, loadGame, saveGame } from "../game/storage.mjs";
 
 function withMemoryStorage(run) {
@@ -189,6 +189,40 @@ test("version 7 settlement saves gain English defaults for the new preferences",
     assert.equal(migrated.language, "en");
     assert.equal(migrated.combatShortcutsEnabled, true);
     assert.deepEqual(migrated.lastSettlement, oldSave.lastSettlement);
+  });
+});
+
+test("recovery keeps the prior settlement for a migrated defeat without an active trip", () => {
+  withMemoryStorage((store) => {
+    const previousSettlement = {
+      routeId: "mosswind", rationCost: 6, rewardCoin: 18, cargoValue: 26,
+      cargoSoldRevenue: 0, cargoCount: 2, cargoSoldCount: 0, netProceeds: 12
+    };
+    const oldSave = createInitialState();
+    oldSave.saveVersion = 7;
+    oldSave.phase = "defeat";
+    oldSave.battle = null;
+    oldSave.lastSettlement = previousSettlement;
+    delete oldSave.tripLedger;
+    store.set("wayfarers-ledger:v5:save", JSON.stringify(oldSave));
+
+    const migrated = loadGame();
+    assert.equal(migrated.tripLedger, null);
+    const recovered = recoverInTown(migrated);
+    assert.deepEqual(recovered.lastSettlement, previousSettlement);
+  });
+});
+
+test("the settlement created by recovery survives save and reload", () => {
+  withMemoryStorage(() => {
+    const battle = startRoute(hireScout(createInitialState()));
+    battle.phase = "defeat";
+    const recovered = recoverInTown(battle);
+    assert.equal(saveGame(recovered), true);
+    assert.deepEqual(loadGame().lastSettlement, {
+      routeId: "mosswind", rationCost: 6, rewardCoin: 0, cargoValue: 0,
+      cargoSoldRevenue: 0, cargoCount: 0, cargoSoldCount: 0, netProceeds: -6
+    });
   });
 });
 

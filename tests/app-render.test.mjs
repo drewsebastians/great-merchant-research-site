@@ -701,6 +701,62 @@ test("keyboard battle focus follows live controls and yields to terminal results
 });
 
 
+test("victory and defeat exits clear results and restore keyboard focus to the route steward", async () => {
+  click(fakeButton({ action: "onboarding-close" }));
+  click(fakeButton({ action: "reset" }));
+  click(fakeButton({ action: "onboarding-close" }));
+  openWindow("character");
+  action("hire");
+  action("close-window", { windowClose: "character" });
+  openWindow("travel");
+  action("start");
+
+  const battleState = savedState();
+  assert.equal(battleState.phase, "battle");
+  const travelSelector = '[data-town-hotspot="travel"]';
+
+  for (const { phase, actionName } of [
+    { phase: "victory", actionName: "return-town" },
+    { phase: "defeat", actionName: "recover" }
+  ]) {
+    for (const activation of ["keyboard", "pointer"]) {
+      const resultState = JSON.parse(JSON.stringify(battleState));
+      resultState.phase = phase;
+      storage.set("wayfarers-ledger:v5:save", JSON.stringify(resultState));
+      await import("../game/app.mjs?results-exit-" + phase + "-" + activation);
+
+      const resultHtml = element("#client-window-root").innerHTML;
+      assert.equal(savedState().phase, phase);
+      assert.match(resultHtml, /data-window-name="results"/);
+      assert.match(resultHtml, new RegExp('data-action="' + actionName + '"'));
+
+      const pointerFocusSentinel = { marker: "keep pointer focus" };
+      if (activation === "pointer") document.activeElement = pointerFocusSentinel;
+      click(
+        fakeButton({ action: actionName }),
+        activation === "keyboard" ? 0 : 1,
+        { focus: activation === "keyboard" }
+      );
+
+      const returned = savedState();
+      assert.equal(returned.phase, "town");
+      assert.equal(returned.day, resultState.day + 1);
+      assert.equal(returned.battle, null);
+      assert.equal(element("#client-window-root").innerHTML, "");
+      assert.equal(document.body.dataset.mode, "field");
+
+      if (activation === "keyboard") {
+        const routeHotspot = townHotspots.get(travelSelector);
+        assert.ok(routeHotspot?.isConnected);
+        assert.equal(document.activeElement, routeHotspot);
+      } else {
+        assert.equal(document.activeElement, pointerFocusSentinel);
+      }
+    }
+  }
+});
+
+
 test("reload clears a stale saved toast without changing journey progress", async () => {
   const prior = savedState();
   prior.day = 5;
@@ -801,4 +857,57 @@ test("town keyboard trade and hiring retain focus while pointer purchases do not
   assert.equal(document.activeElement, pointerFocusSentinel);
   assert.equal(market.controls.some((control) => control.focusCalls > 0), false);
   assert.equal(market.closeButton.focusCalls, 0);
+});
+
+test("result outcome copy describes the focused title without duplicating the dialog description", async () => {
+  click(fakeButton({ action: "onboarding-close" }));
+  click(fakeButton({ action: "reset" }));
+  click(fakeButton({ action: "onboarding-close" }));
+  openWindow("character");
+  action("hire");
+  action("close-window", { windowClose: "character" });
+  openWindow("travel");
+  click(fakeButton({ action: "start" }), 0);
+
+  const battleState = savedState();
+  assert.equal(battleState.phase, "battle");
+
+  for (const language of ["en", "id"]) {
+    for (const phase of ["victory", "defeat"]) {
+      const resultState = JSON.parse(JSON.stringify(battleState));
+      resultState.phase = phase;
+      resultState.language = language;
+      storage.set("wayfarers-ledger:v5:save", JSON.stringify(resultState));
+
+      await import("../game/app.mjs?result-copy-" + language + "-" + phase);
+
+      const html = element("#client-window-root").innerHTML;
+      const dialog = html.match(
+        /<section class="client-window [^"]*" data-window-name="results"[^>]*>/
+      )?.[0];
+      const title = html.match(
+        /<h2 id="client-window-title-results"[^>]*>/
+      )?.[0];
+      const summary = html.match(
+        /<p id="results-outcome-copy">([^<]+)<\/p>/
+      )?.[1];
+      const actionName = phase === "victory" ? "return-town" : "recover";
+      const button = html.match(
+        /<button class="primary-button" type="button" data-action="(?:return-town|recover)">[\s\S]*?<\/button>/
+      )?.[0];
+
+      assert.ok(dialog);
+      assert.match(dialog, /aria-modal="false"/);
+      assert.match(dialog, /aria-labelledby="client-window-title-results"/);
+      assert.doesNotMatch(dialog, /aria-describedby=/);
+      assert.ok(title);
+      assert.match(title, /aria-describedby="results-outcome-copy"/);
+      assert.ok(summary?.trim());
+      assert.equal((html.match(/\bid="results-outcome-copy"/g) || []).length, 1);
+      assert.ok(button);
+      assert.match(button, new RegExp('data-action="' + actionName + '"'));
+      assert.match(button, /<b aria-hidden="true">→<\/b>/);
+      assert.equal(document.documentElement.lang, language);
+    }
+  }
 });
