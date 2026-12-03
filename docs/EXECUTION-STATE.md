@@ -2,7 +2,15 @@
 
 Current orchestration record is advisory coordination metadata, not a platform lock. See [Dot orchestration](DOT-ORCHESTRATION.md) and [queue](EXECUTION-QUEUE.json).
 
-## Current coordination record — Dot keyboard-release claim
+## Current coordination record — Dot keyboard release
+
+- State: RELEASED; integration owner: none. Release task `D-KEYBOARD-RELEASE` attempt 1; terminal continuation key `D-KEYBOARD-RELEASE/1/f26b5e9a62b75c4306587ec173831f4f585d526f`.
+- Keyboard release `f26b5e9a62b75c4306587ec173831f4f585d526f`: 46/46 Node tests, syntax/content/diff, and isolated Chromium keyboard, pointer, phone-viewport, offline and disposable-save regression. Pages [run 47122371387](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47122371387) completed successfully on that exact commit. Public HTML and app JavaScript matched the tested candidate; the onboarding and game scene rendered from live responses in a fresh disposable Chromium context using an HTTPS response relay (direct headless network routing unavailable). No production user save, direct production offline test, physical handset test or fidelity claim.
+- Rollback reference: `4c352d2708e39e077f80b2cdc9fe8f4498d408b6` (use a governed corrective commit if needed, not history rewriting).
+- Pending: no candidate release operation. This final docs-only coordination checkpoint may trigger a routine Pages rebuild with identical game and test trees.
+- Next: D-DEVICE when isolated physical results become available; secure private continuity when the latest authorized checkpoint is available. Unverified fidelity gates remain open; no extra round without an eligible route.
+
+## Historical Dot keyboard-release claim
 
 - State: ACTIVE; sole integration owner: Dot.
 - Run/task/attempt: `dot-keyboard-20261203-r1` / `D-KEYBOARD-RELEASE` / 1.

@@ -213,7 +213,7 @@
         "F8"
       ],
       "stream": "D",
-      "status": "ACTIVE",
+      "status": "VERIFIED",
       "priority": 3,
       "depends": [
         "D-BASELINE"
@@ -225,7 +225,11 @@
       "acceptance": "Verify changed runtime and regression tests, promote guarded exact game/test blobs, verify exact Pages workflow and public bytes, retain open physical and fidelity gates.",
       "run": "dot-keyboard-20261203-r1",
       "attempt": 1,
-      "base": "4c352d2708e39e077f80b2cdc9fe8f4498d408b6"
+      "base": "4c352d2708e39e077f80b2cdc9fe8f4498d408b6",
+      "checkpoint": "f26b5e9a62b75c4306587ec173831f4f585d526f",
+      "workflow_run": "47122371387",
+      "continuation_key": "D-KEYBOARD-RELEASE/1/f26b5e9a62b75c4306587ec173831f4f585d526f",
+      "verification": "46/46 Node checks; syntax/content/diff; actual isolated Chromium focus, persistent saves and offline; exact release workflow success, public bytes and relay render verified; physical testing, live offline and fidelity not claimed."
     }
   ]
 }

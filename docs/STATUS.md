@@ -189,3 +189,9 @@ A newly inspected RepeatLoop article dated 16 September 2018 contains two inspec
 ## Continued Xian public-route search — 28 November 2026
 
 A fresh search of new public publisher and community routes found no inspectable gameplay frame linked to a known or reasonably narrowed build. The sources add only publication and server-scope metadata; the TGM fidelity gate and prototype remain unchanged. See [the evidence ledger](hud-readability-evidence-2026-11-28.md). Continue only through genuinely new routes, and keep the status “playable prototype; TGM interface fidelity in progress.”
+
+## 3 December 2026 — keyboard accessibility release
+
+Keyboard release `f26b5e9a62b75c4306587ec173831f4f585d526f`: 46/46 Node tests, syntax/content/diff, and isolated Chromium keyboard, pointer, phone-viewport, offline and disposable-save regression. Pages [run 47122371387](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47122371387) completed successfully on that exact commit. Public HTML and app JavaScript matched the tested candidate; the onboarding and game scene rendered from live responses in a fresh disposable Chromium context using an HTTPS response relay (direct headless network routing unavailable). No production user save, direct production offline test, physical handset test or fidelity claim.
+
+Scope: keyboard focus after closing Shop or the route chart; keyboard entry, targets and results during battle; and Buy/Sell/Hire after a redraw. No gameplay, assets or save-schema changes. The pre-release base remains the rollback reference.
