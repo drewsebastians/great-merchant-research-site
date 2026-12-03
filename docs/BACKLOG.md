@@ -241,3 +241,14 @@ Governance-only mapping; no previous completion boxes or evidence acceptance cri
 - [ ] D (P1 independent development/QA): prepare dependency/acceptance mapping; actual physical-device, broader keyboard/screen-reader and offline validation or original prototype implementation requires separate authorization. Do not run tests or change production under evidence-only scope.
 
 Do not interpret workstream effort shares as measured progress or permission to bypass safeguards. Preserve all earlier backlog history; the full private blueprint has not been audited. Temporary A/B/C/D allocation is 20/60/10/10 during secure integration; no implementation/testing authorization is implied.
+
+
+## v3.0 Dot-led execution — 3 December 2026
+
+- [x] Install agent entry point, 13-protocol master, public-safe execution queue, provisional public requirement crosswalk, scoped standing development authorization and quality gates.
+- [ ] B-RECOVER: verify actual Dot capabilities; recover Session 15 private local checkpoint into an approved shared private destination; verify readback and access. Library previously unavailable, do not assume retrieval. Preserve session-05 uncertainty.
+- [ ] B-AUDIT/B-MAP/B-RETRIEVE: finish authorized private upstream source review, claim-level consolidation, ultimate blueprint reconciliation and independent Dot/laptop/mobile retrieval. No private-derived publication without content-specific approval.
+- [ ] A1–A4: four P0 gates remain open; genuinely new qualifying routes only. C: new public gap research per matrix.
+- [ ] D-BASELINE: independently verify current code/tests and disposable functional baseline on exact SHA when actual capability exists; subsequent bounded D candidates, tests and gated release now authorized under DEVELOPMENT-AUTHORIZATION.md and PROJECT-QUALITY-GATES.md. No unrelated changes, user save access or unsupported fidelity claims. Physical-device/accessibility/direct-production-offline remain open.
+
+Prior planning-only restrictions describe historical evidence-only tasks. Current D authorization applies only to separately claimed eligible D tasks. Use [execution queue](EXECUTION-QUEUE.json), [traceability](BLUEPRINT-TRACEABILITY-MATRIX.md) and [Dot orchestration](DOT-ORCHESTRATION.md). No full completion claim until actual approved ultimate blueprint acceptance is verified.

@@ -20,7 +20,12 @@ Then open http://localhost:8000/game/.
 - Current status: docs/STATUS.md
 - Backlog: docs/BACKLOG.md
 - Handoff: docs/HANDOFF.md
-- [Master Operating Protocol](docs/MASTER-OPERATING-PROTOCOL.md) — read this first for autonomous ChatGPT Work sessions; refresh the repository and follow the current handoff.
+- [Agent entry point](AGENTS.md) — start here for Dot, Work or Codex.
+- [Master Operating Protocol](docs/MASTER-OPERATING-PROTOCOL.md) — latest v3.0, thirteen protocols and current safeguards.
+- [Dot orchestration](docs/DOT-ORCHESTRATION.md) — verified task transitions and capability checks.
+- [Execution queue](docs/EXECUTION-QUEUE.json) — public-safe dependency-aware work packages.
+- [Blueprint traceability](docs/BLUEPRINT-TRACEABILITY-MATRIX.md) — provisional public requirement map.
+- [Development authorization](docs/DEVELOPMENT-AUTHORIZATION.md) and [quality gates](docs/PROJECT-QUALITY-GATES.md) — scoped implementation, testing and release.
 - [Knowledge Base Index](docs/KNOWLEDGE-BASE-INDEX.md) — public research navigation and private-access boundaries.
 - [Legacy Integration Plan](docs/LEGACY-INTEGRATION-PLAN.md) — authorized secure read-only integration, operational milestones and confidentiality boundaries.
 - [Research Coverage Matrix](docs/RESEARCH-COVERAGE-MATRIX.md) — evidence gaps and workstream priorities.

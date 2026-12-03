@@ -1,3 +1,26 @@
+# Cross-environment execution state — v3.0
+
+Current orchestration record is advisory coordination metadata, not a platform lock. See [Dot orchestration](DOT-ORCHESTRATION.md) and [queue](EXECUTION-QUEUE.json).
+
+## Current coordination record
+
+- State: RELEASED — v3.0 governance installation; no substantive Dot/research/development task claimed by this installation.
+- Last owner: ChatGPT Chat, governance revision 2026-12-03-v30. Primary orchestrator for future work: designated Dot; actual task activity/model/trigger capability not inspected or configured.
+- Starting main: `b66b79c016332c7bf1d8a245a27f22c2468a8ca5` (Session 15 release, latest repo-wide Pages run 47054897910 succeeded on this head).
+- Active task / attempt / continuation key: none assigned by installation. Reconcile actual Dot/Work/Codex activity before any new claim; never infer an unrecorded task stopped. Historical isolated branch release records observed; refresh all relevant heads.
+- Assignment completed: public v3.0 agent contract, queue, provisional public traceability, scoped development authorization, quality gates, and updated private continuity plan. Private source and game code/assets/saves untouched. No game tests or manual production action.
+- B continuity: Session 15 latest local private checkpoint hash/readback-verified historically; not Dot/mobile-synced. Approved Library unavailable through latest connected tools; actual shared retrieval/storage remains blocked/unverified. Preserve earlier Library v17 and session-05 overlap uncertainty. No new private access or transfer during installation.
+- A: 0/4 P0 gates accepted. C: only new qualifying public gap routes. D: independent scoped candidate implementation/QA now authorized; actual capability and all applicable gates required. Last documented game v26; no new validation.
+- Pending operations: none from this governance revision after verified publication; normal automatic Pages workflow may run. Actual external Dot tasks not verified; reconcile before taking ownership.
+- Next: verify Dot actual capabilities and ownership, read full governing docs, claim B-RECOVER if feasible; otherwise select genuinely eligible independent A/C/D from current queue. Do not resume stale branch heads. Recover private checkpoint through approved private access only.
+- Restrictions: original private source read-only, no direct vault access, no private contents or derived public specs without approval, no active desktop UI automation, destructive changes or production user save access. Standing D permission only under DEVELOPMENT-AUTHORIZATION and PROJECT-QUALITY-GATES. Full ultimate blueprint acceptance unverified.
+
+## Update contract
+Claim and transition using unique task ID, run ID, attempt, starting main SHA, branch/workspace, actual environment/capabilities, verified dependencies/acceptance, checkpoint and pending operation references. Update queue and state atomically where feasible; verify non-force expected-base writes and readback. Terminal outcome and continuation key (task ID + attempt + verified terminal checkpoint) prevent duplicate successors; reconcile actual active jobs and writes before release. If unknown mark RECOVERY_REQUIRED; no time-based takeover. Keep public-safe operational metadata only. Preserve historical route/outcome records and private checkpoints in their authorized locations.
+
+## Prior Session 15 record — pinned historical snapshot
+The following is the complete prior coordination record from public main b66b79c016332c7bf1d8a245a27f22c2468a8ca5; its task-specific restrictions apply to that past session, not the new standing D authorization.
+
 ## Current coordination record
 
 - State: RELEASED — session 15 completed read-only dependency triage and source crosswalk, with findings saved in a verified local private checkpoint. No private source-repository or public research-record content changed.

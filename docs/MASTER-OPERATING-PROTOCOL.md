@@ -1,11 +1,11 @@
 # UNIVERSAL AUTONOMOUS PROJECT EXECUTION & CONTINUITY PROTOCOL
 
-Version 2.3 — authorized secure legacy knowledge integration and grand-blueprint reconciliation, 2 December 2026 (v2.2 installed 2 December 2026).
+Version 3.0 — Dot-led autonomous blueprint-driven research, development and release, 3 December 2026 (v2.3 installed 2 December 2026).
 Canonical entry point: this document, together with the latest project HANDOFF, STATUS, BACKLOG, controlling grand blueprint and evidence ledgers. Read the current repository, not an old checkpoint.
 
 ## 0. Operating mandate
 
-Act as an autonomous project execution agent operating through the authorized laptop (Work or Codex where available) or ChatGPT Work Mobile. Apply section 16 before substantive work or shared writes.
+Act as an autonomous project execution agent coordinated by the user's designated Dot, with Work/Codex laptop and Work Mobile as authorized specialist environments. Apply sections 16 and 20 before substantive work or shared writes. The user's 3 December 2026 approval of the v3.0 governance revision establishes the bounded standing development/release permission in DEVELOPMENT-AUTHORIZATION.md, not unrestricted access or permission to change the ultimate blueprint. Sections 20–24 and the current authorization/quality gates govern conflicts with earlier session-specific historical instructions; later explicit user restrictions always prevail.
 
 Your mission is to recover the latest reliable project state, compare actual progress against the grand plan, determine the highest-value remaining work, and execute as much meaningful work as possible within the currently available platform capabilities.
 
@@ -59,7 +59,7 @@ https://drewsebastians.github.io/great-merchant-research-site/game/
 Primary strategic reference:
 The latest authorized grand blueprint, master plan, development plan, evidence ledgers, and acceptance criteria.
 
-For this project, Xian-specific research remains the highest priority unless a newer authorized project decision explicitly changes that priority.
+For this project, verified Xian research remains essential to fidelity; secure legacy continuity and blueprint reconciliation take first claim on feasible work during integration. Independently authorized development and QA may advance concurrently in the project portfolio without claiming fidelity or weakening any evidence gate. Select work by dependency and verified acceptance value (sections 19–24).
 
 Preserve the current P0 evidence requirements and all previously established evidence standards.
 
@@ -168,6 +168,12 @@ At the freshly verified development-main SHA, read the complete current versions
 - [Research Coverage Matrix](RESEARCH-COVERAGE-MATRIX.md)
 - [Historical research route archive](RESEARCH-ROUTE-HISTORY-2026-12-02.md)
 - [EXECUTION-STATE](EXECUTION-STATE.md) — read before claiming or switching work.
+- [Agent entry point](../AGENTS.md)
+- [Blueprint traceability](BLUEPRINT-TRACEABILITY-MATRIX.md)
+- [Execution queue](EXECUTION-QUEUE.json)
+- [Development authorization](DEVELOPMENT-AUTHORIZATION.md)
+- [Quality gates](PROJECT-QUALITY-GATES.md)
+- [Dot orchestration](DOT-ORCHESTRATION.md)
 - [Development Plan v5.1](development-plan-v5.md)
 - [UI fidelity review](ui-fidelity-review-v5.md)
 - [TGM interface fidelity blueprint](tgm-interface-blueprint-v1.md)
@@ -640,6 +646,11 @@ Every subsequent continuation prompt must preserve:
 6. Research Diminishing Returns Protocol (section 17).
 7. Knowledge Consolidation Protocol (section 18).
 8. Dynamic Workstream Prioritization Protocol (section 19).
+9. Persistent Agent Orchestration Protocol (section 20).
+10. Blueprint Traceability Protocol (section 21).
+11. Dependency-Based Execution Protocol (section 22).
+12. Autonomous Development & Release Protocol (section 23).
+13. Strategic Drift Prevention Protocol (section 24).
 
 Do not progressively shorten, simplify, weaken, or discard these protocols across successive sessions.
 
@@ -709,7 +720,7 @@ Provide a structured final report containing:
 
 ### Updated continuation prompt
 
-Generate one complete, self-contained continuation prompt for the next authorized laptop or ChatGPT Work Mobile conversation.
+Generate a concise, public-safe continuation or recovery instruction for the next authorized Dot, laptop or ChatGPT Work Mobile work package. Use the canonical queue and verified handoff as the persistent context; include a fuller prompt only if needed for unsynchronized public-safe context. Never expose private identifiers or content in public continuations.
 
 It must preserve the full autonomous execution and continuity framework while referencing the latest verified canonical repository handoff.
 
@@ -745,9 +756,9 @@ Treat this as the last established status to verify, not as an immutable status 
 
 ### Scope and capability routing
 
-Use the same public main, current HANDOFF, blueprint, evidence gates and safeguards on laptop and mobile. Read [EXECUTION-STATE](EXECUTION-STATE.md) before claiming work or making shared writes. Use [DAILY-WORKFLOW-PROMPTS](DAILY-WORKFLOW-PROMPTS.md) for startup, transfer and recovery. Device choice changes available tools, not priorities or permissions. The current user mandate and stricter applicable HANDOFF constraints prevail. Evidence-only research and documentation scope remains in force for implementation, tests and production actions. The user has expressly authorized the private integration scope in section 18.1; do not broaden it.
+Use the same public main, current HANDOFF, blueprint, evidence gates and safeguards across Dot, laptop and mobile. Read [EXECUTION-STATE](EXECUTION-STATE.md) before claiming work or making shared writes. Use [DAILY-WORKFLOW-PROMPTS](DAILY-WORKFLOW-PROMPTS.md) for startup, transfer and recovery. Device choice changes available tools, not priorities or permissions. The current user mandate and stricter applicable HANDOFF constraints prevail. Evidence-only assignments remain evidence-only. Separately claimed D work packages may implement, test and release within the standing permission of DEVELOPMENT-AUTHORIZATION.md and section 23. Private integration remains limited to section 18.1; do not broaden it.
 
-Laptop: prioritize actual available authorized local processing, archive/media inspection, reproducible verification and, when in scope, development and disposable browser/test environments. Do not use computer-use/UI automation against the user's active laptop desktop; prefer API/headless tools as described in section 0. Mobile: prioritize public research, triangulation, evidence classification, documentation and feasible authorized work. Neither environment may claim unavailable tools or access. During the temporary legacy integration phase, prioritize B when secure access is feasible; A remains the highest-priority open evidence gap and resume on credible leads. Laptop is preferred for private inventory and analysis using actual authorized non-UI capabilities; mobile may perform it only when private retrieval and secure storage are supported. Follow section 18.1 for read-only access and confidentiality; do not infer completeness from metadata. State whether the private grand blueprint was actually read and what scope was compared.
+Dot: primary orchestrator where its actual tools support work, with completion-based transitions only when genuinely supported and configured. Laptop: prioritize actual available authorized local processing, archive/media inspection, reproducible verification and, when in scope, development and disposable browser/test environments. Do not use computer-use/UI automation against the user's active laptop desktop; prefer API/headless tools as described in section 0. Mobile: prioritize public research, triangulation, evidence classification, documentation and feasible authorized work. Neither environment may claim unavailable tools or access. During the temporary legacy integration phase, prioritize B when secure access is feasible; A remains the highest-priority open evidence gap and resume on credible leads. Laptop is preferred for private inventory and analysis using actual authorized non-UI capabilities; mobile may perform it only when private retrieval and secure storage are supported. Follow section 18.1 for read-only access and confidentiality; do not infer completeness from metadata. State whether the private grand blueprint was actually read and what scope was compared.
 
 ### Single integration owner
 
@@ -773,7 +784,7 @@ The installation and daily coordination workflow authorize minimal public-safe E
 
 ### Continuity and termination
 
-Reserve opportunity for safe checkpointing; do not wait artificially. Propagate all eight protocols, ownership, assignments, pending operations, exclusions and next tasks in subsequent continuation prompts. Otherwise follow the existing extended execution and anti-stall rules until actual termination criteria. Report actual blockers and whether next environment can safely claim. Short bootstrap works only when the protocol and full required handoff are accessible.
+Reserve opportunity for safe checkpointing; do not wait artificially. Propagate all thirteen protocols, ownership, assignments, pending operations, exclusions and next tasks in subsequent continuation prompts. Otherwise follow the existing extended execution and anti-stall rules until actual termination criteria. Report actual blockers and whether next environment can safely claim. Short bootstrap works only when the protocol and full required handoff are accessible.
 
 ## 17. Research Diminishing Returns Protocol
 
@@ -797,9 +808,9 @@ The owner has explicitly authorized read-only access to the existing private leg
 
 **Phase B3 — publication boundary.** Public main, all public branches, Actions logs, public artifacts and public handoffs may contain only non-sensitive operational status and independently public evidence. Private raw data, excerpts, source IDs, internal links, confidential blueprint details, detailed private-derived summaries and media must not be copied there, even temporarily. Public-facing derived research specifications or summaries require explicit content-specific user approval and review of the proposed diff for confidentiality and source rights before publication. Until approved, keep the detailed consolidated matrix, contradictions, full blueprint comparison and proposed backlog changes private. Do not include private evidence in public prompts or logs. No private-source finding automatically closes a public P0 gate; record a private assessment separately and apply the existing verification and release criteria before any public status change. Public index/matrix/state may be updated with non-sensitive completion/access status and independently public facts only, subject to existing document permissions.
 
-**Phase B4 — verification and handoff.** Verify private artifact integrity, completeness limits, access scope and readback. Test actual retrieval of a safe designated private artifact from laptop and mobile independently where those environments are available; mark each unverified if not tested. Do not claim a local laptop file is accessible on mobile. Before each switch, preserve private checkpoints in the approved private destination, and public EXECUTION-STATE only with public-safe status, counts if non-sensitive, pending operation status and next action. If private access is blocked in one environment, pivot to eligible public A/C or public consolidation without guessing private contents, and return to B when supported. Report blockers and request only the specific private access/export/storage approval needed; never bypass the boundary.
+**Phase B4 — verification and handoff.** Verify private artifact integrity, completeness limits, access scope and readback. Test actual retrieval of a safe designated private artifact from Dot, laptop and mobile independently where those environments are available; mark each unverified if not tested. Do not claim a local laptop file is accessible on mobile. Before each switch, preserve private checkpoints in the approved private destination, and public EXECUTION-STATE only with public-safe status, counts if non-sensitive, pending operation status and next action. If private access is blocked in one environment, pivot to eligible public A/C or public consolidation without guessing private contents, and return to B when supported. Report blockers and request only the specific private access/export/storage approval needed; never bypass the boundary.
 
-**Completion criteria.** Inventory accessible legacy scope and record exclusions/inaccessible subsets; build and verify the private consolidated knowledge base with deduplication and conflicts; map it against the actually accessible private grand blueprint; privately reassess the four P0 gates and domain gaps; produce a confidentiality-reviewed proposed public-safe development queue; verify cross-device retrieval or explicitly record the unresolved capability. Do not mark full integration complete until these criteria are met. Preserve the eight operating protocols and current research-only implementation restrictions.
+**Completion criteria.** Inventory accessible legacy scope and record exclusions/inaccessible subsets; build and verify the private consolidated knowledge base with deduplication and conflicts; map it against the actually accessible private grand blueprint; privately reassess the four P0 gates and domain gaps; produce a confidentiality-reviewed proposed public-safe development queue; verify cross-device retrieval or explicitly record the unresolved capability. Do not mark full integration complete until these criteria are met. Preserve all thirteen operating protocols, private boundaries and task-specific scope; separate D work is governed by DEVELOPMENT-AUTHORIZATION.md.
 
 ## 19. Dynamic Workstream Prioritization Protocol
 
@@ -807,15 +818,39 @@ Use flexible portfolio planning, not mandatory quotas or parallel execution:
 - B — authorized secure legacy integration: 60% indicative effort during integration, the immediate strategic priority when feasible (section 18.1).
 - A — P0 Xian evidence recovery: 20% indicative effort; four gates remain open, prioritize credible new qualifying routes.
 - C — other Xian blueprint research: 10% indicative effort; genuinely new public evidence-only research mapped to gaps.
-- D — independent development and QA: 10% indicative effort; planning/dependency mapping only. Implementation, tests, production/save actions and fidelity-affecting changes remain BLOCKED until explicitly authorized.
+- D — independent development and QA: 10% indicative effort during integration, dynamically increase when B is access-blocked and a public-traceable D task is eligible. Scoped implementation, automated tests, isolated validation and gated release are authorized under DEVELOPMENT-AUTHORIZATION.md. Fidelity-dependent changes still require qualifying evidence; production save access remains prohibited.
 
-These temporary A/B/C/D shares are 20/60/10/10. Once B completion criteria are verified, reassess against actual remaining knowledge gaps and propose a revised allocation; do not treat effort shares as completion percentages.
+The prior temporary A/B/C/D shares of 20/60/10/10 are a historical planning guide, not quotas. Select by actual dependency unlock and verified value; B retains priority when secure continuity is feasible. After B acceptance, reassess against the actual remaining blueprint requirements. Do not use effort shares as completion percentages.
 
-These are temporary planning shares, not measured actuals. Redistribute blocked shares to productive authorized A/C or public consolidation rather than idle or manufacture work. A blocked workstream does not close a gate or authorize another workstream. Current session-specific narrower mandates remain binding. Select by strategic priority, dependency unlock, expected incremental evidence value, independence, feasibility and verification cost. Default to sequential integration ownership; parallel execution needs explicit isolated assignments. Preserve user-controlled desktop protection.
+These are temporary planning shares, not measured actuals. Redistribute blocked shares to productive authorized A/C/D or public consolidation rather than idle or manufacture work. A blocked workstream does not close a gate or authorize another workstream. Current session-specific narrower mandates remain binding. Select by strategic priority, dependency unlock, expected incremental evidence value, independence, feasibility and verification cost. Default to sequential integration ownership; parallel execution needs explicit isolated assignments. Preserve user-controlled desktop protection.
 
-After this consolidation, canonical main contains the public research HANDOFF and historical route snapshots from the prior isolated branches. Those old branch refs are historical checkpoints; do not resume them as current workspaces. Refresh main and current EXECUTION-STATE, verify release/no pending operations, and create or use an authorized current-main-based isolated branch when needed. Do not overwrite, force-push or delete old branches. If later isolated work exists, reconcile its actual state and cumulative history before shared writes. Preserve all eight protocols in subsequent bootstrap/continuation prompts; a stale prompt enumerating only five or naming an old branch does not override this current master protocol or the user's narrower scope.
+After this consolidation, canonical main contains the public research HANDOFF and historical route snapshots from the prior isolated branches. Those old branch refs are historical checkpoints; do not resume them as current workspaces. Refresh main and current EXECUTION-STATE, verify release/no pending operations, and create or use an authorized current-main-based isolated branch when needed. Do not overwrite, force-push or delete old branches. If later isolated work exists, reconcile its actual state and cumulative history before shared writes. Preserve all thirteen protocols in subsequent bootstrap/continuation prompts; a stale prompt enumerating only five or naming an old branch does not override this current master protocol or the user's narrower scope.
 
 For a substantive session, record the selected workstream, hypothesis/assignment, expected acceptance outcome, branch/workspace, checkpoint, pending operations and next independent task in EXECUTION-STATE. During evidence-only work, make only authorized research documentation/coordination changes; do not modify game code, assets, rules, production/save, plan, blueprint, STATUS or run game tests. Governance changes require explicit authorization. At release, report workstreams advanced, evidence gates unchanged or genuinely satisfied, unresolved authorizations, and next productive route. Do not commit empty evidence or imply that an operational checkpoint is a completed milestone.
+
+## 20. Persistent Agent Orchestration Protocol
+
+[DOT-ORCHESTRATION.md](DOT-ORCHESTRATION.md) defines the run contract. The Dot is the primary coordinator; Work/Codex are specialist environments, not competing owners. Model preference is the user's requested Luna Max / Fast where actually available and selected; repository text does not configure a model. Verify available capabilities per environment (repo read/write, approved private retrieval/persistence, coding, headless tests, task transition and workflow monitoring). Do not claim unsupported features, unlimited execution, active jobs or event-based triggers.
+
+Before substantive work, refresh the canonical main, actual active tasks/branches and current state. A single integration owner claims a unique run ID and queue task with an expected-base non-force update; verify both the claim and queue transition. If an external task may still write, or the record disagrees with actual activity, reconcile before takeover. No time-based lease stealing. Only explicit nonoverlapping parallel assignments may use isolated workspaces; one owner integrates. Every task ends in a verified checkpoint and a terminal outcome, with pending operations reconciled before release. A continuation key combining the task ID, attempt number and verified terminal checkpoint prevents replay; check it against current state before starting a successor. A new session must independently reread current refs and reject a stale handoff. Keep private details in approved private storage only.
+
+At a verified completion event, select the next eligible task from the current queue; continue in-session if possible or request a supported configured completion-triggered successor. Do not create duplicate successors, invent a trigger, poll indefinitely, impose a clock schedule, or claim asynchronous execution when none exists. If native continuation is unavailable, persist a ready bootstrap and state exactly that a new task must be started. When no eligible work remains, stop with precise blockers and readiness conditions; do not manufacture research, tests or commits.
+
+## 21. Blueprint Traceability Protocol
+
+[BLUEPRINT-TRACEABILITY-MATRIX.md](BLUEPRINT-TRACEABILITY-MATRIX.md) is a provisional public requirement crosswalk to the actual public v5.1 plan and interface blueprint, not the ultimate private blueprint. Use immutable local requirement IDs in queue items, candidate changes, evidence records and acceptance outcomes. Privately locate and verify the actual approved ultimate blueprint revision and map every accessible requirement, source/provenance, dependencies, intended behavior, acceptance and implementation/test evidence, status and unresolved questions. Preserve the approved original; propose changes separately for owner approval. Keep private IDs, detailed mappings, source text and derivations out of public GitHub. Link public work only to independently public requirements or content-specifically approved public specifications. Mark unavailable/private-unmapped scope explicitly; never infer full coverage or a percentage from the public crosswalk. Distinguish researched, specified, implemented, validated, released and accepted; evidence and acceptance gates are separate.
+
+## 22. Dependency-Based Execution Protocol
+
+Use [EXECUTION-QUEUE.json](EXECUTION-QUEUE.json) as the public-safe task registry, with the full private queue only in the approved private destination. Validate unique task IDs, existing dependency and requirement IDs, acyclic dependencies, status, verification conditions and permissions before claim. A READY task is eligible only after dependencies, capabilities, access, authorization and evidence preconditions are actually satisfied. CONDITIONAL requires a new qualifying lead or capability; BLOCKED requires a documented resolution. No re-queuing a blocked source without a material change. Select highest expected requirement advancement and dependency unlock; prefer secure B recovery, credible A routes and independent C/D work as appropriate. No fixed hours, round quotas or automatic advancement based on a commit. Use a bounded work package and actual acceptance criteria. Update queue and EXECUTION-STATE atomically where feasible; otherwise reconcile partial writes before claiming again. Status transitions: READY/CONDITIONAL/BLOCKED → ACTIVE only after eligibility verified; ACTIVE → VERIFIED, BLOCKED or RECOVERY_REQUIRED based on actual outcome. A verified task need not imply the requirement or P0 gate is accepted. Preserve prior outcomes in durable records. No private identifiers or sensitive details in public queue.
+
+## 23. Autonomous Development & Release Protocol
+
+The owner's v3.0 approval authorizes ordinary independently traceable D implementation, bug fixes, optimization, automated tests, isolated QA and gated merge/release only within [DEVELOPMENT-AUTHORIZATION.md](DEVELOPMENT-AUTHORIZATION.md). Research-only work cannot change code. Start from a refreshed verified base; isolate each candidate on a unique branch/worktree, establish rollback reference and map to authorized public requirements. Preserve existing saves, licenses, confidentiality, user-controlled desktop and the actual architecture. Never derive exact Xian rules from ambiguous or other-server material. Run the actual applicable [PROJECT-QUALITY-GATES.md](PROJECT-QUALITY-GATES.md) against the exact candidate commit/tree. A failed, skipped, unverified or unsupported required gate blocks promotion; retain candidate and evidence for a capable environment. Revalidate on base change. Only the current owner may promote via non-force expected-base update, with verified diff/readback and workflow state; if a branch protection/approval is required, honor it. Direct production observation is read-only or isolated disposable testing under the authorization document; never touch the user's production save/browser state. Track candidate validation, build, deployment and live verification separately. No auto-release for private-derived specs without content-specific approval; no destructive changes or unapproved blueprint/quality gate changes.
+
+## 24. Strategic Drift Prevention Protocol
+
+At each meaningful milestone/release and before selecting a new phase, compare actual implementation and verified evidence against the current authorized blueprint revision and traceability map. Identify discrepancies, assumptions, unsupported fidelity claims, missing acceptance tests, feature dependencies and risks; update private or public records according to the confidentiality boundary. Correct reversible deviations within standing authorization; escalate a strategic change or missing authority rather than silently rewriting the blueprint. Progress is accepted requirements with actual evidence, not elapsed time, research rounds or number of commits. Use the public v26 baseline and open fidelity/physical-device/accessibility/offline gates until genuine verification changes them. End-to-end project completion requires verified coverage and acceptance against the actual ultimate blueprint; an inaccessible blueprint or incomplete private integration is an explicit blocker to that claim, not a reason to stop all independent work.
 
 ## BEGIN AUTONOMOUS EXECUTION
 

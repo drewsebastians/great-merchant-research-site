@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-03",
+  "scope": "Public-safe task registry; provisional public IDs, private detailed queue stays private",
+  "base_checkpoint": "b66b79c016332c7bf1d8a245a27f22c2468a8ca5",
+  "orchestrator": "Designated Dot; Work/Codex specialists",
+  "selection": "Priority/dependency/actual capability, B recovery first when feasible; no mandatory time or round quotas; public independent D allowed under standing authorization",
+  "state_contract": "Check current EXECUTION-STATE and actual activity; one owner; atomic expected-base claim where supported; record task/attempt/checkpoint/continuation key; no automatic time takeover. READY does not establish actual capability. CONDITIONAL requires material new input; BLOCKED requires documented resolution. Only claim after dependencies verified; transition to VERIFIED/BLOCKED/RECOVERY_REQUIRED by actual outcome; record verification references and preserve history. No duplicate successors; no private identifiers/data.",
+  "tasks": [
+    {
+      "id": "B-RECOVER",
+      "requirements": [
+        "G-KB",
+        "G-BP"
+      ],
+      "stream": "B",
+      "status": "READY",
+      "priority": 0,
+      "depends": [],
+      "preconditions": [
+        "Verify owner and actual supported private access",
+        "Read latest checkpoint only via approved private storage; do not infer local details"
+      ],
+      "acceptance": "Recover Session 15 and earlier accessible checkpoints into a verified approved private destination, or record precise access/storage blocker and nonduplicative recovery route; no private details in public records."
+    },
+    {
+      "id": "B-AUDIT",
+      "requirements": [
+        "G-KB",
+        "G-BP"
+      ],
+      "stream": "B",
+      "status": "BLOCKED",
+      "priority": 1,
+      "depends": [
+        "B-RECOVER"
+      ],
+      "preconditions": [
+        "Actual recovered checkpoint and private persistence verified; preserve session-05 uncertainty"
+      ],
+      "acceptance": "Complete bounded remaining upstream source-level review, claim deduplication/conflicts and classified private coverage; verify readback and remaining work; full integration only when B criteria pass."
+    },
+    {
+      "id": "B-MAP",
+      "requirements": [
+        "G-BP",
+        "G-KB"
+      ],
+      "stream": "B",
+      "status": "BLOCKED",
+      "priority": 1,
+      "depends": [
+        "B-RECOVER",
+        "B-AUDIT"
+      ],
+      "preconditions": [
+        "Actual approved ultimate blueprint accessible; private destination verified"
+      ],
+      "acceptance": "Privately map accessible requirements, dependencies, verified evidence and acceptance, reassess P0 and propose queue; identify inaccessible scope."
+    },
+    {
+      "id": "B-RETRIEVE",
+      "requirements": [
+        "G-KB"
+      ],
+      "stream": "B",
+      "status": "BLOCKED",
+      "priority": 1,
+      "depends": [
+        "B-RECOVER"
+      ],
+      "preconditions": [
+        "Approved shared private artifact exists"
+      ],
+      "acceptance": "Verify actual Dot retrieval and independently laptop/mobile access where available; report unverified environments without inferring accessibility."
+    },
+    {
+      "id": "A-A1",
+      "requirements": [
+        "A1",
+        "F7"
+      ],
+      "stream": "A",
+      "status": "CONDITIONAL",
+      "priority": 1,
+      "depends": [],
+      "preconditions": [
+        "Genuinely new independent qualifying source route or changed access capability; screen all previous exclusions"
+      ],
+      "acceptance": "Frame-specific server/capture/build proof; preserve exact evidence limits; no unsupported gate closure."
+    },
+    {
+      "id": "A-A2",
+      "requirements": [
+        "A2",
+        "F7"
+      ],
+      "stream": "A",
+      "status": "CONDITIONAL",
+      "priority": 1,
+      "depends": [],
+      "preconditions": [
+        "Genuinely new independent qualifying source route or changed access capability; screen all previous exclusions"
+      ],
+      "acceptance": "Primary dated Indonesian-service/build provenance; preserve exact evidence limits; no unsupported gate closure."
+    },
+    {
+      "id": "A-A3",
+      "requirements": [
+        "A3",
+        "F7"
+      ],
+      "stream": "A",
+      "status": "CONDITIONAL",
+      "priority": 1,
+      "depends": [],
+      "preconditions": [
+        "Genuinely new independent qualifying source route or changed access capability; screen all previous exclusions"
+      ],
+      "acceptance": "Inspectable footage with attributable session/server/build; preserve exact evidence limits; no unsupported gate closure."
+    },
+    {
+      "id": "A-A4",
+      "requirements": [
+        "A4",
+        "F7"
+      ],
+      "stream": "A",
+      "status": "CONDITIONAL",
+      "priority": 1,
+      "depends": [],
+      "preconditions": [
+        "Genuinely new independent qualifying source route or changed access capability; screen all previous exclusions"
+      ],
+      "acceptance": "Primary dated identity relationship; preserve exact evidence limits; no unsupported gate closure."
+    },
+    {
+      "id": "C-NEW",
+      "requirements": [
+        "C-DOMAINS"
+      ],
+      "stream": "C",
+      "status": "CONDITIONAL",
+      "priority": 2,
+      "depends": [],
+      "preconditions": [
+        "Distinct public research gap and new feasible source route not excluded"
+      ],
+      "acceptance": "Scoped verified claim or meaningful classification correction mapped to public gap; preserve exclusions and provenance; no duplicate rounds."
+    },
+    {
+      "id": "D-BASELINE",
+      "requirements": [
+        "F5",
+        "P1-QA",
+        "P1-PWA",
+        "F8"
+      ],
+      "stream": "D",
+      "status": "READY",
+      "priority": 2,
+      "depends": [],
+      "preconditions": [
+        "Actual safe repository/headless test capability; isolated disposable context; current authorization"
+      ],
+      "acceptance": "Inspect actual current implementation and run applicable existing automated checks and safe disposable regression baseline; record exact SHA, test outcomes, actual blockers; do not touch user save or claim untested physical devices."
+    },
+    {
+      "id": "D-NEXT",
+      "requirements": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F8",
+        "P1-QA",
+        "P1-PWA"
+      ],
+      "stream": "D",
+      "status": "BLOCKED",
+      "priority": 3,
+      "depends": [
+        "D-BASELINE"
+      ],
+      "preconditions": [
+        "Identify specific independent public requirement gap/bug and define bounded candidate task ID and acceptance; no private-derived public spec without approval"
+      ],
+      "acceptance": "Replace placeholder with distinct traceable eligible task before claim; implement only actual scoped gap, run Q0–Q8 as applicable; retain candidate if required gates unverified."
+    },
+    {
+      "id": "D-DEVICE",
+      "requirements": [
+        "P1-QA",
+        "P1-PWA"
+      ],
+      "stream": "D",
+      "status": "CONDITIONAL",
+      "priority": 3,
+      "depends": [],
+      "preconditions": [
+        "Actually available authorized isolated physical device or safe environment; no active desktop UI or production user state"
+      ],
+      "acceptance": "Verify only tests actually performed; record physical Android/iOS, accessibility or safe offline results and leave unverified checks open."
+    }
+  ]
+}

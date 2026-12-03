@@ -28,17 +28,20 @@ See full HANDOFF and route archive for all prior exclusions; DGIP, PDKI, AHU and
 | Quest system | 2016 field/NPC lead, 2019 Global-context quest comparator, Urashima metadata; original quest ledger | Indonesian quest progression and attributable window/footage evidence | Partial |
 | Guild and social systems | Secondary Duniaku feature reporting and Korean comparator context | Indonesian first-party guild/social mechanics | Partial |
 | Character progression | Prototype progression and general reference context; no systematic domain audit | Inventory accessible public sources and establish scoped requirements | Unaudited |
-| Legacy research across all domains | Protected separate library; no private audit performed | Secure read-only inventory and grand-blueprint mapping now authorized; actual access, private destination and audit pending | AUTHORIZED / NOT AUDITED |
+| Legacy research across all domains | Partial private catalog/body and domain/coverage crosswalk reported in Session 15; latest local checkpoint not synced | Recover approved shared private checkpoint; complete upstream source review and full private mapping, verify Dot retrieval | AUTHORIZED / PARTIAL |
 
-## D — Independent development and QA (planning only under current scope)
+## D — Independent development and QA (scoped standing authorization)
 
 | Package | Documented state | Acceptance / dependency |
 |---|---|---|
-| Physical Android/iOS and Windows Edge install | Open in public plan/status | Separate authorization, disposable profile/device where appropriate; no production save manipulation |
-| Broader keyboard and screen-reader validation | Open; v26 prior isolated checks passed | Separate authorization and actual test results |
-| Direct production offline validation | Open; historical isolated offline reload passed | Separate explicit production permission and safe test design |
-| Independent original prototype improvements | Existing playable v26; no fresh implementation audit | Explicit authorized candidate scope, tests and rollback; no unsupported Xian claims |
+| Physical Android/iOS and Windows Edge install | Open in public plan/status | Actual authorized isolated device/profile; no production save manipulation |
+| Broader keyboard and screen-reader validation | Open; v26 prior isolated checks passed | Actual isolated test capability and verified results |
+| Direct production offline validation | Open; historical isolated offline reload passed | Safe disposable context and actual verification; never the user's production browser/save |
+| Independent original prototype improvements | Existing playable v26; no fresh implementation audit | Scoped public-traceable candidate under DEVELOPMENT-AUTHORIZATION and quality gates; no unsupported Xian claims |
 
 ## Operating rule
 
-During integration apply A/B/C/D indicative effort 20/60/10/10 flexibly. B is authorized and prioritized when secure access is feasible; access/storage/inventory verification remain pending. D implementation/QA remains blocked until separately authorized. Redistribute infeasible shares to useful authorized public research/consolidation. Keep detailed private assessments in the approved private workspace; public coverage changes require independent public evidence or content-specific approval. See [Legacy Integration Plan](LEGACY-INTEGRATION-PLAN.md). Do not invent rounds, close gates, or imply prototype completion from documentation changes. Update only on meaningful supported coverage changes and when authorized. See [index](KNOWLEDGE-BASE-INDEX.md), [protocol](MASTER-OPERATING-PROTOCOL.md) and [BACKLOG](BACKLOG.md).
+During integration prioritize B continuity when feasible; prior 20/60/10/10 shares are guidance, not quotas. Shared private retrieval, upstream audit and full mapping remain pending. Independent D implementation/QA is authorized within the standing scope and gates; redistribute blocked shares by actual dependency and expected accepted requirement advancement. Keep detailed private assessments in the approved private workspace; public coverage changes require independent public evidence or content-specific approval. See [Legacy Integration Plan](LEGACY-INTEGRATION-PLAN.md). Do not invent rounds, close gates, or imply prototype completion from documentation changes. Update only on meaningful supported coverage changes and when authorized. See [index](KNOWLEDGE-BASE-INDEX.md), [protocol](MASTER-OPERATING-PROTOCOL.md) and [BACKLOG](BACKLOG.md).
+
+
+See [public blueprint traceability](BLUEPRINT-TRACEABILITY-MATRIX.md), [execution queue](EXECUTION-QUEUE.json), [development authorization](DEVELOPMENT-AUTHORIZATION.md) and [quality gates](PROJECT-QUALITY-GATES.md). Four A gates remain OPEN. No new evidence or game validation was performed during v3.0 installation.
