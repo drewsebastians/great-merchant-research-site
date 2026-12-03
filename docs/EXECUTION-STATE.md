@@ -2,7 +2,18 @@
 
 Current orchestration record is advisory coordination metadata, not a platform lock. See [Dot orchestration](DOT-ORCHESTRATION.md) and [queue](EXECUTION-QUEUE.json).
 
-## Current coordination record — Dot keyboard release
+## Current coordination record — Dot recovery and accessibility release
+
+- State: ACTIVE; sole integration owner: Dot.
+- Run/task/attempt: `dot-recovery-20261203-r1` / `D-RECOVERY-RELEASE` / 1.
+- Starting main and rollback reference: `d43938a0b97b81ceeadbe9c8c0b316a18cd927ff`.
+- Tested isolated candidate: `9cc75c21f4c3574097ce1930ecc777dc4977b97b`, tree `fac92cec1b62b15a98589a173498c6216c2f9bf4`.
+- Scope: P1-QA/F5 results exit, defeat settlement and accessible result summaries; P1-PWA/F8 disposable offline regression. Original prototype only.
+- Reconciliation: project owner confirmed no other session is active; no other integration owner or pending GitHub work observed before claim.
+- Verification: 51/51 Node tests, syntax/content/diff checks, disposable Chromium keyboard/pointer, English/Indonesian accessibility-tree, persistence and emulated-touch offline upgrade. Physical device and screen-reader behavior not verified; no fidelity or private-continuity claim.
+- Pending: verify claim readback, promote the exact tested game/test blobs against the expected main head, verify normal Pages workflow and public rendering, then release ownership.
+
+## Historical coordination record — Dot keyboard release
 
 - State: RELEASED; integration owner: none. Release task `D-KEYBOARD-RELEASE` attempt 1; terminal continuation key `D-KEYBOARD-RELEASE/1/f26b5e9a62b75c4306587ec173831f4f585d526f`.
 - Keyboard release `f26b5e9a62b75c4306587ec173831f4f585d526f`: 46/46 Node tests, syntax/content/diff, and isolated Chromium keyboard, pointer, phone-viewport, offline and disposable-save regression. Pages [run 47122371387](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47122371387) completed successfully on that exact commit. Public HTML and app JavaScript matched the tested candidate; the onboarding and game scene rendered from live responses in a fresh disposable Chromium context using an HTTPS response relay (direct headless network routing unavailable). No production user save, direct production offline test, physical handset test or fidelity claim.

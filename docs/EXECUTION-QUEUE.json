@@ -230,6 +230,29 @@
       "workflow_run": "47122371387",
       "continuation_key": "D-KEYBOARD-RELEASE/1/f26b5e9a62b75c4306587ec173831f4f585d526f",
       "verification": "46/46 Node checks; syntax/content/diff; actual isolated Chromium focus, persistent saves and offline; exact release workflow success, public bytes and relay render verified; physical testing, live offline and fidelity not claimed."
+    },
+    {
+      "id": "D-RECOVERY-RELEASE",
+      "requirements": [
+        "F5",
+        "P1-QA",
+        "P1-PWA",
+        "F8"
+      ],
+      "stream": "D",
+      "status": "ACTIVE",
+      "priority": 2,
+      "depends": [
+        "D-KEYBOARD-RELEASE"
+      ],
+      "preconditions": [
+        "Scoped prototype bug fixes, tested exact candidate and rollback reference",
+        "Single integration owner, current expected base and branch rules verified before promotion"
+      ],
+      "acceptance": "Results exit clears the overlay; defeat recovery records the current trip without double charging; result controls expose accessible labels and outcome summary; exact normal Pages release and public rendering verified.",
+      "run_id": "dot-recovery-20261203-r1",
+      "attempt": 1,
+      "candidate": "9cc75c21f4c3574097ce1930ecc777dc4977b97b"
     }
   ]
 }
