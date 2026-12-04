@@ -32,15 +32,34 @@
       ],
       "candidate_or_checkpoint": "Public release commit 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89; game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83. A separate owner-private HTTPS QA candidate has been saved/deployed from that release and read back successfully; 26/27 game files are byte-identical, with only QA manifest display labels differing. Private URL and Site identifiers remain outside this public queue.",
       "reason": "Cloud Chromium emulation cannot establish physical Android browser, install, rotation, touch, accessibility or offline acceptance; no physical handset was available to this executor.",
-      "reviewer_action": "After the parent verifies D-ANDROID-CLOUD, the owner tests the isolated owner-private candidate using the link shared in the private handoff. Do not visit production or use a production save.",
+      "reviewer_action": "The parent verified D-ANDROID-CLOUD and prepared the separate owner-private candidate. The owner may now perform the physical Android actions from the private handoff; keep production profile/save untouched and return only scoped test evidence.",
       "test_or_review_instructions": "Record the phone model, Android and Chrome versions, and candidate commit. In a fresh disposable candidate profile, install/open the candidate standalone if Chrome offers the install action; in portrait and landscape, open the local route chart and tap its zoom/expand/close controls, confirming the intended control responds and no critical control is occluded. Check the viewport has no horizontal overflow. Reopen only the isolated candidate and confirm the disposable state is unchanged. Report observed outcomes and errors without sharing any production save or unrelated personal data. If the install action is unavailable, record that result without bypassing access controls.",
       "affected_dependencies": [
         "D-ANDROID-PHYSICAL",
         "CP-ANDROID-PHYSICAL"
       ],
       "status": "PENDING",
-      "resume_condition": "The parent verifies D-ANDROID-CLOUD for public release 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89; then the owner performs the physical Android actions on the separately scoped candidate and returns scoped evidence."
+      "resume_condition": "The owner performs the physical Android review on the separately scoped owner-private candidate and returns scoped device/browser/test results. If that candidate has changed, ask for parent verification before relying on prior evidence."
+    },
+    {
+      "review_id": "MR-LAPTOP-ACCESSIBILITY-2026-12-04",
+      "task_id": "D-LAPTOP-PHYSICAL",
+      "requirement_ids": [
+        "CP-LAPTOP-PHYSICAL",
+        "P1-QA",
+        "P1-PWA"
+      ],
+      "candidate_or_checkpoint": "Public release commit 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89, game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83, v26; CSS SHA-256 957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670; successful Pages run 47257712478. Use the public game release in a separate fresh browser profile. This is not the Android QA Site.",
+      "reason": "The 683x450 DPR1 cloud layout proxy passed two keyboard-focus checks, but actual browser zoom was not applied and physical laptop browser/PWA/accessibility acceptance is still open. Cloud emulation cannot close the physical gate.",
+      "reviewer_action": "Owner tests the exact public release on a real supported laptop in a new temporary browser profile, records device/OS/browser and actual results, and returns scoped evidence. Keep the ordinary profile and its production save untouched.",
+      "test_or_review_instructions": "In a new browser profile with no imported/synced existing game data, open https://drewsebastians.github.io/great-merchant-research-site/game/ and record laptop model, OS, browser/version, display size and candidate. Try PWA install/standalone launch if offered and record unavailable actions. Use the browser's own zoom control (200% is an observation scenario, not a project threshold); do not use viewport emulation. Dismiss the first-run guide, Tab/Enter to System/Preferences, verify visible focus on English, Escape, then Tab/Enter to the Shop and reach Buy one Ration without activating the purchase. Record clipping, overlap, horizontal scroll, focus visibility, errors and actual browser zoom. Follow the physical register for the remaining core-loop, save/reopen, offline/update and screen-reader actions; this bounded zoom check alone does not pass full laptop acceptance. Do not use the everyday profile, import a production save, or treat the private Android QA Site as laptop acceptance.",
+      "affected_dependencies": [
+        "D-LAPTOP-PHYSICAL",
+        "CP-LAPTOP-PHYSICAL"
+      ],
+      "status": "PENDING",
+      "resume_condition": "Owner returns results from the exact public release in an isolated physical-laptop profile; parent verifies candidate continuity and records each physical register item separately. Any code change requires retesting the changed candidate."
     }
   ],
-  "initial_note": "Physical Android/laptop acceptance and private checkpoint access remain open. One identified Android physical review is pending below; it cannot begin until the parent verifies the release and prepares a separate owner-private candidate. No manual item satisfies a dependency."
+  "initial_note": "Physical Android/laptop acceptance and approved private checkpoint access remain open. The Android candidate is prepared and parent-verified; its owner physical review is PENDING. A separate production-save-safe laptop review on public release 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89 is PENDING under MR-LAPTOP-ACCESSIBILITY-2026-12-04. The laptop item covers a bounded physical check and does not close the full physical gate. The cloud zoom attempt is blocked; no manual item satisfies a dependency or final acceptance. Private checkpoint content remains inaccessible through the newly checked Library route; do not infer absence."
 }

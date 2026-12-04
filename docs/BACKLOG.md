@@ -258,7 +258,9 @@ Prior planning-only restrictions describe historical evidence-only tasks. Curren
 - [x] Governance directive, manual review queue and Android/laptop final acceptance register installed.
 - [x] D-BASELINE, D-KEYBOARD-RELEASE, D-RECOVERY-RELEASE and D-ANDROID-MAP-TARGET-FIX recorded VERIFIED in the current queue. The map-target release uses the existing 51/51 candidate run and has exact Pages/live-CSS verification; physical Android remains open.
 - [ ] Verify actual Luna Max cloud task settings and supported successor mechanism; use single recovery schedule only if needed; no duplicate tasks.
-- [ ] D-ANDROID-CLOUD: after parent verifies this release, validate an exact separate-origin candidate based on game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`; D-LAPTOP-CLOUD remains available for distinct laptop acceptance. D-ANDROID-PHYSICAL and D-LAPTOP-PHYSICAL require real isolated devices and remain open.
+- [x] D-ANDROID-CLOUD: the separate owner-private candidate was prepared/read back and the parent verified the task; `CP-ANDROID-CLOUD` remains PARTIAL and the physical owner review remains PENDING. Do not use that Android QA Site as laptop acceptance.
+- [ ] D-LAPTOP-CLOUD: cache/offline update and representative gameplay loop are verified; the 683×450 DPR1 layout proxy passed; actual browser zoom remains BLOCKED because the cloud zoom extension/settings were unavailable. `CP-LAPTOP-CLOUD` remains PARTIAL.
+- [ ] D-LAPTOP-PHYSICAL: owner review `MR-LAPTOP-ACCESSIBILITY-2026-12-04` is PENDING on the exact public v26 release in a fresh browser profile. It does not close the physical acceptance gate or satisfy the D-LAPTOP-CLOUD dependency.
 - [ ] Continue B/A/C and substantive eligible blueprint-aligned D work, resolve all required evidence, tests and approvals; Q9/CP-FINAL only after actual dual-platform and ultimate blueprint acceptance.
 See [current queue](EXECUTION-QUEUE.json) and [completion register](CROSS-PLATFORM-COMPLETION.md). This release adds a published code checkpoint and prior candidate cloud evidence; no physical-device or Xian-fidelity acceptance is claimed.
 
@@ -270,3 +272,11 @@ See [current queue](EXECUTION-QUEUE.json) and [completion register](CROSS-PLATFO
 - [ ] D-ANDROID-CLOUD: parent verifies the release and prepares the separate immutable candidate before any QA Site changes or cloud checks.
 - [ ] D-ANDROID-PHYSICAL: real Android installation/touch/orientation/offline acceptance remains pending and is parked with exact instructions in [manual review](MANUAL-REVIEW-QUEUE.json).
 - [ ] Xian fidelity, P0 research and Q9 remain open.
+
+
+## 4 December 2026 — laptop enlargement checkpoint and bounded pause
+
+- [x] Verify the parent-run layout-only narrow-laptop proxy on public release `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89` / game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`: at DPR1, 683×450, keyboard reached English Preferences and Buy Ration with visible focus, unobscured hit targets, no horizontal overflow, gameplay unchanged, and zero page/console/external errors.
+- [ ] True browser zoom remains BLOCKED/NOT TESTED: the Chromium-local extension did not load and `chrome://settings/appearance` was unavailable. Do not equate the proxy with browser zoom or claim WCAG/physical acceptance.
+- [ ] B-RECOVER remains BLOCKED. The newly available Library search route found no matching Session 15 reference after one simpler retry; no private content was read and zero results do not prove absence. Resume only with an exact approved file/folder reference or changed access.
+- [ ] Physical laptop review `MR-LAPTOP-ACCESSIBILITY-2026-12-04` and the existing Android owner review remain PENDING. No new qualifying A/C lead, actual bug or isolated device is available; cloud execution is PAUSED_BLOCKED, while project/Q9/P0 remain open.

@@ -14,14 +14,26 @@
         "G-BP"
       ],
       "stream": "B",
-      "status": "READY",
+      "status": "BLOCKED",
       "priority": 0,
       "depends": [],
       "preconditions": [
         "Verify owner and actual supported private access",
         "Read latest checkpoint only via approved private storage; do not infer local details"
       ],
-      "acceptance": "Recover Session 15 and earlier accessible checkpoints into a verified approved private destination, or record precise access/storage blocker and nonduplicative recovery route; no private details in public records."
+      "acceptance": "Recover Session 15 and earlier accessible checkpoints into a verified approved private destination, or record precise access/storage blocker and nonduplicative recovery route; no private details in public records.",
+      "blocking_reason": "The newly available approved Library connector returned no matching Session 15 checkpoint result after one title-only query and one simpler title-only retry. No contents were read. This does not prove absence; no exact approved file/folder reference or changed access was supplied.",
+      "last_check": {
+        "id": "B-RECOVER-LIBRARY-ROUTE-CHECK",
+        "status": "BLOCKED",
+        "date": "2026-12-04",
+        "route": "Connected ChatGPT Library, library surface only, metadata-only title search",
+        "attempts": 2,
+        "result": "0 matching results; no file reference or content returned",
+        "limitation": "Zero results do not establish absence. Do not repeat without a new exact approved Library file/folder pointer or changed access.",
+        "terminal_continuation_key": "B-RECOVER/1/library-route-check/178685e00daac95fe7c9c71dd23d13aebfdc9177"
+      },
+      "resume_condition": "Owner supplies the exact approved Session 15 Library file/folder reference or grants the already authorized retrieval route access to that item; then read only the intended checkpoint and verify private secure persistence/readback."
     },
     {
       "id": "B-AUDIT",
@@ -352,7 +364,7 @@
         "F5"
       ],
       "stream": "D",
-      "status": "READY",
+      "status": "BLOCKED",
       "priority": 2,
       "depends": [
         "D-RECOVERY-RELEASE"
@@ -362,34 +374,66 @@
       ],
       "acceptance": "Verify laptop-target requirements and actual disposable browser tests per register, prepare physical test package if needed.",
       "last_subcheck": {
-        "id": "D-LAPTOP-CORE-LOOP",
-        "status": "VERIFIED",
+        "id": "D-LAPTOP-ENLARGEMENT",
+        "status": "PARTIAL",
         "attempt": 1,
-        "baseline_game_tree": "c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28",
         "release_commit": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
         "release_game_tree": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
+        "css_sha256": "957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670",
         "browser": "Chromium 131.0.6778.0",
-        "viewport": "1365x900",
-        "storage": "fresh disposable profile",
-        "evidence_sha256": "e29da5210672a7cae31bf6f372a2310879b39af044c0a4406e6b82cf5a6088de",
-        "scope": "Representative laptop-target disposable core gameplay loop: buy, hire, keyboard route/start, pointer target plus keyboard attack, victory Return, one cargo sale, visible settlement and reload conservation.",
-        "outcome": "PASS; zero page errors, console errors or external requests.",
-        "terminal_continuation_key": "D-LAPTOP-CLOUD/1/core-loop/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89"
+        "baseline_viewport": "1365x900 at DPR 1",
+        "proxy_viewport": "683x450 at DPR 1",
+        "actual_browser_zoom": "BLOCKED_NOT_TESTED",
+        "zoom_blocker": "Chromium-local test extension did not load; chrome://settings/appearance unavailable.",
+        "proxy_checks": {
+          "preferences_english_keyboard_focus": "PASS: focus-visible, enabled, fully visible, center hit",
+          "shop_buy_ration_keyboard_focus": "PASS: focus-visible, enabled, fully visible, center hit",
+          "horizontal_overflow": false,
+          "gameplay_projection_unchanged": true,
+          "page_errors": 0,
+          "console_errors": 0,
+          "external_requests": 0
+        },
+        "evidence_sha256": {
+          "proxy_log": "f22d9e231b3edc2bf0cb4b5b758d06efb90795efc24eb3f417447f7b732d8677",
+          "zoom_attempt_log": "908da3b1e4de027fb3241055ddbbc0e1adae86d24e9eb6f82552f3a0970ab1f4"
+        },
+        "scope": "Parent-run layout-only narrow-laptop proxy and separate unsuccessful true browser zoom attempt. Proxy results do not establish browser zoom.",
+        "outcome": "Layout proxy PASS; true browser zoom BLOCKED/not tested.",
+        "terminal_continuation_key": "D-LAPTOP-CLOUD/1/enlargement/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89"
       },
-      "next_slice": "On the exact released game tree, use actual browser zoom (not CSS viewport emulation or injected font size) and verify keyboard visibility/reachability to Preferences and Shop actions at laptop height. The approved blueprint requires readability/browser zoom but gives no numeric threshold; 200% is an observation scenario, not a new gate or WCAG claim. No production/user save; report cloud-only evidence and keep physical laptop/screen-reader/install acceptance open.",
-      "previous_subcheck": {
-        "id": "D-LAPTOP-CACHE-UPDATE",
-        "status": "VERIFIED",
-        "run_id": "dot-laptop-cache-update-20261204-r3",
-        "attempt": 1,
-        "baseline_commit": "c6aea4857372d1713d78267aaf31a012b37fc3b5",
-        "baseline_game_tree": "c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28",
-        "release_commit": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
-        "release_game_tree": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
-        "release_styles_sha256": "957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670",
-        "terminal_continuation_key": "D-LAPTOP-CLOUD/1/cache-update/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
-        "scope": "Persistent desktop Chromium online stylesheet update followed by full-process offline cold relaunch; disposable state only."
-      }
+      "next_slice": "Resume only when an authorized cloud browser can apply and verify actual browser zoom, a new independent cloud acceptance capability/bug appears, or owner physical-laptop results become available. Do not repeat the 683x450 proxy or claim zoom acceptance.",
+      "previous_subchecks": [
+        {
+          "id": "D-LAPTOP-CACHE-UPDATE",
+          "status": "VERIFIED",
+          "run_id": "dot-laptop-cache-update-20261204-r3",
+          "attempt": 1,
+          "baseline_commit": "c6aea4857372d1713d78267aaf31a012b37fc3b5",
+          "baseline_game_tree": "c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28",
+          "release_commit": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+          "release_game_tree": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
+          "release_styles_sha256": "957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670",
+          "terminal_continuation_key": "D-LAPTOP-CLOUD/1/cache-update/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+          "scope": "Persistent desktop Chromium online stylesheet update followed by full-process offline cold relaunch; disposable state only."
+        },
+        {
+          "id": "D-LAPTOP-CORE-LOOP",
+          "status": "VERIFIED",
+          "attempt": 1,
+          "baseline_game_tree": "c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28",
+          "release_commit": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+          "release_game_tree": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
+          "browser": "Chromium 131.0.6778.0",
+          "viewport": "1365x900",
+          "storage": "fresh disposable profile",
+          "evidence_sha256": "e29da5210672a7cae31bf6f372a2310879b39af044c0a4406e6b82cf5a6088de",
+          "scope": "Representative laptop-target disposable core gameplay loop: buy, hire, keyboard route/start, pointer target plus keyboard attack, victory Return, one cargo sale, visible settlement and reload conservation.",
+          "outcome": "PASS; zero page errors, console errors or external requests.",
+          "terminal_continuation_key": "D-LAPTOP-CLOUD/1/core-loop/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89"
+        }
+      ],
+      "blocking_reason": "No true browser-level zoom capability was available in the authorized cloud runtime. The 683x450 DPR1 layout proxy passed, but it is not a substitute. No other independently eligible cloud acceptance slice remains under the current queue and source/device access."
     },
     {
       "id": "D-LAPTOP-PHYSICAL",
@@ -399,7 +443,7 @@
         "P1-PWA"
       ],
       "stream": "D",
-      "status": "CONDITIONAL",
+      "status": "PARKED_MANUAL_REVIEW",
       "priority": 2,
       "depends": [
         "D-LAPTOP-CLOUD"
@@ -407,7 +451,9 @@
       "preconditions": [
         "Actual authorized isolated laptop/browser and matching immutable release; never active user desktop; if manual action required park"
       ],
-      "acceptance": "Actual laptop acceptance evidence per register; no cloud emulation substitution."
+      "acceptance": "Actual laptop acceptance evidence per register; no cloud emulation substitution.",
+      "manual_review_id": "MR-LAPTOP-ACCESSIBILITY-2026-12-04",
+      "blocking_reason": "Actual physical laptop, browser zoom, install/use, screen-reader and device-specific acceptance require owner action. Pending review is not a passed dependency or final acceptance."
     },
     {
       "id": "D-FINAL-ACCEPTANCE",
