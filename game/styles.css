@@ -750,3 +750,13 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid 
   .client-menu-button { padding-inline: 1px; }
   .client-menu-button small { font-size: 8px; }
 }
+
+/* Coarse-pointer map targets; keep the existing game scene and fine-pointer layout. */
+@media (pointer: coarse) {
+  .map-title { height: 24px; }
+  .map-title button { width: 24px; height: 24px; }
+}
+
+@media (pointer: coarse) and (max-width: 900px) {
+  .mini-map { width: 132px; }
+}
