@@ -261,6 +261,35 @@
       "verification": "51/51; Chromium outcome focus, accessibility tree in both languages and disposable offline upgrade; exact deployed modules and scene verified. Physical-device, screen-reader, direct production offline and fidelity remain open."
     },
     {
+      "id": "D-ANDROID-MAP-TARGET-FIX",
+      "requirements": [
+        "CP-ANDROID-CLOUD",
+        "P1-QA"
+      ],
+      "stream": "D",
+      "status": "ACTIVE",
+      "priority": 2,
+      "depends": [
+        "D-RECOVERY-RELEASE"
+      ],
+      "preconditions": [
+        "Owner confirmed no other session or pending push and designated Dot as sole release executor; live main/state reconciled.",
+        "Current public baseline is c6aea4857372d1713d78267aaf31a012b37fc3b5; root tree 75a91ba0320993326ce2451cf15d4dfe2df9caa3; game tree c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28.",
+        "Exact isolated stylesheet candidate is Git blob ede6178f1263705e077e6238a41a3775fa9072e9 / SHA-256 957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670; expected game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83.",
+        "Owner confirmed Luna Max for this same Dot cloud task; runtime settings metadata are not independently exposed here; Fast remains unverified."
+      ],
+      "acceptance": "Promote only game/styles.css with the coarse-pointer mini-map target adjustment; preserve fine-pointer geometry, game rules, saves, manifest, service worker and assets. Verify exact candidate tree, non-force expected-base update, Pages run and live CSS bytes. No Xian-fidelity or WCAG claim; physical Android, screen reader and Q9 remain open.",
+      "run_id": "dot-android-map-target-20261204-r1",
+      "attempt": 1,
+      "base": "c6aea4857372d1713d78267aaf31a012b37fc3b5",
+      "rollback": "c6aea4857372d1713d78267aaf31a012b37fc3b5",
+      "candidate_css_blob": "ede6178f1263705e077e6238a41a3775fa9072e9",
+      "candidate_styles_sha256": "957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670",
+      "candidate_game_tree_expected": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
+      "candidate_root_tree_on_original_base": "53c22bf3136482beb08533bf691dac8b77defc1a",
+      "verification": "Previously verified against the exact candidate: baseline red / candidate green 24x24 CSS px controls at 320x740, 390x844, 844x390 and 1024x768 coarse-pointer; map zoom/expand/close, English and Indonesian, no overflow/hotspot overlap/save change/console or external request; 1365x900 fine-pointer geometry unchanged; 51/51 Node tests, content and syntax. Offline cold relaunch with cached 23-file shell passed. No physical Android test."
+    },
+    {
       "id": "D-ANDROID-CLOUD",
       "requirements": [
         "CP-ANDROID-CLOUD",
