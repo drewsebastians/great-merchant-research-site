@@ -18,7 +18,7 @@
 | F6 | Dated reference comparison, item 6 | Documented; version uncertainty remains | Preserve review with scope/uncertainty; verify new evidence before changes |
 | F7 | Usable Xian hierarchy and visual treatment, item 7 | OPEN | Applicable usable Xian field/window evidence and actual comparison; do not close on historical comparator alone |
 | F8 | Original/licensed assets and content, item 8 | D-RECOVERY-RELEASE changed only authored code/tests; reverify per release | Diff/license/privacy review, no private record or unauthorized asset |
-| P1-QA | Desktop/mobile accessibility and localization, public P1 | D-RECOVERY-RELEASE: Chromium result focus and English/Indonesian accessible names/descriptions verified; broader checks open | Actual regression, keyboard/screen reader and physical device outcomes |
+| P1-QA | Desktop/mobile accessibility and localization, public P1 | D-RECOVERY-RELEASE verified result focus/names/descriptions; D-ANDROID-MAP-TARGET-FIX release `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89` carries coarse-pointer mini-map targets of 24×24 CSS px; broader checks open | Actual regression, keyboard/screen-reader and physical-device outcomes; cloud target sizing is not WCAG or device acceptance |
 | P1-PWA | Local saves, migration and offline PWA, public P1 | D-RECOVERY-RELEASE: disposable Chromium offline upgrade and recovery verified; direct production offline open | Disposable validation, actual device/install/offline outcomes where safe; no user state access |
 | C-DOMAINS | Other public Xian domain gaps, coverage matrix | Partial / unaudited by domain | Scoped provenance and claims for history, geography, economy, mercenary, combat, inventory, crafting, quests, guild and progression |
 
@@ -41,4 +41,6 @@ These are public operational aliases for the new owner-mandated completion check
 | CP-RELEASE | Exact final deployment and release verification | OPEN |
 | CP-FINAL | Q9 dual-platform and full blueprint acceptance | OPEN |
 
-No private coverage or new tests claimed by this governance update.
+No private coverage or new tests claimed by the original governance update.
+
+4 December 2026 release addendum: D-ANDROID-MAP-TARGET-FIX changed only `game/styles.css` on public main `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`; exact game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`; Pages run `47257712478` succeeded and the live CSS bytes match SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`. This is partial Android-target cloud evidence; CP-ANDROID-CLOUD remains PARTIAL and physical Android/screen-reader, Xian fidelity and Q9 remain open.

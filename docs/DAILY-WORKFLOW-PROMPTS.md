@@ -14,3 +14,8 @@ Do not start competing writes. Review the exact parked item/candidate; complete 
 
 ## Error recovery
 Refresh current main, actual active task IDs, attempted writes, terminal keys, successor state, model/cloud configuration and last checkpoint. Reconcile before retrying. Preserve private/public checkpoints in approved locations; park only affected work. Resume the next eligible independent cloud task using verified supported continuation; no duplicate successor. If user explicitly requests stop, stop launching tasks and safely reconcile; otherwise no voluntary idle while eligible work exists.
+
+
+## Current release continuation — 4 December 2026
+
+Latest code checkpoint: `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`; game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`; Pages run `47257712478` succeeded and published CSS SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`. Terminal key: `D-ANDROID-MAP-TARGET-FIX/1/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`. First have the parent verify this terminal release. Then claim `D-ANDROID-CLOUD` only after reconciling current ownership and preparing/readback-verifying a distinct exact-origin candidate; no QA Site changes before parent verification. Physical Android remains PENDING in MANUAL-REVIEW-QUEUE until that candidate is ready. Do not repeat the prior 51/51 or map-target browser checks merely to count progress. Keep Q9, physical Android/laptop, actual screen-reader, P0 and fidelity gates open.

@@ -1,9 +1,9 @@
 # Development Handoff
 
-> Current verified release: PWA shell v26. Earlier candidate notes are historical; see the current handoff at the end.
+> Current verified release: PWA shell v26 with the 4 December 2026 map-target update. Earlier notes are historical; see the current handoff at the end.
 
-**Updated:** 2 December 2026
-**Next task:** Apply v2.2 gap-based research; P0 first when genuinely new routes exist, otherwise independent authorized public Xian research/consolidation. All four P0 gates remain open.
+**Updated:** 4 December 2026
+**Next task:** After the parent verifies D-ANDROID-MAP-TARGET-FIX release `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`, continue `D-ANDROID-CLOUD` with a separate-origin candidate based on game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`; do not change the QA Site before that verification. All four P0 gates and Xian fidelity remain open.
 
 ## Start here
 
@@ -12,7 +12,7 @@
 1. Read docs/tgm-interface-blueprint-v1.md for the interface structure, evidence limits and acceptance gate.
 2. Read docs/ui-fidelity-review-v5.md for the dated sources, implementation comparison and unresolved checks.
 3. Read docs/STATUS.md and docs/BACKLOG.md, then continue the highest-priority unchecked task.
-4. Production game: https://drewsebastians.github.io/great-merchant-research-site/game/. v26 code commit `f272f5ee567d3659da16822ddfe32b45cb1fb8a8`, deployed in Pages run `46095920214`; validation run `46095629624` passed. The live service worker reports v26, and the Indonesian game reloaded with the existing day 05 / 102-mark save visible. At the start of this session’s refresh, `main` was `813d346fac49d0f96d7328b3d402ad66c6772018`; `development/v5-first-playable-slice` was `736c5577ad663b5087d8ecd28ad1480d2f532603`, an ancestor 37 commits behind. GitHub compare listed only README and documentation changes between those heads, with no source-code file differences.
+4. Production game: https://drewsebastians.github.io/great-merchant-research-site/game/. Current code release `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89` (PWA shell v26), game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`, deployed in Pages run `47257712478`; release check fetched only the CSS asset and did not open the app or a save. Starting base/rollback was `c6aea4857372d1713d78267aaf31a012b37fc3b5`; docs ownership claim was `b6c102c347a7a76777c6148efb94fdaa8f8099c4`.
 5. Preserve the user's existing local game progress. The new CI checks used disposable day 05 / 102 marks saves, not the user's actual browser; no user local storage was accessed. Use the isolated validation branch workflow for future candidate and live checks.
 
 ## Repository and recovery
@@ -991,3 +991,10 @@ Continue Wayfarer's Ledger autonomously under the complete latest Master Operati
 
 ## v3.1 owner directive — 4 December 2026
 Continuous cloud execution, verified Luna Max required, immediate supported successor after each safely terminal task, manual-review parking and Q9 Android/laptop final acceptance are mandatory. Read master 20.1/24.1, [Dot orchestration](DOT-ORCHESTRATION.md), [manual review queue](MANUAL-REVIEW-QUEUE.json), [cross-platform completion](CROSS-PLATFORM-COMPLETION.md) and [current prompts](DAILY-WORKFLOW-PROMPTS.md). Keep previous verified D releases and all research history. No new game or private data change. Reconcile actual live tasks/model/trigger capability; if manual action needed, park only dependent task and advance independent work. Project IN_PROGRESS; no false final completion or continuous-running claim. Prior instructions historical.
+
+
+## Current release handoff — 4 December 2026 — D-ANDROID-MAP-TARGET-FIX
+
+Public main is `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89` (root tree `e00a93ffb9279dd7fce740cfb08a5c139cee0605`), with exact game subtree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`. Starting base and rollback reference: `c6aea4857372d1713d78267aaf31a012b37fc3b5`; docs-only claim: `b6c102c347a7a76777c6148efb94fdaa8f8099c4`. The only game-file change is `game/styles.css`, blob `ede6178f1263705e077e6238a41a3775fa9072e9`, SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`; the service worker and shell remain v26. Pages run [47257712478](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47257712478) succeeded on the exact commit. A fresh direct GET of the published stylesheet returned HTTP 200, `text/css; charset=utf-8`, 71,258 bytes, expected SHA-256. The previously verified isolated candidate passed 51/51 Node tests and touch/browser checks; the release turn did not repeat them. No app UI, production save, private source, or vault was accessed.
+
+The code release is complete and ownership is released. **Do not modify the separate Android QA Site until the parent verifies this terminal checkpoint.** Then `D-ANDROID-CLOUD` is the next eligible task, with the current release added as a dependency and a separate candidate origin required. Physical Android remains parked in the public manual-review queue until the parent prepares the isolated candidate. Physical handset, native install, actual screen-reader, full CP-ANDROID-CLOUD, P0 evidence, Q9 and Xian fidelity remain open; this is not a WCAG compliance or historical-fidelity claim. No scheduled or successor job was started from this release task.

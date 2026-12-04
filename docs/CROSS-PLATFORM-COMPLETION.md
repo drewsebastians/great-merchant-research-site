@@ -2,7 +2,9 @@
 
 4 December 2026. Final acceptance supplement to the approved Ultimate Grand Blueprint, public plan v5.1, interface blueprint v1 and Q0–Q9. Scope remains the existing original browser/PWA game unless an approved blueprint requirement says otherwise; no new APK, native engine, paid service or installer is assumed. Public-safe operational status only; detailed private requirements and evidence remain private.
 
-Baseline: main 0e7ee69570fde9b951879df6933309ffcffe7d12, game release 3e100cfb32656a0be769d07a333bb4ac81d8be1a, documented 51/51 tests, Chromium emulated touch/offline and public bytes/relay-render verification. This is not physical device or final blueprint acceptance. Project state IN_PROGRESS.
+Initial v3.1 baseline: main 0e7ee69570fde9b951879df6933309ffcffe7d12, game release 3e100cfb32656a0be769d07a333bb4ac81d8be1a, documented 51/51 tests, Chromium emulated touch/offline and public bytes/relay-render verification. This is not physical device or final blueprint acceptance. Project state IN_PROGRESS.
+
+Current release evidence (4 December 2026): code commit 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89 on main, game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83, Pages run [47257712478](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47257712478) succeeded. The one-file CSS change has blob ede6178f1263705e077e6238a41a3775fa9072e9 and SHA-256 957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670; a fresh direct CSS GET returned HTTP 200, `text/css; charset=utf-8`, 71,258 bytes with the same SHA-256. The exact candidate's prior cloud checks cover 51/51 Node tests and touch target behavior; this adds a partial CP-ANDROID-CLOUD result only. The separate QA Site has not been changed. Physical Android, native install, actual screen-reader and full final acceptance remain unverified.
 
 | ID | Mandatory final requirement | Current status | Evidence required |
 |---|---|---|---|

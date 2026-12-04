@@ -1,6 +1,22 @@
 # Cross-environment execution state — v3.1
 
-## Current coordination record — D-ANDROID-MAP-TARGET-FIX claim (4 December 2026)
+## Current coordination record — D-ANDROID-MAP-TARGET-FIX release (4 December 2026)
+
+- State: RELEASED; integration owner: none. Task `D-ANDROID-MAP-TARGET-FIX`, attempt 1; run ID `dot-android-map-target-20261204-r1`; terminal continuation key `D-ANDROID-MAP-TARGET-FIX/1/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`.
+- Owner explicitly confirmed there is no other session or pending push and designated Dot as sole release executor. Starting main was `c6aea4857372d1713d78267aaf31a012b37fc3b5`; the exact docs-only ownership claim was `b6c102c347a7a76777c6148efb94fdaa8f8099c4`; current code release is `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89` with root tree `e00a93ffb9279dd7fce740cfb08a5c139cee0605` and game subtree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`. Owner/current-ref reconciliation showed no open PRs.
+- Scope: one original-prototype CSS adjustment for coarse-pointer mini-map controls. Release commit changes only `game/styles.css` from the claimed tree; stylesheet blob `ede6178f1263705e077e6238a41a3775fa9072e9`, SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`. Fine-pointer styling, app code, game rules, assets, manifest, service worker, save schema and saved data are unchanged.
+- Candidate verification had already completed before the release: 51/51 Node tests, syntax/content checks, Chromium 131 coarse-pointer and touch checks at 320x740, 390x844, 844x390 and 1024x768, English/Indonesian, no overflow/hotspot overlap/save changes/errors/external requests, and unchanged 1365x900 fine-pointer geometry. Cached 23-file offline cold relaunch passed. The release turn did not rerun these checks.
+- Non-force expected-base update against `b6c102c347a7a76777c6148efb94fdaa8f8099c4` is now read back as main `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`; public Pages run [47257712478](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47257712478) completed successfully on the exact head. A fresh direct GET of only the published CSS returned HTTP 200, `text/css; charset=utf-8`, 71,258 bytes and SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`. No production game UI or save was opened.
+- Rollback reference: `c6aea4857372d1713d78267aaf31a012b37fc3b5`; use a governed corrective commit, never rewrite history. Q9, all P0 research gates, Xian fidelity, physical Android, actual screen-reader and full Android cloud acceptance remain open. This is not a WCAG compliance or Xian-fidelity claim.
+- Protection readback reported `protected:false`; accessible rulesets list was empty. The connector returned 403 for classic branch-protection detail, so that endpoint remains unverified. The successful update was a non-force expected-base fast-forward.
+- Model basis: owner confirmed this same Dot cloud task was Luna Max. Runtime settings metadata are not independently visible in this executor; Fast remains unverified.
+- Pending: none for this release. Do not modify or deploy the separate Android QA Site until the parent verifies this terminal checkpoint. Next eligible queue task is `D-ANDROID-CLOUD`, which now depends on this release and requires a separate exact-origin candidate check; physical Android action is separately parked in the manual-review queue. Project remains IN_PROGRESS.
+
+---
+
+## Prior coordination record — D-ANDROID-MAP-TARGET-FIX claim (4 December 2026)
+
+## Prior coordination record — D-ANDROID-MAP-TARGET-FIX claim (4 December 2026)
 
 - State: ACTIVE; integration owner: Dot. Task: `D-ANDROID-MAP-TARGET-FIX`, attempt 1; run ID: `dot-android-map-target-20261204-r1`.
 - Owner confirmed there is no other session or pending push and named Dot as the sole release executor. Live refresh: main `c6aea4857372d1713d78267aaf31a012b37fc3b5`, root tree `75a91ba0320993326ce2451cf15d4dfe2df9caa3`, game tree `c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28`; no open PRs or active Actions. Latest Pages run `47229120730` succeeded on the exact starting main.
@@ -11,8 +27,8 @@
 - Protection check: main branch metadata reports `protected:false`; accessible repository rulesets list is empty. The classic branch-protection endpoint returned 403 to the connector, so detailed classic rules could not be read. All shared updates use a non-force expected-base fast-forward; any rejection stops promotion.
 - Pending: verify this docs-only ownership claim by exact readback; apply only the stylesheet blob to the claimed tree; fast-forward against the refreshed expected main; verify the exact Pages run and live CSS bytes. Do not claim physical acceptance or Q9.
 
----
 
+---
 ## Prior coordination record — continuous cloud governance installation (before D-ANDROID-MAP-TARGET-FIX claim)
 
 

@@ -21,6 +21,26 @@
     "VERIFIED",
     "SUPERSEDED"
   ],
-  "items": [],
-  "initial_note": "Physical Android/laptop acceptance and private checkpoint access remain open. Actual immutable QA candidate and exact required human actions must be verified before adding review items; no manual review fabricated by governance installation."
+  "items": [
+    {
+      "review_id": "MR-ANDROID-MAP-TARGET-2026-12-04",
+      "task_id": "D-ANDROID-PHYSICAL",
+      "requirement_ids": [
+        "CP-ANDROID-PHYSICAL",
+        "P1-QA",
+        "P1-PWA"
+      ],
+      "candidate_or_checkpoint": "Public release commit 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89; game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83. A separate owner-private QA copy has not been prepared or verified in this release task.",
+      "reason": "Cloud Chromium emulation cannot establish physical Android browser, install, rotation or touch acceptance; no physical handset was available to this executor.",
+      "reviewer_action": "After the parent verifies this release and prepares a separate HTTPS owner-private copy from the exact game tree, test that isolated candidate on a physical Android phone. Do not visit production or use a production save.",
+      "test_or_review_instructions": "Record the phone model, Android and Chrome versions, and candidate commit. In a fresh disposable candidate profile, install/open the candidate standalone if Chrome offers the install action; in portrait and landscape, open the local route chart and tap its zoom/expand/close controls, confirming the intended control responds and no critical control is occluded. Check the viewport has no horizontal overflow. Reopen only the isolated candidate and confirm the disposable state is unchanged. Report observed outcomes and errors without sharing any production save or unrelated personal data. If the install action is unavailable, record that result without bypassing access controls.",
+      "affected_dependencies": [
+        "D-ANDROID-PHYSICAL",
+        "CP-ANDROID-PHYSICAL"
+      ],
+      "status": "PENDING",
+      "resume_condition": "The parent verifies terminal release 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89 and prepares/readbacks a distinct owner-private HTTPS QA copy with candidate-local manifest, storage and worker scope; then the owner performs the physical Android actions and returns scoped evidence."
+    }
+  ],
+  "initial_note": "Physical Android/laptop acceptance and private checkpoint access remain open. One identified Android physical review is pending below; it cannot begin until the parent verifies the release and prepares a separate owner-private candidate. No manual item satisfies a dependency."
 }

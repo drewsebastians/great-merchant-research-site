@@ -1,8 +1,8 @@
 # Development Backlog
 
-> Current verified release: PWA shell v26. Earlier candidate notes are historical; see the verified release record at the end.
+> Current verified release: PWA shell v26 with the coarse-pointer map-target release. Earlier candidate notes are historical; see the current release record at the end.
 
-**Updated:** 28 November 2026
+**Updated:** 4 December 2026
 **Plan:** Development Plan v5.1 — Xian TGM Interface-Fidelity Reset
 **Specification:** [TGM Interface Fidelity Blueprint](tgm-interface-blueprint-v1.md)
 
@@ -256,8 +256,17 @@ Prior planning-only restrictions describe historical evidence-only tasks. Curren
 
 ## v3.1 continuous cloud and final acceptance — 4 December 2026
 - [x] Governance directive, manual review queue and Android/laptop final acceptance register installed.
-- [x] D-BASELINE, D-KEYBOARD-RELEASE and D-RECOVERY-RELEASE recorded VERIFIED in current queue; 51/51 latest documented tests. Historical unchecked baseline line retained as history.
+- [x] D-BASELINE, D-KEYBOARD-RELEASE, D-RECOVERY-RELEASE and D-ANDROID-MAP-TARGET-FIX recorded VERIFIED in the current queue. The map-target release uses the existing 51/51 candidate run and has exact Pages/live-CSS verification; physical Android remains open.
 - [ ] Verify actual Luna Max cloud task settings and supported successor mechanism; use single recovery schedule only if needed; no duplicate tasks.
-- [ ] D-ANDROID-CLOUD and D-LAPTOP-CLOUD: exact candidate validation and test preparation; D-ANDROID-PHYSICAL and D-LAPTOP-PHYSICAL: actual isolated device acceptance. Park required manual steps without blocking independent work.
+- [ ] D-ANDROID-CLOUD: after parent verifies this release, validate an exact separate-origin candidate based on game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`; D-LAPTOP-CLOUD remains available for distinct laptop acceptance. D-ANDROID-PHYSICAL and D-LAPTOP-PHYSICAL require real isolated devices and remain open.
 - [ ] Continue B/A/C and substantive eligible blueprint-aligned D work, resolve all required evidence, tests and approvals; Q9/CP-FINAL only after actual dual-platform and ultimate blueprint acceptance.
-See [current queue](EXECUTION-QUEUE.json) and [completion register](CROSS-PLATFORM-COMPLETION.md). No new evidence/test claimed.
+See [current queue](EXECUTION-QUEUE.json) and [completion register](CROSS-PLATFORM-COMPLETION.md). This release adds a published code checkpoint and prior candidate cloud evidence; no physical-device or Xian-fidelity acceptance is claimed.
+
+
+## 4 December 2026 — coarse-pointer map-target release
+
+- [x] Release the narrowly scoped coarse-pointer mini-map target adjustment in `game/styles.css`; no app logic, game rules, assets, manifest, service worker or saves changed. Exact release: `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`, game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`, rollback `c6aea4857372d1713d78267aaf31a012b37fc3b5`.
+- [x] Verify Pages run [47257712478](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47257712478) on the exact release and a fresh direct CSS fetch (HTTP 200, `text/css; charset=utf-8`, 71,258 bytes, SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`). The isolated candidate's earlier 51/51 suite and touch checks are carried forward, not rerun.
+- [ ] D-ANDROID-CLOUD: parent verifies the release and prepares the separate immutable candidate before any QA Site changes or cloud checks.
+- [ ] D-ANDROID-PHYSICAL: real Android installation/touch/orientation/offline acceptance remains pending and is parked with exact instructions in [manual review](MANUAL-REVIEW-QUEUE.json).
+- [ ] Xian fidelity, P0 research and Q9 remain open.

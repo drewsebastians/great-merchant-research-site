@@ -2,7 +2,7 @@
   "schema_version": 2,
   "updated": "2026-12-04",
   "scope": "Public-safe task registry; provisional public IDs, private detailed queue stays private",
-  "base_checkpoint": "b66b79c016332c7bf1d8a245a27f22c2468a8ca5",
+  "base_checkpoint": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
   "orchestrator": "Designated Dot; Work/Codex specialists",
   "selection": "Priority/dependency/actual capability, B recovery first when feasible; no mandatory time or round quotas; public independent D allowed under standing authorization Mandatory cloud-first Luna Max, manual-review isolation and actual successor execution under master 20.1; final CP-FINAL required.",
   "state_contract": "Check current EXECUTION-STATE and actual activity; one owner; atomic expected-base claim where supported; record task/attempt/checkpoint/continuation key; no automatic time takeover. READY does not establish actual capability. CONDITIONAL requires material new input; BLOCKED requires documented resolution. Only claim after dependencies verified; transition to VERIFIED/BLOCKED/RECOVERY_REQUIRED by actual outcome; record verification references and preserve history. No duplicate successors; no private identifiers/data. PARKED_MANUAL_REVIEW is a task outcome, not a verified dependency. Record terminal key, actual successor ID/status and model/cloud verification; single supported recovery schedule only if needed. Project IN_PROGRESS/PAUSED_BLOCKED until CP-FINAL passes.",
@@ -267,7 +267,7 @@
         "P1-QA"
       ],
       "stream": "D",
-      "status": "ACTIVE",
+      "status": "VERIFIED",
       "priority": 2,
       "depends": [
         "D-RECOVERY-RELEASE"
@@ -287,7 +287,13 @@
       "candidate_styles_sha256": "957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670",
       "candidate_game_tree_expected": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
       "candidate_root_tree_on_original_base": "53c22bf3136482beb08533bf691dac8b77defc1a",
-      "verification": "Previously verified against the exact candidate: baseline red / candidate green 24x24 CSS px controls at 320x740, 390x844, 844x390 and 1024x768 coarse-pointer; map zoom/expand/close, English and Indonesian, no overflow/hotspot overlap/save change/console or external request; 1365x900 fine-pointer geometry unchanged; 51/51 Node tests, content and syntax. Offline cold relaunch with cached 23-file shell passed. No physical Android test."
+      "verification": "Release verified on main: commit 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89 (parent b6c102c347a7a76777c6148efb94fdaa8f8099c4), root tree e00a93ffb9279dd7fce740cfb08a5c139cee0605, game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83; only game/styles.css differs from the claim tree, CSS blob ede6178f1263705e077e6238a41a3775fa9072e9. Pages run 47257712478 succeeded on the exact commit. Direct fresh GET of the published CSS returned HTTP 200, text/css, 71,258 bytes, SHA-256 957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670. Exact candidate previously passed 51/51 Node tests and four-size coarse-pointer touch/browser checks; no physical Android, native install, actual screen-reader or Xian-fidelity claim.",
+      "checkpoint": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+      "code_commit": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+      "root_tree": "e00a93ffb9279dd7fce740cfb08a5c139cee0605",
+      "game_tree": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
+      "workflow_run": "47257712478",
+      "terminal_continuation_key": "D-ANDROID-MAP-TARGET-FIX/1/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89"
     },
     {
       "id": "D-ANDROID-CLOUD",
@@ -301,10 +307,13 @@
       "status": "READY",
       "priority": 2,
       "depends": [
-        "D-RECOVERY-RELEASE"
+        "D-RECOVERY-RELEASE",
+        "D-ANDROID-MAP-TARGET-FIX"
       ],
       "preconditions": [
-        "Verify current release, actual authorized isolated QA environment and exact immutable candidate; cloud Luna Max"
+        "Verify the current published release 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89 and prepare/read back a distinct authorized isolated QA candidate before testing; do not modify the separate QA Site until the parent verifies the release checkpoint.",
+        "Use the exact immutable game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83 and candidate-local origin, storage and service-worker scope; no production path or save.",
+        "Run only distinct remaining cloud acceptance; prior 51/51 and targeted map-target checks are already recorded."
       ],
       "acceptance": "Verify immutable Android QA candidate and run applicable cloud tests per cross-platform register; prepare physical test package if required. Do not claim physical test."
     },
