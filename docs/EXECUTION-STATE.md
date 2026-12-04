@@ -1,5 +1,19 @@
 # Cross-environment execution state — v3.1
 
+## Current coordination record — D-ANDROID-CLOUD terminal (4 December 2026)
+
+- State: VERIFIED; integration owner: none after this bounded task. Task `D-ANDROID-CLOUD`, attempt 1; run ID `dot-android-cloud-qa-20261204-r1`; terminal continuation key `D-ANDROID-CLOUD/1/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`.
+- Starting public main was `58d7353f23490c6a4e2d5fd31552f06eb2005d9c`. The tested public release remains `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`, game subtree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`, with successful Pages run [47257712478](https://github.com/drewsebastians/great-merchant-research-site/actions/runs/47257712478). No public game source or production deployment was changed by this task.
+- The existing owner-private Android QA Site was saved and privately deployed from a separate Site source checkout after the release checkpoint was verified. Native version readback matched the prepared source commit; the deployment archive contains 28 files. The prior QA version remains available for rollback. Private Site URLs, project/version IDs and source commit are intentionally omitted from this public record.
+- Candidate comparison: 27 game files were inventoried against the public release; 26 are byte-identical and the sole remaining difference is the QA-only `name`/`short_name` in the web manifest. `styles.css` is the exact released blob `ede6178f1263705e077e6238a41a3775fa9072e9` / SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`. Manifest start/scope and worker registration remain relative to the separate HTTPS candidate origin.
+- The Site retained its custom owner-only policy (one owner, no groups or external visitors); a signed-out cloud browser saw the ChatGPT sign-in gate. The local Sites preview rendered Hearthcross and the expanded route chart. An authenticated live asset fetch was not completed; the browser had no owner sign-in session and direct shell networking to the Site was unavailable.
+- No unrelated tests were rerun. The current release’s existing 51/51 and Chromium coarse-pointer checks apply to these exact game bytes. This task did not produce a fresh coarse-pointer browser measurement, physical Android result, native install result or screen-reader result. No production save, private source, vault or user device was accessed.
+- CP-ANDROID-CLOUD remains PARTIAL and CP-ANDROID-PHYSICAL remains OPEN. Manual review item `MR-ANDROID-MAP-TARGET-2026-12-04` stays PENDING for the owner’s physical-device test of the separately scoped candidate after parent verification. No successor was started; the parent must verify this terminal checkpoint first.
+- Model basis: the owner confirmed this same Dot cloud task was Luna Max; task-runtime settings are not independently exposed here. Fast remains unverified.
+
+---
+
+
 ## Current coordination record — D-ANDROID-MAP-TARGET-FIX release (4 December 2026)
 
 - State: RELEASED; integration owner: none. Task `D-ANDROID-MAP-TARGET-FIX`, attempt 1; run ID `dot-android-map-target-20261204-r1`; terminal continuation key `D-ANDROID-MAP-TARGET-FIX/1/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`.

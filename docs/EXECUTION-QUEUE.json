@@ -304,7 +304,7 @@
         "F5"
       ],
       "stream": "D",
-      "status": "READY",
+      "status": "VERIFIED",
       "priority": 2,
       "depends": [
         "D-RECOVERY-RELEASE",
@@ -315,7 +315,13 @@
         "Use the exact immutable game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83 and candidate-local origin, storage and service-worker scope; no production path or save.",
         "Run only distinct remaining cloud acceptance; prior 51/51 and targeted map-target checks are already recorded."
       ],
-      "acceptance": "Verify immutable Android QA candidate and run applicable cloud tests per cross-platform register; prepare physical test package if required. Do not claim physical test."
+      "acceptance": "Verify immutable Android QA candidate and run applicable cloud tests per cross-platform register; prepare physical test package if required. Do not claim physical test.",
+      "run_id": "dot-android-cloud-qa-20261204-r1",
+      "attempt": 1,
+      "base": "58d7353f23490c6a4e2d5fd31552f06eb2005d9c",
+      "checkpoint": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+      "terminal_continuation_key": "D-ANDROID-CLOUD/1/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+      "verification": "Prepared and read back the existing owner-private Android QA candidate from public release 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89, game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83. All 27 game files were compared; 26 match byte-for-byte and the only difference is the QA-only manifest name/short_name. Released CSS blob ede6178f1263705e077e6238a41a3775fa9072e9 / SHA-256 957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670 is exact. Native Site version/deployment readback succeeded; custom owner-only access remained unchanged. Local candidate preview rendered the town and expanded route chart. Existing 51/51 and Chromium touch evidence for this exact release applies; no unrelated suite was rerun. This task does not pass physical Android, native install, actual screen-reader, fresh coarse-pointer emulation or Q9."
     },
     {
       "id": "D-ANDROID-PHYSICAL",
@@ -325,13 +331,15 @@
         "P1-PWA"
       ],
       "stream": "D",
-      "status": "CONDITIONAL",
+      "status": "PARKED_MANUAL_REVIEW",
       "priority": 2,
       "depends": [
         "D-ANDROID-CLOUD"
       ],
       "preconditions": [
-        "Actual authorized isolated physical Android phone and immutable matching release; if manual input needed park"
+        "D-ANDROID-CLOUD terminal checkpoint 6490c6f93ed2c9fa518e5b6b244c8de88b29ce89 must be verified by the parent.",
+        "An immutable owner-private HTTPS QA candidate from game tree 6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83 is prepared; its private URL is shared only in the owner handoff.",
+        "An actual authorized isolated Android phone is required. Do not use production or a production save."
       ],
       "acceptance": "Actual physical test evidence per CP-ANDROID-PHYSICAL, not emulator; park manual action and continue independent work."
     },
