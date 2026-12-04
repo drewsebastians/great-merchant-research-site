@@ -1,3 +1,14 @@
+## Current coordination record — D-LAPTOP-CLOUD cache update/offline subcheck (4 December 2026)
+
+- State: VERIFIED for this bounded cache-update/offline subcheck only; overall `CP-LAPTOP-CLOUD` remains PARTIAL and `D-LAPTOP-CLOUD` remains READY for a separate core-loop slice. Task `D-LAPTOP-CLOUD`, attempt 1; run ID `dot-laptop-cache-update-20261204-r3`; terminal continuation key `D-LAPTOP-CLOUD/1/cache-update/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`. Integration owner: none after this documentation checkpoint.
+- Exact code identity: the baseline public release is `c6aea4857372d1713d78267aaf31a012b37fc3b5`, game tree `c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28`. The update target is `6490c6f93ed2c9fa518e5b6b244c8de88b29ce89`, game tree `6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83`. The test served the old game tree with only the released stylesheet overlay (SHA-256 `957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670`, 71,258 bytes); no app, engine, manifest, worker, or asset changed in the tested payload.
+- A parent-run persistent disposable Chromium 131 profile at 1365×900 confirmed the v26 worker controlled the isolated loopback app. Online update replaced the old 70,975-byte stylesheet in the response and CacheStorage with the exact 71,258-byte release. The browser was fully closed, the loopback server stopped and confirmed unavailable, then the same profile cold-launched offline. Navigation and the updated stylesheet both returned HTTP 200 from the controlling worker/cache with the exact release bytes.
+- The disposable save remained unchanged across the update, keyboard check, and cold offline launch after a same-build reload control. That control changed only the transient `notice` field; the baseline was captured afterward. No gameplay or preference fields changed. Focus remained visible; the run recorded no page/console errors or external requests. The output was independently inspected for this checkpoint; the browser run was not repeated here.
+- No game-source, production, user-save, or QA-Site change occurred. A distinct core-loop subcheck remains next: buy the required supply and hire, start Mosswind, complete through ordinary UI actions, return, sell one trip cargo item, and verify the visible settlement plus one-time effects after reload. A full runnable harness is included in the parent handoff; this executor cannot run it because both the workspace and `/tmp` are read-only. No integration ownership is held while that harness awaits a writable cloud runner.
+- Model basis: owner confirmation for this same cloud task is Luna Max; runtime metadata is not independently exposed here. Fast remains unverified. Physical laptop, actual screen reader, supported desktop/PWA install and overall laptop acceptance remain open.
+
+---
+
 # Cross-environment execution state — v3.1
 
 ## Current coordination record — D-ANDROID-CLOUD terminal (4 December 2026)

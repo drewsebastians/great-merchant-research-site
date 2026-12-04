@@ -360,7 +360,21 @@
       "preconditions": [
         "Cloud/headless isolated laptop-target browser and exact candidate; Luna Max"
       ],
-      "acceptance": "Verify laptop-target requirements and actual disposable browser tests per register, prepare physical test package if needed."
+      "acceptance": "Verify laptop-target requirements and actual disposable browser tests per register, prepare physical test package if needed.",
+      "last_subcheck": {
+        "id": "D-LAPTOP-CACHE-UPDATE",
+        "status": "VERIFIED",
+        "run_id": "dot-laptop-cache-update-20261204-r3",
+        "attempt": 1,
+        "baseline_commit": "c6aea4857372d1713d78267aaf31a012b37fc3b5",
+        "baseline_game_tree": "c2f40d30c8cfb9d1ec9cec14b3548369c14ffe28",
+        "release_commit": "6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+        "release_game_tree": "6baeb4b3ed33f58e1ddff224f2a73d909e8aaf83",
+        "release_styles_sha256": "957023769e97cb17e7149be209878adc284aca25fa0b4c9f70df6296cf224670",
+        "terminal_continuation_key": "D-LAPTOP-CLOUD/1/cache-update/6490c6f93ed2c9fa518e5b6b244c8de88b29ce89",
+        "scope": "Persistent desktop Chromium online stylesheet update followed by full-process offline cold relaunch; disposable state only."
+      },
+      "next_slice": "Run the prepared disposable UI flow: buy ration, hire scout, complete Mosswind using ordinary controls, return, sell one trip cargo item, then verify visible settlement and unchanged gameplay/preferences after reload. No production/user saves; retain CP-LAPTOP-CLOUD as PARTIAL."
     },
     {
       "id": "D-LAPTOP-PHYSICAL",
